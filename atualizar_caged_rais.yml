@@ -1,0 +1,166 @@
+name: Atualizar CAGED e RAIS (Espírito Santo)
+
+on:
+  schedule:
+    # Toda quinta-feira às 09:00 de Brasília (12:00 UTC). O CAGED sai no fim de cada mês e a RAIS
+    # uma vez por ano; o checkpoint faz as execuções sem novidade terminarem rápido e sem commit.
+    - cron: '0 12 * * 4'
+  workflow_dispatch:
+    inputs:
+      pesquisa:
+        description: 'Qual base coletar'
+        required: true
+        default: 'todas'
+        type: choice
+        options:
+          - todas
+          - caged
+          - rais
+      modo:
+        description: 'Modo de execução (mensal, historico_completo, teste_rapido, apenas_tabular)'
+        required: true
+        default: 'mensal'
+        type: choice
+        options:
+          - mensal
+          - historico_completo
+          - teste_rapido
+          - apenas_tabular
+      ano_inicial:
+        description: 'Primeiro ano do histórico (vazio = CAGED 2020, RAIS 2018)'
+        required: false
+        default: ''
+        type: string
+      ignorar_checkpoint:
+        description: 'Baixar de novo arquivos já coletados'
+        required: false
+        default: false
+        type: boolean
+
+permissions:
+  contents: write
+
+env:
+  MODO_EXECUCAO: ${{ github.event_name == 'schedule' && 'mensal' || inputs.modo }}
+  ANO_INICIAL_HISTORICO: ${{ inputs.ano_inicial }}
+  IGNORAR_CHECKPOINT: ${{ inputs.ignorar_checkpoint && 'true' || 'false' }}
+  BRANCH: ${{ github.ref_name }}
+  GIT_NOME: 'Robô CAGED RAIS'
+  GIT_EMAIL: 'robo@gazeta.dados'
+
+jobs:
+  coletar_caged:
+    name: Novo CAGED (ES)
+    if: ${{ github.event_name == 'schedule' || inputs.pesquisa == 'todas' || inputs.pesquisa == 'caged' }}
+    runs-on: ubuntu-latest
+    # O histórico completo baixa ~70 meses x 3 arquivos
+    timeout-minutes: 300
+
+    steps:
+      - name: Baixar repositório
+        uses: actions/checkout@v4
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Instalar dependências
+        run: |
+          sudo apt-get install -y -q p7zip-full || echo "7z do sistema indisponível; o robô usará py7zr"
+          pip install requests pandas pyarrow py7zr
+
+      - name: Executar coletor CAGED
+        run: python coletor_caged.py
+
+      - name: Commit e push CAGED
+        env:
+          PADRAO: 'dados/caged'
+          MENSAGEM: 'chore(caged): atualizar Novo CAGED ES [skip ci]'
+        run: |
+          git config user.name "$GIT_NOME"
+          git config user.email "$GIT_EMAIL"
+
+          if [ ! -e "$PADRAO" ]; then
+            echo "Nenhum arquivo gerado, nada a commitar."
+            exit 0
+          fi
+
+          git add -A -- "$PADRAO"
+          if git diff --staged --quiet; then
+            echo "Sem mudanças nos dados."
+            exit 0
+          fi
+
+          git commit -m "$MENSAGEM"
+
+          for i in 1 2 3 4 5; do
+            if git pull --rebase origin "$BRANCH" && git push origin "HEAD:$BRANCH"; then
+              echo "Push feito na tentativa $i."
+              exit 0
+            fi
+            git rebase --abort 2>/dev/null || true
+            echo "Tentativa $i falhou, aguardando..."
+            sleep $((i * 5))
+          done
+
+          echo "::error::Não foi possível fazer push após 5 tentativas."
+          exit 1
+
+  coletar_rais:
+    name: RAIS (ES)
+    if: ${{ github.event_name == 'schedule' || inputs.pesquisa == 'todas' || inputs.pesquisa == 'rais' }}
+    runs-on: ubuntu-latest
+    # O arquivo de vínculos MG/ES/RJ é muito grande; cada ano pode levar bastante tempo
+    timeout-minutes: 340
+
+    steps:
+      - name: Baixar repositório
+        uses: actions/checkout@v4
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Instalar dependências
+        run: |
+          sudo apt-get install -y -q p7zip-full || echo "7z do sistema indisponível; o robô usará py7zr"
+          pip install requests pandas pyarrow py7zr
+
+      - name: Executar coletor RAIS
+        run: python coletor_rais.py
+
+      - name: Commit e push RAIS
+        env:
+          PADRAO: 'dados/rais'
+          MENSAGEM: 'chore(rais): atualizar RAIS ES [skip ci]'
+        run: |
+          git config user.name "$GIT_NOME"
+          git config user.email "$GIT_EMAIL"
+
+          if [ ! -e "$PADRAO" ]; then
+            echo "Nenhum arquivo gerado, nada a commitar."
+            exit 0
+          fi
+
+          git add -A -- "$PADRAO"
+          if git diff --staged --quiet; then
+            echo "Sem mudanças nos dados."
+            exit 0
+          fi
+
+          git commit -m "$MENSAGEM"
+
+          for i in 1 2 3 4 5; do
+            if git pull --rebase origin "$BRANCH" && git push origin "HEAD:$BRANCH"; then
+              echo "Push feito na tentativa $i."
+              exit 0
+            fi
+            git rebase --abort 2>/dev/null || true
+            echo "Tentativa $i falhou, aguardando..."
+            sleep $((i * 5))
+          done
+
+          echo "::error::Não foi possível fazer push após 5 tentativas."
+          exit 1
