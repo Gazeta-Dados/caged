@@ -1,0 +1,21 @@
+﻿competencia,secao,secao_nome,grupamento,admissoes_sem_ajuste,desligamentos_sem_ajuste,saldo_sem_ajuste,admissoes_com_ajuste,desligamentos_com_ajuste,saldo_com_ajuste,saldo_fora_prazo,saldo_excluidas
+2026-10,A,"Agricultura, pecuária, produção florestal, pesca e aquicultura",Agropecuária,1516,1729,-213,1516,1729,-213,0,0
+2026-10,B,Indústrias extrativas,Indústria,259,209,50,259,209,50,0,0
+2026-10,C,Indústrias de transformação,Indústria,6436,6855,-419,6436,6855,-419,0,0
+2026-10,D,Eletricidade e gás,Indústria,15,13,2,15,13,2,0,0
+2026-10,E,"Água, esgoto, atividades de gestão de resíduos e descontaminação",Indústria,263,197,66,263,197,66,0,0
+2026-10,F,Construção,Construção,4925,5150,-225,4925,5150,-225,0,0
+2026-10,G,Comércio; reparação de veículos automotores e motocicletas,Comércio,13764,12688,1076,13764,12688,1076,0,0
+2026-10,H,"Transporte, armazenagem e correio",Serviços,3759,3174,585,3759,3174,585,0,0
+2026-10,I,Alojamento e alimentação,Serviços,2961,2913,48,2961,2913,48,0,0
+2026-10,J,Informação e comunicação,Serviços,495,592,-97,495,592,-97,0,0
+2026-10,K,"Atividades financeiras, de seguros e serviços relacionados",Serviços,273,267,6,273,267,6,0,0
+2026-10,L,Atividades imobiliárias,Serviços,302,245,57,302,245,57,0,0
+2026-10,M,"Atividades profissionais, científicas e técnicas",Serviços,1164,1401,-237,1164,1401,-237,0,0
+2026-10,N,Atividades administrativas e serviços complementares,Serviços,4917,4743,174,4917,4743,174,0,0
+2026-10,O,"Administração pública, defesa e seguridade social",Serviços,12,32,-20,12,32,-20,0,0
+2026-10,P,Educação,Serviços,605,654,-49,605,654,-49,0,0
+2026-10,Q,Saúde humana e serviços sociais,Serviços,2914,2801,113,2914,2801,113,0,0
+2026-10,R,"Artes, cultura, esporte e recreação",Serviços,293,291,2,293,291,2,0,0
+2026-10,S,Outras atividades de serviços,Serviços,784,696,88,784,696,88,0,0
+2026-10,U,Organismos internacionais e outras instituições extraterritoriais,Serviços,1,0,1,1,0,1,0,0

@@ -1,0 +1,16 @@
+[
+  {
+    "uf": "ES",
+    "competencia": "2026-10",
+    "admissoes_sem_ajuste": 45658,
+    "desligamentos_sem_ajuste": 44650,
+    "saldo_sem_ajuste": 1008,
+    "admissoes_com_ajuste": 45658,
+    "desligamentos_com_ajuste": 44650,
+    "saldo_com_ajuste": 1008,
+    "saldo_fora_prazo": 0,
+    "saldo_excluidas": 0,
+    "salario_medio_admissao_nominal": 2314.21,
+    "salario_mediano_admissao_nominal": 1860.1
+  }
+]
