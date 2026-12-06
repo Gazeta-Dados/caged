@@ -10,6 +10,7 @@ Guarda só as linhas do ES em dados/caged/microdados/ (Parquet) e gera tabelas p
   dados/caged/caged_es_mensal.csv      admissões, desligamentos e saldo do ES por mês
   dados/caged/caged_es_municipios.csv  o mesmo por município
   dados/caged/caged_es_secoes.csv      o mesmo por seção da CNAE e grande grupamento
+  dados/caged/caged_es_consolidado.json tudo junto num só arquivo, organizado para uso em app
 
 Saldo "sem ajuste" = só CAGEDMOV (é o número da primeira divulgação do mês).
 Saldo "com ajuste" = CAGEDMOV + CAGEDFOR − CAGEDEXC, somados pela competência da movimentação.
@@ -23,6 +24,7 @@ Variáveis de ambiente:
 import os
 import re
 import glob
+import json
 import tempfile
 from datetime import datetime
 
@@ -228,6 +230,86 @@ def salarios_admissao(mov, chaves):
     }).reset_index()
 
 
+CAMPOS_DESCRICAO = {
+    "competencia": "Mês de referência da movimentação (AAAA-MM)",
+    "admissoes_sem_ajuste": "Admissões declaradas no prazo (CAGEDMOV); é o número da primeira divulgação",
+    "desligamentos_sem_ajuste": "Desligamentos declarados no prazo (CAGEDMOV)",
+    "saldo_sem_ajuste": "Admissões menos desligamentos, sem ajuste",
+    "admissoes_com_ajuste": "Admissões + declarações fora do prazo − exclusões",
+    "desligamentos_com_ajuste": "Desligamentos + declarações fora do prazo − exclusões",
+    "saldo_com_ajuste": "Saldo com ajuste (CAGEDMOV + CAGEDFOR − CAGEDEXC); muda nos meses seguintes",
+    "saldo_fora_prazo": "Saldo das declarações entregues fora do prazo referentes ao mês",
+    "saldo_excluidas": "Saldo das movimentações excluídas referentes ao mês",
+    "salario_medio_admissao_nominal": "Média simples do salário de admissão, em R$ nominais, sem corte de valores extremos",
+    "salario_mediano_admissao_nominal": "Mediana do salário de admissão, em R$ nominais",
+}
+
+
+def registros(df, remover=()):
+    """DataFrame -> lista de dicts, com NaN virando null no JSON."""
+    return json.loads(df.drop(columns=[c for c in remover if c in df.columns]).to_json(orient="records", force_ascii=False))
+
+
+def gerar_consolidado(mensal, muni, sec):
+    """
+    Um único JSON para o app (dados/caged/caged_es_consolidado.json):
+      metadados   fonte, período coberto e descrição de cada campo
+      ultimo_mes  resumo pronto do mês mais recente (estado, ranking de municípios e setores)
+      estado      série mensal do ES
+      municipios  um item por município, cada um com sua série mensal
+      secoes      um item por seção da CNAE, cada um com sua série mensal
+    """
+    comps = sorted(mensal["competencia"].unique())
+    ultima = comps[-1]
+
+    muni_ult = muni[muni["competencia"] == ultima].sort_values("saldo_sem_ajuste", ascending=False)
+    colunas_ranking = ["codigo_municipio", "municipio", "admissoes_sem_ajuste", "desligamentos_sem_ajuste", "saldo_sem_ajuste"]
+    sec_ult = sec[sec["competencia"] == ultima].sort_values("saldo_sem_ajuste", ascending=False)
+
+    municipios = []
+    for (codigo, nome), g in muni.groupby(["codigo_municipio", "municipio"], sort=False):
+        municipios.append({"codigo": codigo, "nome": nome,
+                           "serie": registros(g, ["codigo_municipio", "municipio"])})
+    municipios.sort(key=lambda m: (pc.normalizar_chave(m["nome"]) or "~", m["codigo"]))
+
+    secoes = []
+    for (secao, nome, grup), g in sec.groupby(["secao", "secao_nome", "grupamento"], sort=True):
+        secoes.append({"secao": secao, "nome": nome, "grupamento": grup,
+                       "serie": registros(g, ["secao", "secao_nome", "grupamento"])})
+
+    consolidado = {
+        "metadados": {
+            "fonte": "Novo CAGED – microdados do PDET / Ministério do Trabalho e Emprego",
+            "uf": "ES",
+            "codigo_ibge_uf": pc.CODIGO_UF_ES,
+            "primeira_competencia": comps[0],
+            "ultima_competencia": ultima,
+            "total_competencias": len(comps),
+            "observacoes": [
+                "Dados 'sem ajuste' correspondem à primeira divulgação do mês; 'com ajuste' incorporam "
+                "declarações fora do prazo e exclusões e mudam nos meses seguintes.",
+                "Salários em valores nominais, sem o tratamento de valores extremos da divulgação oficial.",
+                "Confira os números com a divulgação oficial do MTE antes de publicar.",
+            ],
+            "campos": CAMPOS_DESCRICAO,
+        },
+        "ultimo_mes": {
+            "competencia": ultima,
+            "estado": registros(mensal[mensal["competencia"] == ultima], ["uf", "competencia"])[0],
+            "municipios_maior_saldo": registros(muni_ult.head(5)[colunas_ranking]),
+            "municipios_menor_saldo": registros(muni_ult.tail(5).iloc[::-1][colunas_ranking]),
+            "secoes": registros(sec_ult, ["competencia"]),
+        },
+        "estado": registros(mensal, ["uf"]),
+        "municipios": municipios,
+        "secoes": secoes,
+    }
+    caminho = os.path.join(PASTA, "caged_es_consolidado.json")
+    with open(caminho, "w", encoding="utf-8") as f:
+        json.dump(consolidado, f, ensure_ascii=False, separators=(",", ":"))
+    pc.log(f"[CAGED] JSON consolidado: {caminho} ({os.path.getsize(caminho) / 1024:.0f} KB)")
+
+
 def gerar_tabelas():
     mov, fora, exc = ler_micro("MOV"), ler_micro("FOR"), ler_micro("EXC")
     if mov.empty:
@@ -262,6 +344,8 @@ def gerar_tabelas():
     sec.insert(2, "secao_nome", sec["secao"].map(pc.SECOES_CNAE).fillna("Não identificado"))
     sec.insert(3, "grupamento", sec["secao"].map(pc.grupamento_por_secao))
     pc.salvar_csv_e_json(ARQUIVO_SECOES, sec)
+
+    gerar_consolidado(mensal, muni, sec)
 
     ultimo = mensal.iloc[-1]
     pc.log(
