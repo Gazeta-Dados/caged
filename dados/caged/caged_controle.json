@@ -1,5 +1,1933 @@
 {
   "arquivos": {
+    "202001/CAGEDMOV202001.7z": {
+      "competencia_pasta": "202001",
+      "tipo": "MOV",
+      "arquivo": "CAGEDMOV202001.7z",
+      "tamanho_bytes": 34261878,
+      "linhas_es": 52227,
+      "coletado_em": "2026-12-06 23:01:37"
+    },
+    "202002/CAGEDFOR202002.7z": {
+      "competencia_pasta": "202002",
+      "tipo": "FOR",
+      "arquivo": "CAGEDFOR202002.7z",
+      "tamanho_bytes": 1005938,
+      "linhas_es": 1115,
+      "coletado_em": "2026-12-06 23:00:44"
+    },
+    "202002/CAGEDMOV202002.7z": {
+      "competencia_pasta": "202002",
+      "tipo": "MOV",
+      "arquivo": "CAGEDMOV202002.7z",
+      "tamanho_bytes": 35517199,
+      "linhas_es": 56162,
+      "coletado_em": "2026-12-06 23:00:41"
+    },
+    "202003/CAGEDFOR202003.7z": {
+      "competencia_pasta": "202003",
+      "tipo": "FOR",
+      "arquivo": "CAGEDFOR202003.7z",
+      "tamanho_bytes": 1516452,
+      "linhas_es": 2223,
+      "coletado_em": "2026-12-06 22:59:47"
+    },
+    "202003/CAGEDMOV202003.7z": {
+      "competencia_pasta": "202003",
+      "tipo": "MOV",
+      "arquivo": "CAGEDMOV202003.7z",
+      "tamanho_bytes": 37219967,
+      "linhas_es": 57388,
+      "coletado_em": "2026-12-06 22:59:42"
+    },
+    "202004/CAGEDEXC202004.7z": {
+      "competencia_pasta": "202004",
+      "tipo": "EXC",
+      "arquivo": "CAGEDEXC202004.7z",
+      "tamanho_bytes": 11493,
+      "linhas_es": 24,
+      "coletado_em": "2026-12-06 22:58:52"
+    },
+    "202004/CAGEDFOR202004.7z": {
+      "competencia_pasta": "202004",
+      "tipo": "FOR",
+      "arquivo": "CAGEDFOR202004.7z",
+      "tamanho_bytes": 2682906,
+      "linhas_es": 3729,
+      "coletado_em": "2026-12-06 22:58:50"
+    },
+    "202004/CAGEDMOV202004.7z": {
+      "competencia_pasta": "202004",
+      "tipo": "MOV",
+      "arquivo": "CAGEDMOV202004.7z",
+      "tamanho_bytes": 26887889,
+      "linhas_es": 41068,
+      "coletado_em": "2026-12-06 22:58:44"
+    },
+    "202005/CAGEDEXC202005.7z": {
+      "competencia_pasta": "202005",
+      "tipo": "EXC",
+      "arquivo": "CAGEDEXC202005.7z",
+      "tamanho_bytes": 48500,
+      "linhas_es": 62,
+      "coletado_em": "2026-12-06 22:58:06"
+    },
+    "202005/CAGEDFOR202005.7z": {
+      "competencia_pasta": "202005",
+      "tipo": "FOR",
+      "arquivo": "CAGEDFOR202005.7z",
+      "tamanho_bytes": 1753812,
+      "linhas_es": 2445,
+      "coletado_em": "2026-12-06 22:58:03"
+    },
+    "202005/CAGEDMOV202005.7z": {
+      "competencia_pasta": "202005",
+      "tipo": "MOV",
+      "arquivo": "CAGEDMOV202005.7z",
+      "tamanho_bytes": 22429826,
+      "linhas_es": 39911,
+      "coletado_em": "2026-12-06 22:57:56"
+    },
+    "202006/CAGEDEXC202006.7z": {
+      "competencia_pasta": "202006",
+      "tipo": "EXC",
+      "arquivo": "CAGEDEXC202006.7z",
+      "tamanho_bytes": 38601,
+      "linhas_es": 60,
+      "coletado_em": "2026-12-06 22:57:23"
+    },
+    "202006/CAGEDFOR202006.7z": {
+      "competencia_pasta": "202006",
+      "tipo": "FOR",
+      "arquivo": "CAGEDFOR202006.7z",
+      "tamanho_bytes": 1492462,
+      "linhas_es": 2381,
+      "coletado_em": "2026-12-06 22:57:21"
+    },
+    "202006/CAGEDMOV202006.7z": {
+      "competencia_pasta": "202006",
+      "tipo": "MOV",
+      "arquivo": "CAGEDMOV202006.7z",
+      "tamanho_bytes": 23084159,
+      "linhas_es": 38269,
+      "coletado_em": "2026-12-06 22:57:15"
+    },
+    "202007/CAGEDEXC202007.7z": {
+      "competencia_pasta": "202007",
+      "tipo": "EXC",
+      "arquivo": "CAGEDEXC202007.7z",
+      "tamanho_bytes": 42406,
+      "linhas_es": 87,
+      "coletado_em": "2026-12-06 22:56:41"
+    },
+    "202007/CAGEDFOR202007.7z": {
+      "competencia_pasta": "202007",
+      "tipo": "FOR",
+      "arquivo": "CAGEDFOR202007.7z",
+      "tamanho_bytes": 2305878,
+      "linhas_es": 2912,
+      "coletado_em": "2026-12-06 22:56:39"
+    },
+    "202007/CAGEDMOV202007.7z": {
+      "competencia_pasta": "202007",
+      "tipo": "MOV",
+      "arquivo": "CAGEDMOV202007.7z",
+      "tamanho_bytes": 25363835,
+      "linhas_es": 42011,
+      "coletado_em": "2026-12-06 22:56:31"
+    },
+    "202008/CAGEDEXC202008.7z": {
+      "competencia_pasta": "202008",
+      "tipo": "EXC",
+      "arquivo": "CAGEDEXC202008.7z",
+      "tamanho_bytes": 48769,
+      "linhas_es": 52,
+      "coletado_em": "2026-12-06 22:55:49"
+    },
+    "202008/CAGEDFOR202008.7z": {
+      "competencia_pasta": "202008",
+      "tipo": "FOR",
+      "arquivo": "CAGEDFOR202008.7z",
+      "tamanho_bytes": 1410527,
+      "linhas_es": 1905,
+      "coletado_em": "2026-12-06 22:55:47"
+    },
+    "202008/CAGEDMOV202008.7z": {
+      "competencia_pasta": "202008",
+      "tipo": "MOV",
+      "arquivo": "CAGEDMOV202008.7z",
+      "tamanho_bytes": 28769169,
+      "linhas_es": 45076,
+      "coletado_em": "2026-12-06 22:55:42"
+    },
+    "202009/CAGEDEXC202009.7z": {
+      "competencia_pasta": "202009",
+      "tipo": "EXC",
+      "arquivo": "CAGEDEXC202009.7z",
+      "tamanho_bytes": 46462,
+      "linhas_es": 53,
+      "coletado_em": "2026-12-06 22:55:02"
+    },
+    "202009/CAGEDFOR202009.7z": {
+      "competencia_pasta": "202009",
+      "tipo": "FOR",
+      "arquivo": "CAGEDFOR202009.7z",
+      "tamanho_bytes": 1305742,
+      "linhas_es": 2111,
+      "coletado_em": "2026-12-06 22:55:00"
+    },
+    "202009/CAGEDMOV202009.7z": {
+      "competencia_pasta": "202009",
+      "tipo": "MOV",
+      "arquivo": "CAGEDMOV202009.7z",
+      "tamanho_bytes": 31561459,
+      "linhas_es": 49252,
+      "coletado_em": "2026-12-06 22:54:54"
+    },
+    "202010/CAGEDEXC202010.7z": {
+      "competencia_pasta": "202010",
+      "tipo": "EXC",
+      "arquivo": "CAGEDEXC202010.7z",
+      "tamanho_bytes": 40317,
+      "linhas_es": 37,
+      "coletado_em": "2026-12-06 22:54:10"
+    },
+    "202010/CAGEDFOR202010.7z": {
+      "competencia_pasta": "202010",
+      "tipo": "FOR",
+      "arquivo": "CAGEDFOR202010.7z",
+      "tamanho_bytes": 1375661,
+      "linhas_es": 2315,
+      "coletado_em": "2026-12-06 22:54:08"
+    },
+    "202010/CAGEDMOV202010.7z": {
+      "competencia_pasta": "202010",
+      "tipo": "MOV",
+      "arquivo": "CAGEDMOV202010.7z",
+      "tamanho_bytes": 34833979,
+      "linhas_es": 54812,
+      "coletado_em": "2026-12-06 22:54:03"
+    },
+    "202011/CAGEDEXC202011.7z": {
+      "competencia_pasta": "202011",
+      "tipo": "EXC",
+      "arquivo": "CAGEDEXC202011.7z",
+      "tamanho_bytes": 42344,
+      "linhas_es": 56,
+      "coletado_em": "2026-12-06 22:53:11"
+    },
+    "202011/CAGEDFOR202011.7z": {
+      "competencia_pasta": "202011",
+      "tipo": "FOR",
+      "arquivo": "CAGEDFOR202011.7z",
+      "tamanho_bytes": 1472181,
+      "linhas_es": 2862,
+      "coletado_em": "2026-12-06 22:53:08"
+    },
+    "202011/CAGEDMOV202011.7z": {
+      "competencia_pasta": "202011",
+      "tipo": "MOV",
+      "arquivo": "CAGEDMOV202011.7z",
+      "tamanho_bytes": 33900067,
+      "linhas_es": 54859,
+      "coletado_em": "2026-12-06 22:53:02"
+    },
+    "202012/CAGEDEXC202012.7z": {
+      "competencia_pasta": "202012",
+      "tipo": "EXC",
+      "arquivo": "CAGEDEXC202012.7z",
+      "tamanho_bytes": 44591,
+      "linhas_es": 81,
+      "coletado_em": "2026-12-06 22:52:16"
+    },
+    "202012/CAGEDFOR202012.7z": {
+      "competencia_pasta": "202012",
+      "tipo": "FOR",
+      "arquivo": "CAGEDFOR202012.7z",
+      "tamanho_bytes": 1766419,
+      "linhas_es": 3143,
+      "coletado_em": "2026-12-06 22:52:14"
+    },
+    "202012/CAGEDMOV202012.7z": {
+      "competencia_pasta": "202012",
+      "tipo": "MOV",
+      "arquivo": "CAGEDMOV202012.7z",
+      "tamanho_bytes": 32633265,
+      "linhas_es": 57049,
+      "coletado_em": "2026-12-06 22:52:09"
+    },
+    "202101/CAGEDEXC202101.7z": {
+      "competencia_pasta": "202101",
+      "tipo": "EXC",
+      "arquivo": "CAGEDEXC202101.7z",
+      "tamanho_bytes": 58957,
+      "linhas_es": 93,
+      "coletado_em": "2026-12-06 22:51:23"
+    },
+    "202101/CAGEDFOR202101.7z": {
+      "competencia_pasta": "202101",
+      "tipo": "FOR",
+      "arquivo": "CAGEDFOR202101.7z",
+      "tamanho_bytes": 2038877,
+      "linhas_es": 3573,
+      "coletado_em": "2026-12-06 22:51:21"
+    },
+    "202101/CAGEDMOV202101.7z": {
+      "competencia_pasta": "202101",
+      "tipo": "MOV",
+      "arquivo": "CAGEDMOV202101.7z",
+      "tamanho_bytes": 36186193,
+      "linhas_es": 56406,
+      "coletado_em": "2026-12-06 22:51:16"
+    },
+    "202102/CAGEDEXC202102.7z": {
+      "competencia_pasta": "202102",
+      "tipo": "EXC",
+      "arquivo": "CAGEDEXC202102.7z",
+      "tamanho_bytes": 49538,
+      "linhas_es": 123,
+      "coletado_em": "2026-12-06 22:50:24"
+    },
+    "202102/CAGEDFOR202102.7z": {
+      "competencia_pasta": "202102",
+      "tipo": "FOR",
+      "arquivo": "CAGEDFOR202102.7z",
+      "tamanho_bytes": 2225259,
+      "linhas_es": 3661,
+      "coletado_em": "2026-12-06 22:50:21"
+    },
+    "202102/CAGEDMOV202102.7z": {
+      "competencia_pasta": "202102",
+      "tipo": "MOV",
+      "arquivo": "CAGEDMOV202102.7z",
+      "tamanho_bytes": 38710316,
+      "linhas_es": 59419,
+      "coletado_em": "2026-12-06 22:50:16"
+    },
+    "202103/CAGEDEXC202103.7z": {
+      "competencia_pasta": "202103",
+      "tipo": "EXC",
+      "arquivo": "CAGEDEXC202103.7z",
+      "tamanho_bytes": 76550,
+      "linhas_es": 95,
+      "coletado_em": "2026-12-06 22:49:23"
+    },
+    "202103/CAGEDFOR202103.7z": {
+      "competencia_pasta": "202103",
+      "tipo": "FOR",
+      "arquivo": "CAGEDFOR202103.7z",
+      "tamanho_bytes": 2455750,
+      "linhas_es": 4292,
+      "coletado_em": "2026-12-06 22:49:21"
+    },
+    "202103/CAGEDMOV202103.7z": {
+      "competencia_pasta": "202103",
+      "tipo": "MOV",
+      "arquivo": "CAGEDMOV202103.7z",
+      "tamanho_bytes": 39256619,
+      "linhas_es": 64946,
+      "coletado_em": "2026-12-06 22:49:16"
+    },
+    "202104/CAGEDEXC202104.7z": {
+      "competencia_pasta": "202104",
+      "tipo": "EXC",
+      "arquivo": "CAGEDEXC202104.7z",
+      "tamanho_bytes": 97937,
+      "linhas_es": 120,
+      "coletado_em": "2026-12-06 22:48:19"
+    },
+    "202104/CAGEDFOR202104.7z": {
+      "competencia_pasta": "202104",
+      "tipo": "FOR",
+      "arquivo": "CAGEDFOR202104.7z",
+      "tamanho_bytes": 2712244,
+      "linhas_es": 4855,
+      "coletado_em": "2026-12-06 22:48:17"
+    },
+    "202104/CAGEDMOV202104.7z": {
+      "competencia_pasta": "202104",
+      "tipo": "MOV",
+      "arquivo": "CAGEDMOV202104.7z",
+      "tamanho_bytes": 34216378,
+      "linhas_es": 52783,
+      "coletado_em": "2026-12-06 22:48:11"
+    },
+    "202105/CAGEDEXC202105.7z": {
+      "competencia_pasta": "202105",
+      "tipo": "EXC",
+      "arquivo": "CAGEDEXC202105.7z",
+      "tamanho_bytes": 382728,
+      "linhas_es": 838,
+      "coletado_em": "2026-12-06 22:47:24"
+    },
+    "202105/CAGEDFOR202105.7z": {
+      "competencia_pasta": "202105",
+      "tipo": "FOR",
+      "arquivo": "CAGEDFOR202105.7z",
+      "tamanho_bytes": 6371014,
+      "linhas_es": 10152,
+      "coletado_em": "2026-12-06 22:47:21"
+    },
+    "202105/CAGEDMOV202105.7z": {
+      "competencia_pasta": "202105",
+      "tipo": "MOV",
+      "arquivo": "CAGEDMOV202105.7z",
+      "tamanho_bytes": 36157691,
+      "linhas_es": 64890,
+      "coletado_em": "2026-12-06 22:47:08"
+    },
+    "202106/CAGEDEXC202106.7z": {
+      "competencia_pasta": "202106",
+      "tipo": "EXC",
+      "arquivo": "CAGEDEXC202106.7z",
+      "tamanho_bytes": 294813,
+      "linhas_es": 503,
+      "coletado_em": "2026-12-06 22:46:19"
+    },
+    "202106/CAGEDFOR202106.7z": {
+      "competencia_pasta": "202106",
+      "tipo": "FOR",
+      "arquivo": "CAGEDFOR202106.7z",
+      "tamanho_bytes": 3658901,
+      "linhas_es": 5557,
+      "coletado_em": "2026-12-06 22:46:15"
+    },
+    "202106/CAGEDMOV202106.7z": {
+      "competencia_pasta": "202106",
+      "tipo": "MOV",
+      "arquivo": "CAGEDMOV202106.7z",
+      "tamanho_bytes": 37140243,
+      "linhas_es": 64706,
+      "coletado_em": "2026-12-06 22:46:08"
+    },
+    "202107/CAGEDEXC202107.7z": {
+      "competencia_pasta": "202107",
+      "tipo": "EXC",
+      "arquivo": "CAGEDEXC202107.7z",
+      "tamanho_bytes": 126169,
+      "linhas_es": 233,
+      "coletado_em": "2026-12-06 22:45:18"
+    },
+    "202107/CAGEDFOR202107.7z": {
+      "competencia_pasta": "202107",
+      "tipo": "FOR",
+      "arquivo": "CAGEDFOR202107.7z",
+      "tamanho_bytes": 1946824,
+      "linhas_es": 2999,
+      "coletado_em": "2026-12-06 22:45:15"
+    },
+    "202107/CAGEDMOV202107.7z": {
+      "competencia_pasta": "202107",
+      "tipo": "MOV",
+      "arquivo": "CAGEDMOV202107.7z",
+      "tamanho_bytes": 38493488,
+      "linhas_es": 65218,
+      "coletado_em": "2026-12-06 22:45:10"
+    },
+    "202108/CAGEDEXC202108.7z": {
+      "competencia_pasta": "202108",
+      "tipo": "EXC",
+      "arquivo": "CAGEDEXC202108.7z",
+      "tamanho_bytes": 144842,
+      "linhas_es": 205,
+      "coletado_em": "2026-12-06 22:44:14"
+    },
+    "202108/CAGEDFOR202108.7z": {
+      "competencia_pasta": "202108",
+      "tipo": "FOR",
+      "arquivo": "CAGEDFOR202108.7z",
+      "tamanho_bytes": 2774727,
+      "linhas_es": 4410,
+      "coletado_em": "2026-12-06 22:44:12"
+    },
+    "202108/CAGEDMOV202108.7z": {
+      "competencia_pasta": "202108",
+      "tipo": "MOV",
+      "arquivo": "CAGEDMOV202108.7z",
+      "tamanho_bytes": 41689836,
+      "linhas_es": 70442,
+      "coletado_em": "2026-12-06 22:44:06"
+    },
+    "202109/CAGEDEXC202109.7z": {
+      "competencia_pasta": "202109",
+      "tipo": "EXC",
+      "arquivo": "CAGEDEXC202109.7z",
+      "tamanho_bytes": 101268,
+      "linhas_es": 164,
+      "coletado_em": "2026-12-06 22:43:10"
+    },
+    "202109/CAGEDFOR202109.7z": {
+      "competencia_pasta": "202109",
+      "tipo": "FOR",
+      "arquivo": "CAGEDFOR202109.7z",
+      "tamanho_bytes": 1797951,
+      "linhas_es": 3272,
+      "coletado_em": "2026-12-06 22:43:07"
+    },
+    "202109/CAGEDMOV202109.7z": {
+      "competencia_pasta": "202109",
+      "tipo": "MOV",
+      "arquivo": "CAGEDMOV202109.7z",
+      "tamanho_bytes": 41632850,
+      "linhas_es": 63157,
+      "coletado_em": "2026-12-06 22:43:03"
+    },
+    "202110/CAGEDEXC202110.7z": {
+      "competencia_pasta": "202110",
+      "tipo": "EXC",
+      "arquivo": "CAGEDEXC202110.7z",
+      "tamanho_bytes": 290899,
+      "linhas_es": 457,
+      "coletado_em": "2026-12-06 22:42:06"
+    },
+    "202110/CAGEDFOR202110.7z": {
+      "competencia_pasta": "202110",
+      "tipo": "FOR",
+      "arquivo": "CAGEDFOR202110.7z",
+      "tamanho_bytes": 3485821,
+      "linhas_es": 5399,
+      "coletado_em": "2026-12-06 22:42:03"
+    },
+    "202110/CAGEDMOV202110.7z": {
+      "competencia_pasta": "202110",
+      "tipo": "MOV",
+      "arquivo": "CAGEDMOV202110.7z",
+      "tamanho_bytes": 41620849,
+      "linhas_es": 65477,
+      "coletado_em": "2026-12-06 22:41:53"
+    },
+    "202111/CAGEDEXC202111.7z": {
+      "competencia_pasta": "202111",
+      "tipo": "EXC",
+      "arquivo": "CAGEDEXC202111.7z",
+      "tamanho_bytes": 166944,
+      "linhas_es": 560,
+      "coletado_em": "2026-12-06 22:40:57"
+    },
+    "202111/CAGEDFOR202111.7z": {
+      "competencia_pasta": "202111",
+      "tipo": "FOR",
+      "arquivo": "CAGEDFOR202111.7z",
+      "tamanho_bytes": 3566464,
+      "linhas_es": 5067,
+      "coletado_em": "2026-12-06 22:40:54"
+    },
+    "202111/CAGEDMOV202111.7z": {
+      "competencia_pasta": "202111",
+      "tipo": "MOV",
+      "arquivo": "CAGEDMOV202111.7z",
+      "tamanho_bytes": 40730397,
+      "linhas_es": 63483,
+      "coletado_em": "2026-12-06 22:40:47"
+    },
+    "202112/CAGEDEXC202112.7z": {
+      "competencia_pasta": "202112",
+      "tipo": "EXC",
+      "arquivo": "CAGEDEXC202112.7z",
+      "tamanho_bytes": 124948,
+      "linhas_es": 172,
+      "coletado_em": "2026-12-06 22:39:51"
+    },
+    "202112/CAGEDFOR202112.7z": {
+      "competencia_pasta": "202112",
+      "tipo": "FOR",
+      "arquivo": "CAGEDFOR202112.7z",
+      "tamanho_bytes": 2925872,
+      "linhas_es": 4903,
+      "coletado_em": "2026-12-06 22:39:49"
+    },
+    "202112/CAGEDMOV202112.7z": {
+      "competencia_pasta": "202112",
+      "tipo": "MOV",
+      "arquivo": "CAGEDMOV202112.7z",
+      "tamanho_bytes": 39725730,
+      "linhas_es": 66140,
+      "coletado_em": "2026-12-06 22:39:40"
+    },
+    "202201/CAGEDEXC202201.7z": {
+      "competencia_pasta": "202201",
+      "tipo": "EXC",
+      "arquivo": "CAGEDEXC202201.7z",
+      "tamanho_bytes": 109749,
+      "linhas_es": 138,
+      "coletado_em": "2026-12-06 22:38:46"
+    },
+    "202201/CAGEDFOR202201.7z": {
+      "competencia_pasta": "202201",
+      "tipo": "FOR",
+      "arquivo": "CAGEDFOR202201.7z",
+      "tamanho_bytes": 2015280,
+      "linhas_es": 2896,
+      "coletado_em": "2026-12-06 22:38:43"
+    },
+    "202201/CAGEDMOV202201.7z": {
+      "competencia_pasta": "202201",
+      "tipo": "MOV",
+      "arquivo": "CAGEDMOV202201.7z",
+      "tamanho_bytes": 43217451,
+      "linhas_es": 69452,
+      "coletado_em": "2026-12-06 22:38:38"
+    },
+    "202202/CAGEDEXC202202.7z": {
+      "competencia_pasta": "202202",
+      "tipo": "EXC",
+      "arquivo": "CAGEDEXC202202.7z",
+      "tamanho_bytes": 115755,
+      "linhas_es": 126,
+      "coletado_em": "2026-12-06 22:37:38"
+    },
+    "202202/CAGEDFOR202202.7z": {
+      "competencia_pasta": "202202",
+      "tipo": "FOR",
+      "arquivo": "CAGEDFOR202202.7z",
+      "tamanho_bytes": 1777602,
+      "linhas_es": 3772,
+      "coletado_em": "2026-12-06 22:37:35"
+    },
+    "202202/CAGEDMOV202202.7z": {
+      "competencia_pasta": "202202",
+      "tipo": "MOV",
+      "arquivo": "CAGEDMOV202202.7z",
+      "tamanho_bytes": 47209395,
+      "linhas_es": 76177,
+      "coletado_em": "2026-12-06 22:37:31"
+    },
+    "202203/CAGEDEXC202203.7z": {
+      "competencia_pasta": "202203",
+      "tipo": "EXC",
+      "arquivo": "CAGEDEXC202203.7z",
+      "tamanho_bytes": 110010,
+      "linhas_es": 178,
+      "coletado_em": "2026-12-06 22:36:21"
+    },
+    "202203/CAGEDFOR202203.7z": {
+      "competencia_pasta": "202203",
+      "tipo": "FOR",
+      "arquivo": "CAGEDFOR202203.7z",
+      "tamanho_bytes": 1890410,
+      "linhas_es": 3514,
+      "coletado_em": "2026-12-06 22:36:18"
+    },
+    "202203/CAGEDMOV202203.7z": {
+      "competencia_pasta": "202203",
+      "tipo": "MOV",
+      "arquivo": "CAGEDMOV202203.7z",
+      "tamanho_bytes": 48101588,
+      "linhas_es": 74777,
+      "coletado_em": "2026-12-06 22:36:13"
+    },
+    "202204/CAGEDEXC202204.7z": {
+      "competencia_pasta": "202204",
+      "tipo": "EXC",
+      "arquivo": "CAGEDEXC202204.7z",
+      "tamanho_bytes": 93514,
+      "linhas_es": 98,
+      "coletado_em": "2026-12-06 22:35:09"
+    },
+    "202204/CAGEDFOR202204.7z": {
+      "competencia_pasta": "202204",
+      "tipo": "FOR",
+      "arquivo": "CAGEDFOR202204.7z",
+      "tamanho_bytes": 1897736,
+      "linhas_es": 3570,
+      "coletado_em": "2026-12-06 22:35:07"
+    },
+    "202204/CAGEDMOV202204.7z": {
+      "competencia_pasta": "202204",
+      "tipo": "MOV",
+      "arquivo": "CAGEDMOV202204.7z",
+      "tamanho_bytes": 44867258,
+      "linhas_es": 73093,
+      "coletado_em": "2026-12-06 22:35:02"
+    },
+    "202205/CAGEDEXC202205.7z": {
+      "competencia_pasta": "202205",
+      "tipo": "EXC",
+      "arquivo": "CAGEDEXC202205.7z",
+      "tamanho_bytes": 87117,
+      "linhas_es": 128,
+      "coletado_em": "2026-12-06 22:33:59"
+    },
+    "202205/CAGEDFOR202205.7z": {
+      "competencia_pasta": "202205",
+      "tipo": "FOR",
+      "arquivo": "CAGEDFOR202205.7z",
+      "tamanho_bytes": 513923,
+      "linhas_es": 584,
+      "coletado_em": "2026-12-06 22:33:56"
+    },
+    "202205/CAGEDMOV202205.7z": {
+      "competencia_pasta": "202205",
+      "tipo": "MOV",
+      "arquivo": "CAGEDMOV202205.7z",
+      "tamanho_bytes": 46524124,
+      "linhas_es": 85740,
+      "coletado_em": "2026-12-06 22:33:53"
+    },
+    "202206/CAGEDEXC202206.7z": {
+      "competencia_pasta": "202206",
+      "tipo": "EXC",
+      "arquivo": "CAGEDEXC202206.7z",
+      "tamanho_bytes": 83126,
+      "linhas_es": 159,
+      "coletado_em": "2026-12-06 22:32:51"
+    },
+    "202206/CAGEDFOR202206.7z": {
+      "competencia_pasta": "202206",
+      "tipo": "FOR",
+      "arquivo": "CAGEDFOR202206.7z",
+      "tamanho_bytes": 1167215,
+      "linhas_es": 1714,
+      "coletado_em": "2026-12-06 22:32:49"
+    },
+    "202206/CAGEDMOV202206.7z": {
+      "competencia_pasta": "202206",
+      "tipo": "MOV",
+      "arquivo": "CAGEDMOV202206.7z",
+      "tamanho_bytes": 44999866,
+      "linhas_es": 76442,
+      "coletado_em": "2026-12-06 22:32:45"
+    },
+    "202207/CAGEDEXC202207.7z": {
+      "competencia_pasta": "202207",
+      "tipo": "EXC",
+      "arquivo": "CAGEDEXC202207.7z",
+      "tamanho_bytes": 83399,
+      "linhas_es": 91,
+      "coletado_em": "2026-12-06 22:31:42"
+    },
+    "202207/CAGEDFOR202207.7z": {
+      "competencia_pasta": "202207",
+      "tipo": "FOR",
+      "arquivo": "CAGEDFOR202207.7z",
+      "tamanho_bytes": 878601,
+      "linhas_es": 1141,
+      "coletado_em": "2026-12-06 22:31:39"
+    },
+    "202207/CAGEDMOV202207.7z": {
+      "competencia_pasta": "202207",
+      "tipo": "MOV",
+      "arquivo": "CAGEDMOV202207.7z",
+      "tamanho_bytes": 45429180,
+      "linhas_es": 74616,
+      "coletado_em": "2026-12-06 22:31:36"
+    },
+    "202208/CAGEDEXC202208.7z": {
+      "competencia_pasta": "202208",
+      "tipo": "EXC",
+      "arquivo": "CAGEDEXC202208.7z",
+      "tamanho_bytes": 74406,
+      "linhas_es": 64,
+      "coletado_em": "2026-12-06 22:30:27"
+    },
+    "202208/CAGEDFOR202208.7z": {
+      "competencia_pasta": "202208",
+      "tipo": "FOR",
+      "arquivo": "CAGEDFOR202208.7z",
+      "tamanho_bytes": 1082886,
+      "linhas_es": 1725,
+      "coletado_em": "2026-12-06 22:30:24"
+    },
+    "202208/CAGEDMOV202208.7z": {
+      "competencia_pasta": "202208",
+      "tipo": "MOV",
+      "arquivo": "CAGEDMOV202208.7z",
+      "tamanho_bytes": 48975744,
+      "linhas_es": 80603,
+      "coletado_em": "2026-12-06 22:30:20"
+    },
+    "202209/CAGEDEXC202209.7z": {
+      "competencia_pasta": "202209",
+      "tipo": "EXC",
+      "arquivo": "CAGEDEXC202209.7z",
+      "tamanho_bytes": 79439,
+      "linhas_es": 219,
+      "coletado_em": "2026-12-06 22:29:16"
+    },
+    "202209/CAGEDFOR202209.7z": {
+      "competencia_pasta": "202209",
+      "tipo": "FOR",
+      "arquivo": "CAGEDFOR202209.7z",
+      "tamanho_bytes": 694910,
+      "linhas_es": 982,
+      "coletado_em": "2026-12-06 22:29:13"
+    },
+    "202209/CAGEDMOV202209.7z": {
+      "competencia_pasta": "202209",
+      "tipo": "MOV",
+      "arquivo": "CAGEDMOV202209.7z",
+      "tamanho_bytes": 45611759,
+      "linhas_es": 74389,
+      "coletado_em": "2026-12-06 22:29:09"
+    },
+    "202210/CAGEDEXC202210.7z": {
+      "competencia_pasta": "202210",
+      "tipo": "EXC",
+      "arquivo": "CAGEDEXC202210.7z",
+      "tamanho_bytes": 81823,
+      "linhas_es": 173,
+      "coletado_em": "2026-12-06 22:28:08"
+    },
+    "202210/CAGEDFOR202210.7z": {
+      "competencia_pasta": "202210",
+      "tipo": "FOR",
+      "arquivo": "CAGEDFOR202210.7z",
+      "tamanho_bytes": 883978,
+      "linhas_es": 989,
+      "coletado_em": "2026-12-06 22:28:05"
+    },
+    "202210/CAGEDMOV202210.7z": {
+      "competencia_pasta": "202210",
+      "tipo": "MOV",
+      "arquivo": "CAGEDMOV202210.7z",
+      "tamanho_bytes": 43580858,
+      "linhas_es": 71856,
+      "coletado_em": "2026-12-06 22:28:01"
+    },
+    "202211/CAGEDEXC202211.7z": {
+      "competencia_pasta": "202211",
+      "tipo": "EXC",
+      "arquivo": "CAGEDEXC202211.7z",
+      "tamanho_bytes": 84279,
+      "linhas_es": 123,
+      "coletado_em": "2026-12-06 22:27:00"
+    },
+    "202211/CAGEDFOR202211.7z": {
+      "competencia_pasta": "202211",
+      "tipo": "FOR",
+      "arquivo": "CAGEDFOR202211.7z",
+      "tamanho_bytes": 840717,
+      "linhas_es": 946,
+      "coletado_em": "2026-12-06 22:26:58"
+    },
+    "202211/CAGEDMOV202211.7z": {
+      "competencia_pasta": "202211",
+      "tipo": "MOV",
+      "arquivo": "CAGEDMOV202211.7z",
+      "tamanho_bytes": 42601431,
+      "linhas_es": 69309,
+      "coletado_em": "2026-12-06 22:26:54"
+    },
+    "202212/CAGEDEXC202212.7z": {
+      "competencia_pasta": "202212",
+      "tipo": "EXC",
+      "arquivo": "CAGEDEXC202212.7z",
+      "tamanho_bytes": 90099,
+      "linhas_es": 85,
+      "coletado_em": "2026-12-06 22:25:57"
+    },
+    "202212/CAGEDFOR202212.7z": {
+      "competencia_pasta": "202212",
+      "tipo": "FOR",
+      "arquivo": "CAGEDFOR202212.7z",
+      "tamanho_bytes": 849822,
+      "linhas_es": 1092,
+      "coletado_em": "2026-12-06 22:25:54"
+    },
+    "202212/CAGEDMOV202212.7z": {
+      "competencia_pasta": "202212",
+      "tipo": "MOV",
+      "arquivo": "CAGEDMOV202212.7z",
+      "tamanho_bytes": 40425035,
+      "linhas_es": 67635,
+      "coletado_em": "2026-12-06 22:25:51"
+    },
+    "202301/CAGEDEXC202301.7z": {
+      "competencia_pasta": "202301",
+      "tipo": "EXC",
+      "arquivo": "CAGEDEXC202301.7z",
+      "tamanho_bytes": 102254,
+      "linhas_es": 138,
+      "coletado_em": "2026-12-06 22:24:56"
+    },
+    "202301/CAGEDFOR202301.7z": {
+      "competencia_pasta": "202301",
+      "tipo": "FOR",
+      "arquivo": "CAGEDFOR202301.7z",
+      "tamanho_bytes": 1016110,
+      "linhas_es": 1350,
+      "coletado_em": "2026-12-06 22:24:53"
+    },
+    "202301/CAGEDMOV202301.7z": {
+      "competencia_pasta": "202301",
+      "tipo": "MOV",
+      "arquivo": "CAGEDMOV202301.7z",
+      "tamanho_bytes": 46719858,
+      "linhas_es": 77885,
+      "coletado_em": "2026-12-06 22:24:49"
+    },
+    "202302/CAGEDEXC202302.7z": {
+      "competencia_pasta": "202302",
+      "tipo": "EXC",
+      "arquivo": "CAGEDEXC202302.7z",
+      "tamanho_bytes": 82080,
+      "linhas_es": 98,
+      "coletado_em": "2026-12-06 22:23:47"
+    },
+    "202302/CAGEDFOR202302.7z": {
+      "competencia_pasta": "202302",
+      "tipo": "FOR",
+      "arquivo": "CAGEDFOR202302.7z",
+      "tamanho_bytes": 900906,
+      "linhas_es": 1056,
+      "coletado_em": "2026-12-06 22:23:44"
+    },
+    "202302/CAGEDMOV202302.7z": {
+      "competencia_pasta": "202302",
+      "tipo": "MOV",
+      "arquivo": "CAGEDMOV202302.7z",
+      "tamanho_bytes": 46755851,
+      "linhas_es": 75170,
+      "coletado_em": "2026-12-06 22:23:41"
+    },
+    "202303/CAGEDEXC202303.7z": {
+      "competencia_pasta": "202303",
+      "tipo": "EXC",
+      "arquivo": "CAGEDEXC202303.7z",
+      "tamanho_bytes": 107254,
+      "linhas_es": 120,
+      "coletado_em": "2026-12-06 22:22:39"
+    },
+    "202303/CAGEDFOR202303.7z": {
+      "competencia_pasta": "202303",
+      "tipo": "FOR",
+      "arquivo": "CAGEDFOR202303.7z",
+      "tamanho_bytes": 787292,
+      "linhas_es": 1216,
+      "coletado_em": "2026-12-06 22:22:36"
+    },
+    "202303/CAGEDMOV202303.7z": {
+      "competencia_pasta": "202303",
+      "tipo": "MOV",
+      "arquivo": "CAGEDMOV202303.7z",
+      "tamanho_bytes": 52898207,
+      "linhas_es": 88466,
+      "coletado_em": "2026-12-06 22:22:33"
+    },
+    "202304/CAGEDEXC202304.7z": {
+      "competencia_pasta": "202304",
+      "tipo": "EXC",
+      "arquivo": "CAGEDEXC202304.7z",
+      "tamanho_bytes": 90599,
+      "linhas_es": 110,
+      "coletado_em": "2026-12-06 22:21:24"
+    },
+    "202304/CAGEDFOR202304.7z": {
+      "competencia_pasta": "202304",
+      "tipo": "FOR",
+      "arquivo": "CAGEDFOR202304.7z",
+      "tamanho_bytes": 895379,
+      "linhas_es": 925,
+      "coletado_em": "2026-12-06 22:21:21"
+    },
+    "202304/CAGEDMOV202304.7z": {
+      "competencia_pasta": "202304",
+      "tipo": "MOV",
+      "arquivo": "CAGEDMOV202304.7z",
+      "tamanho_bytes": 45282290,
+      "linhas_es": 74511,
+      "coletado_em": "2026-12-06 22:21:17"
+    },
+    "202305/CAGEDEXC202305.7z": {
+      "competencia_pasta": "202305",
+      "tipo": "EXC",
+      "arquivo": "CAGEDEXC202305.7z",
+      "tamanho_bytes": 109689,
+      "linhas_es": 117,
+      "coletado_em": "2026-12-06 22:20:17"
+    },
+    "202305/CAGEDFOR202305.7z": {
+      "competencia_pasta": "202305",
+      "tipo": "FOR",
+      "arquivo": "CAGEDFOR202305.7z",
+      "tamanho_bytes": 960433,
+      "linhas_es": 1270,
+      "coletado_em": "2026-12-06 22:20:14"
+    },
+    "202305/CAGEDMOV202305.7z": {
+      "competencia_pasta": "202305",
+      "tipo": "MOV",
+      "arquivo": "CAGEDMOV202305.7z",
+      "tamanho_bytes": 49004467,
+      "linhas_es": 94263,
+      "coletado_em": "2026-12-06 22:20:10"
+    },
+    "202306/CAGEDEXC202306.7z": {
+      "competencia_pasta": "202306",
+      "tipo": "EXC",
+      "arquivo": "CAGEDEXC202306.7z",
+      "tamanho_bytes": 109477,
+      "linhas_es": 140,
+      "coletado_em": "2026-12-06 22:19:05"
+    },
+    "202306/CAGEDFOR202306.7z": {
+      "competencia_pasta": "202306",
+      "tipo": "FOR",
+      "arquivo": "CAGEDFOR202306.7z",
+      "tamanho_bytes": 783722,
+      "linhas_es": 833,
+      "coletado_em": "2026-12-06 22:19:02"
+    },
+    "202306/CAGEDMOV202306.7z": {
+      "competencia_pasta": "202306",
+      "tipo": "MOV",
+      "arquivo": "CAGEDMOV202306.7z",
+      "tamanho_bytes": 46886297,
+      "linhas_es": 84526,
+      "coletado_em": "2026-12-06 22:18:59"
+    },
+    "202307/CAGEDEXC202307.7z": {
+      "competencia_pasta": "202307",
+      "tipo": "EXC",
+      "arquivo": "CAGEDEXC202307.7z",
+      "tamanho_bytes": 101733,
+      "linhas_es": 131,
+      "coletado_em": "2026-12-06 22:17:53"
+    },
+    "202307/CAGEDFOR202307.7z": {
+      "competencia_pasta": "202307",
+      "tipo": "FOR",
+      "arquivo": "CAGEDFOR202307.7z",
+      "tamanho_bytes": 764043,
+      "linhas_es": 806,
+      "coletado_em": "2026-12-06 22:17:50"
+    },
+    "202307/CAGEDMOV202307.7z": {
+      "competencia_pasta": "202307",
+      "tipo": "MOV",
+      "arquivo": "CAGEDMOV202307.7z",
+      "tamanho_bytes": 46260497,
+      "linhas_es": 82163,
+      "coletado_em": "2026-12-06 22:17:47"
+    },
+    "202308/CAGEDEXC202308.7z": {
+      "competencia_pasta": "202308",
+      "tipo": "EXC",
+      "arquivo": "CAGEDEXC202308.7z",
+      "tamanho_bytes": 98717,
+      "linhas_es": 108,
+      "coletado_em": "2026-12-06 22:16:45"
+    },
+    "202308/CAGEDFOR202308.7z": {
+      "competencia_pasta": "202308",
+      "tipo": "FOR",
+      "arquivo": "CAGEDFOR202308.7z",
+      "tamanho_bytes": 621330,
+      "linhas_es": 712,
+      "coletado_em": "2026-12-06 22:16:43"
+    },
+    "202308/CAGEDMOV202308.7z": {
+      "competencia_pasta": "202308",
+      "tipo": "MOV",
+      "arquivo": "CAGEDMOV202308.7z",
+      "tamanho_bytes": 50031370,
+      "linhas_es": 87263,
+      "coletado_em": "2026-12-06 22:16:39"
+    },
+    "202309/CAGEDEXC202309.7z": {
+      "competencia_pasta": "202309",
+      "tipo": "EXC",
+      "arquivo": "CAGEDEXC202309.7z",
+      "tamanho_bytes": 95591,
+      "linhas_es": 124,
+      "coletado_em": "2026-12-06 22:15:30"
+    },
+    "202309/CAGEDFOR202309.7z": {
+      "competencia_pasta": "202309",
+      "tipo": "FOR",
+      "arquivo": "CAGEDFOR202309.7z",
+      "tamanho_bytes": 509217,
+      "linhas_es": 593,
+      "coletado_em": "2026-12-06 22:15:28"
+    },
+    "202309/CAGEDMOV202309.7z": {
+      "competencia_pasta": "202309",
+      "tipo": "MOV",
+      "arquivo": "CAGEDMOV202309.7z",
+      "tamanho_bytes": 45365331,
+      "linhas_es": 76235,
+      "coletado_em": "2026-12-06 22:15:24"
+    },
+    "202310/CAGEDEXC202310.7z": {
+      "competencia_pasta": "202310",
+      "tipo": "EXC",
+      "arquivo": "CAGEDEXC202310.7z",
+      "tamanho_bytes": 111626,
+      "linhas_es": 70,
+      "coletado_em": "2026-12-06 22:14:23"
+    },
+    "202310/CAGEDFOR202310.7z": {
+      "competencia_pasta": "202310",
+      "tipo": "FOR",
+      "arquivo": "CAGEDFOR202310.7z",
+      "tamanho_bytes": 824791,
+      "linhas_es": 1027,
+      "coletado_em": "2026-12-06 22:14:20"
+    },
+    "202310/CAGEDMOV202310.7z": {
+      "competencia_pasta": "202310",
+      "tipo": "MOV",
+      "arquivo": "CAGEDMOV202310.7z",
+      "tamanho_bytes": 46890697,
+      "linhas_es": 78858,
+      "coletado_em": "2026-12-06 22:14:16"
+    },
+    "202311/CAGEDEXC202311.7z": {
+      "competencia_pasta": "202311",
+      "tipo": "EXC",
+      "arquivo": "CAGEDEXC202311.7z",
+      "tamanho_bytes": 100584,
+      "linhas_es": 141,
+      "coletado_em": "2026-12-06 22:13:14"
+    },
+    "202311/CAGEDFOR202311.7z": {
+      "competencia_pasta": "202311",
+      "tipo": "FOR",
+      "arquivo": "CAGEDFOR202311.7z",
+      "tamanho_bytes": 722655,
+      "linhas_es": 852,
+      "coletado_em": "2026-12-06 22:13:11"
+    },
+    "202311/CAGEDMOV202311.7z": {
+      "competencia_pasta": "202311",
+      "tipo": "MOV",
+      "arquivo": "CAGEDMOV202311.7z",
+      "tamanho_bytes": 45657398,
+      "linhas_es": 77582,
+      "coletado_em": "2026-12-06 22:13:08"
+    },
+    "202312/CAGEDEXC202312.7z": {
+      "competencia_pasta": "202312",
+      "tipo": "EXC",
+      "arquivo": "CAGEDEXC202312.7z",
+      "tamanho_bytes": 96710,
+      "linhas_es": 71,
+      "coletado_em": "2026-12-06 22:12:07"
+    },
+    "202312/CAGEDFOR202312.7z": {
+      "competencia_pasta": "202312",
+      "tipo": "FOR",
+      "arquivo": "CAGEDFOR202312.7z",
+      "tamanho_bytes": 588448,
+      "linhas_es": 765,
+      "coletado_em": "2026-12-06 22:12:05"
+    },
+    "202312/CAGEDMOV202312.7z": {
+      "competencia_pasta": "202312",
+      "tipo": "MOV",
+      "arquivo": "CAGEDMOV202312.7z",
+      "tamanho_bytes": 43449338,
+      "linhas_es": 75470,
+      "coletado_em": "2026-12-06 22:12:01"
+    },
+    "202401/CAGEDEXC202401.7z": {
+      "competencia_pasta": "202401",
+      "tipo": "EXC",
+      "arquivo": "CAGEDEXC202401.7z",
+      "tamanho_bytes": 93559,
+      "linhas_es": 300,
+      "coletado_em": "2026-12-06 22:11:03"
+    },
+    "202401/CAGEDFOR202401.7z": {
+      "competencia_pasta": "202401",
+      "tipo": "FOR",
+      "arquivo": "CAGEDFOR202401.7z",
+      "tamanho_bytes": 574052,
+      "linhas_es": 789,
+      "coletado_em": "2026-12-06 22:11:00"
+    },
+    "202401/CAGEDMOV202401.7z": {
+      "competencia_pasta": "202401",
+      "tipo": "MOV",
+      "arquivo": "CAGEDMOV202401.7z",
+      "tamanho_bytes": 50252445,
+      "linhas_es": 84182,
+      "coletado_em": "2026-12-06 22:10:57"
+    },
+    "202402/CAGEDEXC202402.7z": {
+      "competencia_pasta": "202402",
+      "tipo": "EXC",
+      "arquivo": "CAGEDEXC202402.7z",
+      "tamanho_bytes": 102846,
+      "linhas_es": 105,
+      "coletado_em": "2026-12-06 22:09:50"
+    },
+    "202402/CAGEDFOR202402.7z": {
+      "competencia_pasta": "202402",
+      "tipo": "FOR",
+      "arquivo": "CAGEDFOR202402.7z",
+      "tamanho_bytes": 1037816,
+      "linhas_es": 1382,
+      "coletado_em": "2026-12-06 22:09:47"
+    },
+    "202402/CAGEDMOV202402.7z": {
+      "competencia_pasta": "202402",
+      "tipo": "MOV",
+      "arquivo": "CAGEDMOV202402.7z",
+      "tamanho_bytes": 53343727,
+      "linhas_es": 86962,
+      "coletado_em": "2026-12-06 22:09:43"
+    },
+    "202403/CAGEDEXC202403.7z": {
+      "competencia_pasta": "202403",
+      "tipo": "EXC",
+      "arquivo": "CAGEDEXC202403.7z",
+      "tamanho_bytes": 116349,
+      "linhas_es": 93,
+      "coletado_em": "2026-12-06 22:08:34"
+    },
+    "202403/CAGEDFOR202403.7z": {
+      "competencia_pasta": "202403",
+      "tipo": "FOR",
+      "arquivo": "CAGEDFOR202403.7z",
+      "tamanho_bytes": 665608,
+      "linhas_es": 737,
+      "coletado_em": "2026-12-06 22:08:31"
+    },
+    "202403/CAGEDMOV202403.7z": {
+      "competencia_pasta": "202403",
+      "tipo": "MOV",
+      "arquivo": "CAGEDMOV202403.7z",
+      "tamanho_bytes": 54276556,
+      "linhas_es": 92233,
+      "coletado_em": "2026-12-06 22:08:26"
+    },
+    "202404/CAGEDEXC202404.7z": {
+      "competencia_pasta": "202404",
+      "tipo": "EXC",
+      "arquivo": "CAGEDEXC202404.7z",
+      "tamanho_bytes": 120261,
+      "linhas_es": 140,
+      "coletado_em": "2026-12-06 22:07:05"
+    },
+    "202404/CAGEDFOR202404.7z": {
+      "competencia_pasta": "202404",
+      "tipo": "FOR",
+      "arquivo": "CAGEDFOR202404.7z",
+      "tamanho_bytes": 700503,
+      "linhas_es": 865,
+      "coletado_em": "2026-12-06 22:07:03"
+    },
+    "202404/CAGEDMOV202404.7z": {
+      "competencia_pasta": "202404",
+      "tipo": "MOV",
+      "arquivo": "CAGEDMOV202404.7z",
+      "tamanho_bytes": 54334120,
+      "linhas_es": 95777,
+      "coletado_em": "2026-12-06 22:06:59"
+    },
+    "202405/CAGEDEXC202405.7z": {
+      "competencia_pasta": "202405",
+      "tipo": "EXC",
+      "arquivo": "CAGEDEXC202405.7z",
+      "tamanho_bytes": 122725,
+      "linhas_es": 99,
+      "coletado_em": "2026-12-06 22:05:42"
+    },
+    "202405/CAGEDFOR202405.7z": {
+      "competencia_pasta": "202405",
+      "tipo": "FOR",
+      "arquivo": "CAGEDFOR202405.7z",
+      "tamanho_bytes": 618522,
+      "linhas_es": 759,
+      "coletado_em": "2026-12-06 22:05:40"
+    },
+    "202405/CAGEDMOV202405.7z": {
+      "competencia_pasta": "202405",
+      "tipo": "MOV",
+      "arquivo": "CAGEDMOV202405.7z",
+      "tamanho_bytes": 52013075,
+      "linhas_es": 98523,
+      "coletado_em": "2026-12-06 22:05:36"
+    },
+    "202406/CAGEDEXC202406.7z": {
+      "competencia_pasta": "202406",
+      "tipo": "EXC",
+      "arquivo": "CAGEDEXC202406.7z",
+      "tamanho_bytes": 112635,
+      "linhas_es": 117,
+      "coletado_em": "2026-12-06 22:04:28"
+    },
+    "202406/CAGEDFOR202406.7z": {
+      "competencia_pasta": "202406",
+      "tipo": "FOR",
+      "arquivo": "CAGEDFOR202406.7z",
+      "tamanho_bytes": 657045,
+      "linhas_es": 899,
+      "coletado_em": "2026-12-06 22:04:25"
+    },
+    "202406/CAGEDMOV202406.7z": {
+      "competencia_pasta": "202406",
+      "tipo": "MOV",
+      "arquivo": "CAGEDMOV202406.7z",
+      "tamanho_bytes": 50057151,
+      "linhas_es": 90533,
+      "coletado_em": "2026-12-06 22:04:21"
+    },
+    "202407/CAGEDEXC202407.7z": {
+      "competencia_pasta": "202407",
+      "tipo": "EXC",
+      "arquivo": "CAGEDEXC202407.7z",
+      "tamanho_bytes": 109634,
+      "linhas_es": 99,
+      "coletado_em": "2026-12-06 22:03:15"
+    },
+    "202407/CAGEDFOR202407.7z": {
+      "competencia_pasta": "202407",
+      "tipo": "FOR",
+      "arquivo": "CAGEDFOR202407.7z",
+      "tamanho_bytes": 588539,
+      "linhas_es": 620,
+      "coletado_em": "2026-12-06 22:03:13"
+    },
+    "202407/CAGEDMOV202407.7z": {
+      "competencia_pasta": "202407",
+      "tipo": "MOV",
+      "arquivo": "CAGEDMOV202407.7z",
+      "tamanho_bytes": 53309299,
+      "linhas_es": 98781,
+      "coletado_em": "2026-12-06 22:03:09"
+    },
+    "202408/CAGEDEXC202408.7z": {
+      "competencia_pasta": "202408",
+      "tipo": "EXC",
+      "arquivo": "CAGEDEXC202408.7z",
+      "tamanho_bytes": 99861,
+      "linhas_es": 143,
+      "coletado_em": "2026-12-06 22:01:56"
+    },
+    "202408/CAGEDFOR202408.7z": {
+      "competencia_pasta": "202408",
+      "tipo": "FOR",
+      "arquivo": "CAGEDFOR202408.7z",
+      "tamanho_bytes": 523329,
+      "linhas_es": 673,
+      "coletado_em": "2026-12-06 22:01:54"
+    },
+    "202408/CAGEDMOV202408.7z": {
+      "competencia_pasta": "202408",
+      "tipo": "MOV",
+      "arquivo": "CAGEDMOV202408.7z",
+      "tamanho_bytes": 53870229,
+      "linhas_es": 94817,
+      "coletado_em": "2026-12-06 22:01:49"
+    },
+    "202409/CAGEDEXC202409.7z": {
+      "competencia_pasta": "202409",
+      "tipo": "EXC",
+      "arquivo": "CAGEDEXC202409.7z",
+      "tamanho_bytes": 104037,
+      "linhas_es": 115,
+      "coletado_em": "2026-12-06 22:00:38"
+    },
+    "202409/CAGEDFOR202409.7z": {
+      "competencia_pasta": "202409",
+      "tipo": "FOR",
+      "arquivo": "CAGEDFOR202409.7z",
+      "tamanho_bytes": 586593,
+      "linhas_es": 804,
+      "coletado_em": "2026-12-06 22:00:36"
+    },
+    "202409/CAGEDMOV202409.7z": {
+      "competencia_pasta": "202409",
+      "tipo": "MOV",
+      "arquivo": "CAGEDMOV202409.7z",
+      "tamanho_bytes": 51790288,
+      "linhas_es": 86979,
+      "coletado_em": "2026-12-06 22:00:31"
+    },
+    "202410/CAGEDEXC202410.7z": {
+      "competencia_pasta": "202410",
+      "tipo": "EXC",
+      "arquivo": "CAGEDEXC202410.7z",
+      "tamanho_bytes": 105951,
+      "linhas_es": 120,
+      "coletado_em": "2026-12-06 21:59:16"
+    },
+    "202410/CAGEDFOR202410.7z": {
+      "competencia_pasta": "202410",
+      "tipo": "FOR",
+      "arquivo": "CAGEDFOR202410.7z",
+      "tamanho_bytes": 554962,
+      "linhas_es": 627,
+      "coletado_em": "2026-12-06 21:59:13"
+    },
+    "202410/CAGEDMOV202410.7z": {
+      "competencia_pasta": "202410",
+      "tipo": "MOV",
+      "arquivo": "CAGEDMOV202410.7z",
+      "tamanho_bytes": 54686311,
+      "linhas_es": 93198,
+      "coletado_em": "2026-12-06 21:59:09"
+    },
+    "202411/CAGEDEXC202411.7z": {
+      "competencia_pasta": "202411",
+      "tipo": "EXC",
+      "arquivo": "CAGEDEXC202411.7z",
+      "tamanho_bytes": 88855,
+      "linhas_es": 76,
+      "coletado_em": "2026-12-06 21:57:57"
+    },
+    "202411/CAGEDFOR202411.7z": {
+      "competencia_pasta": "202411",
+      "tipo": "FOR",
+      "arquivo": "CAGEDFOR202411.7z",
+      "tamanho_bytes": 455124,
+      "linhas_es": 547,
+      "coletado_em": "2026-12-06 21:57:55"
+    },
+    "202411/CAGEDMOV202411.7z": {
+      "competencia_pasta": "202411",
+      "tipo": "MOV",
+      "arquivo": "CAGEDMOV202411.7z",
+      "tamanho_bytes": 48630492,
+      "linhas_es": 83651,
+      "coletado_em": "2026-12-06 21:57:51"
+    },
+    "202412/CAGEDEXC202412.7z": {
+      "competencia_pasta": "202412",
+      "tipo": "EXC",
+      "arquivo": "CAGEDEXC202412.7z",
+      "tamanho_bytes": 71107,
+      "linhas_es": 109,
+      "coletado_em": "2026-12-06 21:56:47"
+    },
+    "202412/CAGEDFOR202412.7z": {
+      "competencia_pasta": "202412",
+      "tipo": "FOR",
+      "arquivo": "CAGEDFOR202412.7z",
+      "tamanho_bytes": 533176,
+      "linhas_es": 725,
+      "coletado_em": "2026-12-06 21:56:44"
+    },
+    "202412/CAGEDMOV202412.7z": {
+      "competencia_pasta": "202412",
+      "tipo": "MOV",
+      "arquivo": "CAGEDMOV202412.7z",
+      "tamanho_bytes": 45136741,
+      "linhas_es": 76622,
+      "coletado_em": "2026-12-06 21:56:41"
+    },
+    "202501/CAGEDEXC202501.7z": {
+      "competencia_pasta": "202501",
+      "tipo": "EXC",
+      "arquivo": "CAGEDEXC202501.7z",
+      "tamanho_bytes": 104511,
+      "linhas_es": 100,
+      "coletado_em": "2026-12-06 21:55:35"
+    },
+    "202501/CAGEDFOR202501.7z": {
+      "competencia_pasta": "202501",
+      "tipo": "FOR",
+      "arquivo": "CAGEDFOR202501.7z",
+      "tamanho_bytes": 544766,
+      "linhas_es": 674,
+      "coletado_em": "2026-12-06 21:55:32"
+    },
+    "202501/CAGEDMOV202501.7z": {
+      "competencia_pasta": "202501",
+      "tipo": "MOV",
+      "arquivo": "CAGEDMOV202501.7z",
+      "tamanho_bytes": 55719173,
+      "linhas_es": 94013,
+      "coletado_em": "2026-12-06 21:55:28"
+    },
+    "202502/CAGEDEXC202502.7z": {
+      "competencia_pasta": "202502",
+      "tipo": "EXC",
+      "arquivo": "CAGEDEXC202502.7z",
+      "tamanho_bytes": 101816,
+      "linhas_es": 133,
+      "coletado_em": "2026-12-06 21:54:14"
+    },
+    "202502/CAGEDFOR202502.7z": {
+      "competencia_pasta": "202502",
+      "tipo": "FOR",
+      "arquivo": "CAGEDFOR202502.7z",
+      "tamanho_bytes": 762643,
+      "linhas_es": 960,
+      "coletado_em": "2026-12-06 21:54:11"
+    },
+    "202502/CAGEDMOV202502.7z": {
+      "competencia_pasta": "202502",
+      "tipo": "MOV",
+      "arquivo": "CAGEDMOV202502.7z",
+      "tamanho_bytes": 60011810,
+      "linhas_es": 103554,
+      "coletado_em": "2026-12-06 21:54:08"
+    },
+    "202503/CAGEDEXC202503.7z": {
+      "competencia_pasta": "202503",
+      "tipo": "EXC",
+      "arquivo": "CAGEDEXC202503.7z",
+      "tamanho_bytes": 142490,
+      "linhas_es": 149,
+      "coletado_em": "2026-12-06 21:52:49"
+    },
+    "202503/CAGEDFOR202503.7z": {
+      "competencia_pasta": "202503",
+      "tipo": "FOR",
+      "arquivo": "CAGEDFOR202503.7z",
+      "tamanho_bytes": 858550,
+      "linhas_es": 986,
+      "coletado_em": "2026-12-06 21:52:46"
+    },
+    "202503/CAGEDMOV202503.7z": {
+      "competencia_pasta": "202503",
+      "tipo": "MOV",
+      "arquivo": "CAGEDMOV202503.7z",
+      "tamanho_bytes": 55662990,
+      "linhas_es": 94653,
+      "coletado_em": "2026-12-06 21:52:43"
+    },
+    "202504/CAGEDEXC202504.7z": {
+      "competencia_pasta": "202504",
+      "tipo": "EXC",
+      "arquivo": "CAGEDEXC202504.7z",
+      "tamanho_bytes": 80318,
+      "linhas_es": 91,
+      "coletado_em": "2026-12-06 21:51:30"
+    },
+    "202504/CAGEDFOR202504.7z": {
+      "competencia_pasta": "202504",
+      "tipo": "FOR",
+      "arquivo": "CAGEDFOR202504.7z",
+      "tamanho_bytes": 496301,
+      "linhas_es": 707,
+      "coletado_em": "2026-12-06 21:51:28"
+    },
+    "202504/CAGEDMOV202504.7z": {
+      "competencia_pasta": "202504",
+      "tipo": "MOV",
+      "arquivo": "CAGEDMOV202504.7z",
+      "tamanho_bytes": 54571341,
+      "linhas_es": 97155,
+      "coletado_em": "2026-12-06 21:51:25"
+    },
+    "202505/CAGEDEXC202505.7z": {
+      "competencia_pasta": "202505",
+      "tipo": "EXC",
+      "arquivo": "CAGEDEXC202505.7z",
+      "tamanho_bytes": 168980,
+      "linhas_es": 198,
+      "coletado_em": "2026-12-06 21:50:07"
+    },
+    "202505/CAGEDFOR202505.7z": {
+      "competencia_pasta": "202505",
+      "tipo": "FOR",
+      "arquivo": "CAGEDFOR202505.7z",
+      "tamanho_bytes": 1445949,
+      "linhas_es": 2403,
+      "coletado_em": "2026-12-06 21:50:05"
+    },
+    "202505/CAGEDMOV202505.7z": {
+      "competencia_pasta": "202505",
+      "tipo": "MOV",
+      "arquivo": "CAGEDMOV202505.7z",
+      "tamanho_bytes": 53785854,
+      "linhas_es": 104376,
+      "coletado_em": "2026-12-06 21:50:00"
+    },
+    "202506/CAGEDEXC202506.7z": {
+      "competencia_pasta": "202506",
+      "tipo": "EXC",
+      "arquivo": "CAGEDEXC202506.7z",
+      "tamanho_bytes": 105966,
+      "linhas_es": 119,
+      "coletado_em": "2026-12-06 21:48:48"
+    },
+    "202506/CAGEDFOR202506.7z": {
+      "competencia_pasta": "202506",
+      "tipo": "FOR",
+      "arquivo": "CAGEDFOR202506.7z",
+      "tamanho_bytes": 667427,
+      "linhas_es": 1090,
+      "coletado_em": "2026-12-06 21:48:46"
+    },
+    "202506/CAGEDMOV202506.7z": {
+      "competencia_pasta": "202506",
+      "tipo": "MOV",
+      "arquivo": "CAGEDMOV202506.7z",
+      "tamanho_bytes": 50842824,
+      "linhas_es": 95414,
+      "coletado_em": "2026-12-06 21:48:42"
+    },
+    "202507/CAGEDEXC202507.7z": {
+      "competencia_pasta": "202507",
+      "tipo": "EXC",
+      "arquivo": "CAGEDEXC202507.7z",
+      "tamanho_bytes": 126064,
+      "linhas_es": 202,
+      "coletado_em": "2026-12-06 21:47:32"
+    },
+    "202507/CAGEDFOR202507.7z": {
+      "competencia_pasta": "202507",
+      "tipo": "FOR",
+      "arquivo": "CAGEDFOR202507.7z",
+      "tamanho_bytes": 933977,
+      "linhas_es": 1262,
+      "coletado_em": "2026-12-06 21:47:29"
+    },
+    "202507/CAGEDMOV202507.7z": {
+      "competencia_pasta": "202507",
+      "tipo": "MOV",
+      "arquivo": "CAGEDMOV202507.7z",
+      "tamanho_bytes": 54073599,
+      "linhas_es": 101533,
+      "coletado_em": "2026-12-06 21:47:24"
+    },
+    "202508/CAGEDEXC202508.7z": {
+      "competencia_pasta": "202508",
+      "tipo": "EXC",
+      "arquivo": "CAGEDEXC202508.7z",
+      "tamanho_bytes": 111149,
+      "linhas_es": 94,
+      "coletado_em": "2026-12-06 21:46:09"
+    },
+    "202508/CAGEDFOR202508.7z": {
+      "competencia_pasta": "202508",
+      "tipo": "FOR",
+      "arquivo": "CAGEDFOR202508.7z",
+      "tamanho_bytes": 561394,
+      "linhas_es": 731,
+      "coletado_em": "2026-12-06 21:46:07"
+    },
+    "202508/CAGEDMOV202508.7z": {
+      "competencia_pasta": "202508",
+      "tipo": "MOV",
+      "arquivo": "CAGEDMOV202508.7z",
+      "tamanho_bytes": 53665905,
+      "linhas_es": 94992,
+      "coletado_em": "2026-12-06 21:46:04"
+    },
+    "202509/CAGEDEXC202509.7z": {
+      "competencia_pasta": "202509",
+      "tipo": "EXC",
+      "arquivo": "CAGEDEXC202509.7z",
+      "tamanho_bytes": 119675,
+      "linhas_es": 137,
+      "coletado_em": "2026-12-06 21:44:52"
+    },
+    "202509/CAGEDFOR202509.7z": {
+      "competencia_pasta": "202509",
+      "tipo": "FOR",
+      "arquivo": "CAGEDFOR202509.7z",
+      "tamanho_bytes": 655984,
+      "linhas_es": 783,
+      "coletado_em": "2026-12-06 21:44:50"
+    },
+    "202509/CAGEDMOV202509.7z": {
+      "competencia_pasta": "202509",
+      "tipo": "MOV",
+      "arquivo": "CAGEDMOV202509.7z",
+      "tamanho_bytes": 53975596,
+      "linhas_es": 93445,
+      "coletado_em": "2026-12-06 21:44:46"
+    },
+    "202510/CAGEDEXC202510.7z": {
+      "competencia_pasta": "202510",
+      "tipo": "EXC",
+      "arquivo": "CAGEDEXC202510.7z",
+      "tamanho_bytes": 125209,
+      "linhas_es": 135,
+      "coletado_em": "2026-12-06 21:43:35"
+    },
+    "202510/CAGEDFOR202510.7z": {
+      "competencia_pasta": "202510",
+      "tipo": "FOR",
+      "arquivo": "CAGEDFOR202510.7z",
+      "tamanho_bytes": 490615,
+      "linhas_es": 560,
+      "coletado_em": "2026-12-06 21:43:33"
+    },
+    "202510/CAGEDMOV202510.7z": {
+      "competencia_pasta": "202510",
+      "tipo": "MOV",
+      "arquivo": "CAGEDMOV202510.7z",
+      "tamanho_bytes": 54992736,
+      "linhas_es": 98330,
+      "coletado_em": "2026-12-06 21:43:30"
+    },
+    "202511/CAGEDEXC202511.7z": {
+      "competencia_pasta": "202511",
+      "tipo": "EXC",
+      "arquivo": "CAGEDEXC202511.7z",
+      "tamanho_bytes": 103360,
+      "linhas_es": 86,
+      "coletado_em": "2026-12-06 21:42:14"
+    },
+    "202511/CAGEDFOR202511.7z": {
+      "competencia_pasta": "202511",
+      "tipo": "FOR",
+      "arquivo": "CAGEDFOR202511.7z",
+      "tamanho_bytes": 595004,
+      "linhas_es": 607,
+      "coletado_em": "2026-12-06 21:42:12"
+    },
+    "202511/CAGEDMOV202511.7z": {
+      "competencia_pasta": "202511",
+      "tipo": "MOV",
+      "arquivo": "CAGEDMOV202511.7z",
+      "tamanho_bytes": 47598690,
+      "linhas_es": 81781,
+      "coletado_em": "2026-12-06 21:42:09"
+    },
+    "202512/CAGEDEXC202512.7z": {
+      "competencia_pasta": "202512",
+      "tipo": "EXC",
+      "arquivo": "CAGEDEXC202512.7z",
+      "tamanho_bytes": 92412,
+      "linhas_es": 58,
+      "coletado_em": "2026-12-06 21:41:05"
+    },
+    "202512/CAGEDFOR202512.7z": {
+      "competencia_pasta": "202512",
+      "tipo": "FOR",
+      "arquivo": "CAGEDFOR202512.7z",
+      "tamanho_bytes": 543024,
+      "linhas_es": 670,
+      "coletado_em": "2026-12-06 21:41:02"
+    },
+    "202512/CAGEDMOV202512.7z": {
+      "competencia_pasta": "202512",
+      "tipo": "MOV",
+      "arquivo": "CAGEDMOV202512.7z",
+      "tamanho_bytes": 44879645,
+      "linhas_es": 78846,
+      "coletado_em": "2026-12-06 21:40:57"
+    },
+    "202601/CAGEDEXC202601.7z": {
+      "competencia_pasta": "202601",
+      "tipo": "EXC",
+      "arquivo": "CAGEDEXC202601.7z",
+      "tamanho_bytes": 124303,
+      "linhas_es": 120,
+      "coletado_em": "2026-12-06 21:39:57"
+    },
+    "202601/CAGEDFOR202601.7z": {
+      "competencia_pasta": "202601",
+      "tipo": "FOR",
+      "arquivo": "CAGEDFOR202601.7z",
+      "tamanho_bytes": 633384,
+      "linhas_es": 868,
+      "coletado_em": "2026-12-06 21:39:54"
+    },
+    "202601/CAGEDMOV202601.7z": {
+      "competencia_pasta": "202601",
+      "tipo": "MOV",
+      "arquivo": "CAGEDMOV202601.7z",
+      "tamanho_bytes": 52965302,
+      "linhas_es": 94264,
+      "coletado_em": "2026-12-06 21:39:51"
+    },
+    "202602/CAGEDEXC202602.7z": {
+      "competencia_pasta": "202602",
+      "tipo": "EXC",
+      "arquivo": "CAGEDEXC202602.7z",
+      "tamanho_bytes": 137469,
+      "linhas_es": 161,
+      "coletado_em": "2026-12-06 21:38:37"
+    },
+    "202602/CAGEDFOR202602.7z": {
+      "competencia_pasta": "202602",
+      "tipo": "FOR",
+      "arquivo": "CAGEDFOR202602.7z",
+      "tamanho_bytes": 945794,
+      "linhas_es": 1289,
+      "coletado_em": "2026-12-06 21:38:34"
+    },
+    "202602/CAGEDMOV202602.7z": {
+      "competencia_pasta": "202602",
+      "tipo": "MOV",
+      "arquivo": "CAGEDMOV202602.7z",
+      "tamanho_bytes": 55543328,
+      "linhas_es": 96732,
+      "coletado_em": "2026-12-06 21:38:31"
+    },
+    "202603/CAGEDEXC202603.7z": {
+      "competencia_pasta": "202603",
+      "tipo": "EXC",
+      "arquivo": "CAGEDEXC202603.7z",
+      "tamanho_bytes": 156026,
+      "linhas_es": 126,
+      "coletado_em": "2026-12-06 21:37:17"
+    },
+    "202603/CAGEDFOR202603.7z": {
+      "competencia_pasta": "202603",
+      "tipo": "FOR",
+      "arquivo": "CAGEDFOR202603.7z",
+      "tamanho_bytes": 915687,
+      "linhas_es": 1226,
+      "coletado_em": "2026-12-06 21:37:14"
+    },
+    "202603/CAGEDMOV202603.7z": {
+      "competencia_pasta": "202603",
+      "tipo": "MOV",
+      "arquivo": "CAGEDMOV202603.7z",
+      "tamanho_bytes": 59393453,
+      "linhas_es": 105488,
+      "coletado_em": "2026-12-06 21:37:09"
+    },
+    "202604/CAGEDEXC202604.7z": {
+      "competencia_pasta": "202604",
+      "tipo": "EXC",
+      "arquivo": "CAGEDEXC202604.7z",
+      "tamanho_bytes": 140967,
+      "linhas_es": 264,
+      "coletado_em": "2026-12-06 21:35:50"
+    },
+    "202604/CAGEDFOR202604.7z": {
+      "competencia_pasta": "202604",
+      "tipo": "FOR",
+      "arquivo": "CAGEDFOR202604.7z",
+      "tamanho_bytes": 783837,
+      "linhas_es": 1039,
+      "coletado_em": "2026-12-06 21:35:47"
+    },
+    "202604/CAGEDMOV202604.7z": {
+      "competencia_pasta": "202604",
+      "tipo": "MOV",
+      "arquivo": "CAGEDMOV202604.7z",
+      "tamanho_bytes": 54955632,
+      "linhas_es": 97657,
+      "coletado_em": "2026-12-06 21:35:44"
+    },
+    "202605/CAGEDEXC202605.7z": {
+      "competencia_pasta": "202605",
+      "tipo": "EXC",
+      "arquivo": "CAGEDEXC202605.7z",
+      "tamanho_bytes": 135734,
+      "linhas_es": 133,
+      "coletado_em": "2026-12-06 21:34:28"
+    },
+    "202605/CAGEDFOR202605.7z": {
+      "competencia_pasta": "202605",
+      "tipo": "FOR",
+      "arquivo": "CAGEDFOR202605.7z",
+      "tamanho_bytes": 969575,
+      "linhas_es": 1439,
+      "coletado_em": "2026-12-06 21:34:25"
+    },
+    "202605/CAGEDMOV202605.7z": {
+      "competencia_pasta": "202605",
+      "tipo": "MOV",
+      "arquivo": "CAGEDMOV202605.7z",
+      "tamanho_bytes": 53576799,
+      "linhas_es": 107844,
+      "coletado_em": "2026-12-06 21:34:20"
+    },
+    "202606/CAGEDEXC202606.7z": {
+      "competencia_pasta": "202606",
+      "tipo": "EXC",
+      "arquivo": "CAGEDEXC202606.7z",
+      "tamanho_bytes": 121056,
+      "linhas_es": 125,
+      "coletado_em": "2026-12-06 21:33:06"
+    },
+    "202606/CAGEDFOR202606.7z": {
+      "competencia_pasta": "202606",
+      "tipo": "FOR",
+      "arquivo": "CAGEDFOR202606.7z",
+      "tamanho_bytes": 801670,
+      "linhas_es": 1358,
+      "coletado_em": "2026-12-06 21:33:03"
+    },
+    "202606/CAGEDMOV202606.7z": {
+      "competencia_pasta": "202606",
+      "tipo": "MOV",
+      "arquivo": "CAGEDMOV202606.7z",
+      "tamanho_bytes": 53059747,
+      "linhas_es": 99313,
+      "coletado_em": "2026-12-06 21:32:58"
+    },
+    "202607/CAGEDEXC202607.7z": {
+      "competencia_pasta": "202607",
+      "tipo": "EXC",
+      "arquivo": "CAGEDEXC202607.7z",
+      "tamanho_bytes": 134779,
+      "linhas_es": 121,
+      "coletado_em": "2026-12-06 21:31:43"
+    },
+    "202607/CAGEDFOR202607.7z": {
+      "competencia_pasta": "202607",
+      "tipo": "FOR",
+      "arquivo": "CAGEDFOR202607.7z",
+      "tamanho_bytes": 940069,
+      "linhas_es": 1123,
+      "coletado_em": "2026-12-06 21:31:40"
+    },
+    "202607/CAGEDMOV202607.7z": {
+      "competencia_pasta": "202607",
+      "tipo": "MOV",
+      "arquivo": "CAGEDMOV202607.7z",
+      "tamanho_bytes": 55197862,
+      "linhas_es": 103657,
+      "coletado_em": "2026-12-06 21:31:35"
+    },
+    "202608/CAGEDEXC202608.7z": {
+      "competencia_pasta": "202608",
+      "tipo": "EXC",
+      "arquivo": "CAGEDEXC202608.7z",
+      "tamanho_bytes": 137454,
+      "linhas_es": 124,
+      "coletado_em": "2026-12-06 21:30:12"
+    },
+    "202608/CAGEDFOR202608.7z": {
+      "competencia_pasta": "202608",
+      "tipo": "FOR",
+      "arquivo": "CAGEDFOR202608.7z",
+      "tamanho_bytes": 658739,
+      "linhas_es": 920,
+      "coletado_em": "2026-12-06 21:30:10"
+    },
+    "202608/CAGEDMOV202608.7z": {
+      "competencia_pasta": "202608",
+      "tipo": "MOV",
+      "arquivo": "CAGEDMOV202608.7z",
+      "tamanho_bytes": 50894750,
+      "linhas_es": 98763,
+      "coletado_em": "2026-12-06 21:30:06"
+    },
+    "202609/CAGEDEXC202609.7z": {
+      "competencia_pasta": "202609",
+      "tipo": "EXC",
+      "arquivo": "CAGEDEXC202609.7z",
+      "tamanho_bytes": 53017,
+      "linhas_es": 51,
+      "coletado_em": "2026-12-06 21:28:57"
+    },
+    "202609/CAGEDFOR202609.7z": {
+      "competencia_pasta": "202609",
+      "tipo": "FOR",
+      "arquivo": "CAGEDFOR202609.7z",
+      "tamanho_bytes": 1056240,
+      "linhas_es": 1376,
+      "coletado_em": "2026-12-06 21:28:54"
+    },
+    "202609/CAGEDMOV202609.7z": {
+      "competencia_pasta": "202609",
+      "tipo": "MOV",
+      "arquivo": "CAGEDMOV202609.7z",
+      "tamanho_bytes": 49478375,
+      "linhas_es": 91982,
+      "coletado_em": "2026-12-06 21:28:50"
+    },
+    "202610/CAGEDEXC202610.7z": {
+      "competencia_pasta": "202610",
+      "tipo": "EXC",
+      "arquivo": "CAGEDEXC202610.7z",
+      "tamanho_bytes": 20674,
+      "linhas_es": 22,
+      "coletado_em": "2026-12-06 21:27:43"
+    },
+    "202610/CAGEDFOR202610.7z": {
+      "competencia_pasta": "202610",
+      "tipo": "FOR",
+      "arquivo": "CAGEDFOR202610.7z",
+      "tamanho_bytes": 1996265,
+      "linhas_es": 2751,
+      "coletado_em": "2026-12-06 21:27:41"
+    },
     "202610/CAGEDMOV202610.7z": {
       "competencia_pasta": "202610",
       "tipo": "MOV",

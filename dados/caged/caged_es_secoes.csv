@@ -1,4 +1,1620 @@
 ﻿competencia,secao,secao_nome,grupamento,admissoes_sem_ajuste,desligamentos_sem_ajuste,saldo_sem_ajuste,admissoes_com_ajuste,desligamentos_com_ajuste,saldo_com_ajuste,saldo_fora_prazo,saldo_excluidas
+2020-01,A,"Agricultura, pecuária, produção florestal, pesca e aquicultura",Agropecuária,563,554,9,662,615,47,56,18
+2020-01,B,Indústrias extrativas,Indústria,95,142,-47,105,153,-48,3,4
+2020-01,C,Indústrias de transformação,Indústria,3630,3310,320,3794,3422,372,59,7
+2020-01,D,Eletricidade e gás,Indústria,10,13,-3,10,18,-8,-5,0
+2020-01,E,"Água, esgoto, atividades de gestão de resíduos e descontaminação",Indústria,766,506,260,766,535,231,-27,2
+2020-01,F,Construção,Construção,3187,2565,622,3370,2702,668,68,22
+2020-01,G,Comércio; reparação de veículos automotores e motocicletas,Comércio,7371,8371,-1000,7787,8785,-998,51,49
+2020-01,H,"Transporte, armazenagem e correio",Serviços,1388,1816,-428,1448,1965,-517,-78,11
+2020-01,I,Alojamento e alimentação,Serviços,1939,2339,-400,2089,2419,-330,72,2
+2020-01,J,Informação e comunicação,Serviços,477,430,47,494,462,32,-12,3
+2020-01,K,"Atividades financeiras, de seguros e serviços relacionados",Serviços,201,191,10,212,192,20,8,-2
+2020-01,L,Atividades imobiliárias,Serviços,131,103,28,144,106,38,10,0
+2020-01,M,"Atividades profissionais, científicas e técnicas",Serviços,866,767,99,924,832,92,-12,-5
+2020-01,N,Atividades administrativas e serviços complementares,Serviços,2916,2439,477,3060,2565,495,58,40
+2020-01,O,"Administração pública, defesa e seguridade social",Serviços,41,43,-2,41,44,-3,-1,0
+2020-01,P,Educação,Serviços,720,631,89,753,692,61,-24,4
+2020-01,Q,Saúde humana e serviços sociais,Serviços,1210,1141,69,1274,1201,73,9,5
+2020-01,R,"Artes, cultura, esporte e recreação",Serviços,213,121,92,223,123,100,7,-1
+2020-01,S,Outras atividades de serviços,Serviços,534,481,53,583,521,62,12,3
+2020-01,T,Serviços domésticos,Serviços,4,2,2,4,2,2,0,0
+2020-02,A,"Agricultura, pecuária, produção florestal, pesca e aquicultura",Agropecuária,1095,800,295,1187,883,304,17,8
+2020-02,B,Indústrias extrativas,Indústria,140,136,4,147,157,-10,-14,0
+2020-02,C,Indústrias de transformação,Indústria,4971,4010,961,5140,4127,1013,53,1
+2020-02,D,Eletricidade e gás,Indústria,24,20,4,25,20,5,1,0
+2020-02,E,"Água, esgoto, atividades de gestão de resíduos e descontaminação",Indústria,200,144,56,233,149,84,29,1
+2020-02,F,Construção,Construção,3401,2679,722,3509,2780,729,15,8
+2020-02,G,Comércio; reparação de veículos automotores e motocicletas,Comércio,7141,7794,-653,7514,8216,-702,-19,30
+2020-02,H,"Transporte, armazenagem e correio",Serviços,2349,2110,239,2535,2267,268,30,1
+2020-02,I,Alojamento e alimentação,Serviços,2282,2035,247,2456,2182,274,39,12
+2020-02,J,Informação e comunicação,Serviços,460,408,52,476,432,44,-4,4
+2020-02,K,"Atividades financeiras, de seguros e serviços relacionados",Serviços,177,188,-11,191,198,-7,2,-2
+2020-02,L,Atividades imobiliárias,Serviços,97,90,7,105,97,8,3,2
+2020-02,M,"Atividades profissionais, científicas e técnicas",Serviços,756,731,25,829,958,-129,-151,3
+2020-02,N,Atividades administrativas e serviços complementares,Serviços,2741,2411,330,2991,2595,396,79,13
+2020-02,O,"Administração pública, defesa e seguridade social",Serviços,392,50,342,393,56,337,-5,0
+2020-02,P,Educação,Serviços,1553,712,841,1686,789,897,58,2
+2020-02,Q,Saúde humana e serviços sociais,Serviços,1260,1160,100,1322,1264,58,-37,5
+2020-02,R,"Artes, cultura, esporte e recreação",Serviços,169,191,-22,177,197,-20,4,2
+2020-02,S,Outras atividades de serviços,Serviços,731,553,178,784,598,186,10,2
+2020-02,T,Serviços domésticos,Serviços,0,1,-1,0,1,-1,0,0
+2020-03,A,"Agricultura, pecuária, produção florestal, pesca e aquicultura",Agropecuária,489,573,-84,576,657,-81,3,0
+2020-03,B,Indústrias extrativas,Indústria,214,172,42,222,178,44,2,0
+2020-03,C,Indústrias de transformação,Indústria,4655,5110,-455,4815,5411,-596,-133,8
+2020-03,D,Eletricidade e gás,Indústria,10,8,2,10,8,2,0,0
+2020-03,E,"Água, esgoto, atividades de gestão de resíduos e descontaminação",Indústria,211,184,27,211,206,5,-22,0
+2020-03,F,Construção,Construção,3345,2970,375,3431,3211,220,-132,23
+2020-03,G,Comércio; reparação de veículos automotores e motocicletas,Comércio,7231,8548,-1317,7617,9220,-1603,-255,31
+2020-03,H,"Transporte, armazenagem e correio",Serviços,1793,2049,-256,2060,2291,-231,33,8
+2020-03,I,Alojamento e alimentação,Serviços,1413,3140,-1727,1532,3453,-1921,-186,8
+2020-03,J,Informação e comunicação,Serviços,435,487,-52,474,529,-55,0,3
+2020-03,K,"Atividades financeiras, de seguros e serviços relacionados",Serviços,189,218,-29,196,227,-31,-3,-1
+2020-03,L,Atividades imobiliárias,Serviços,91,73,18,97,80,17,-1,0
+2020-03,M,"Atividades profissionais, científicas e técnicas",Serviços,826,1007,-181,908,1090,-182,-6,-5
+2020-03,N,Atividades administrativas e serviços complementares,Serviços,2829,3156,-327,3094,3537,-443,-110,6
+2020-03,O,"Administração pública, defesa e seguridade social",Serviços,34,36,-2,35,36,-1,1,0
+2020-03,P,Educação,Serviços,943,736,207,998,831,167,-27,13
+2020-03,Q,Saúde humana e serviços sociais,Serviços,1323,1251,72,1409,1345,64,-12,-4
+2020-03,R,"Artes, cultura, esporte e recreação",Serviços,112,305,-193,123,328,-205,-12,0
+2020-03,S,Outras atividades de serviços,Serviços,576,643,-67,639,714,-75,-8,0
+2020-03,T,Serviços domésticos,Serviços,1,2,-1,1,2,-1,0,0
+2020-04,A,"Agricultura, pecuária, produção florestal, pesca e aquicultura",Agropecuária,1722,829,893,2003,908,1095,207,5
+2020-04,B,Indústrias extrativas,Indústria,98,149,-51,103,173,-70,-19,0
+2020-04,C,Indústrias de transformação,Indústria,1496,4889,-3393,1567,5088,-3521,-137,-9
+2020-04,D,Eletricidade e gás,Indústria,9,4,5,10,4,6,1,0
+2020-04,E,"Água, esgoto, atividades de gestão de resíduos e descontaminação",Indústria,62,390,-328,63,396,-333,-4,1
+2020-04,F,Construção,Construção,1136,2552,-1416,1220,2667,-1447,-29,2
+2020-04,G,Comércio; reparação de veículos automotores e motocicletas,Comércio,2514,8047,-5533,2624,8512,-5888,-354,1
+2020-04,H,"Transporte, armazenagem e correio",Serviços,765,3015,-2250,790,3130,-2340,-88,2
+2020-04,I,Alojamento e alimentação,Serviços,260,2701,-2441,280,2904,-2624,-188,-5
+2020-04,J,Informação e comunicação,Serviços,134,500,-366,140,567,-427,-59,2
+2020-04,K,"Atividades financeiras, de seguros e serviços relacionados",Serviços,25,202,-177,27,210,-183,-8,-2
+2020-04,L,Atividades imobiliárias,Serviços,35,109,-74,45,115,-70,3,-1
+2020-04,M,"Atividades profissionais, científicas e técnicas",Serviços,368,817,-449,388,872,-484,-32,3
+2020-04,N,Atividades administrativas e serviços complementares,Serviços,1227,2293,-1066,1563,2592,-1029,42,5
+2020-04,O,"Administração pública, defesa e seguridade social",Serviços,59,53,6,60,55,5,-1,0
+2020-04,P,Educação,Serviços,183,808,-625,190,864,-674,-51,-2
+2020-04,Q,Saúde humana e serviços sociais,Serviços,1169,1337,-168,1239,1475,-236,-67,1
+2020-04,R,"Artes, cultura, esporte e recreação",Serviços,14,318,-304,14,353,-339,-38,-3
+2020-04,S,Outras atividades de serviços,Serviços,166,612,-446,191,683,-492,-47,-1
+2020-04,T,Serviços domésticos,Serviços,0,1,-1,0,1,-1,0,0
+2020-05,A,"Agricultura, pecuária, produção florestal, pesca e aquicultura",Agropecuária,2929,1316,1613,3040,1368,1672,65,6
+2020-05,B,Indústrias extrativas,Indústria,86,125,-39,87,134,-47,-8,0
+2020-05,C,Indústrias de transformação,Indústria,1786,3681,-1895,1825,3846,-2021,-124,2
+2020-05,D,Eletricidade e gás,Indústria,9,2,7,9,2,7,0,0
+2020-05,E,"Água, esgoto, atividades de gestão de resíduos e descontaminação",Indústria,90,159,-69,92,167,-75,-6,0
+2020-05,F,Construção,Construção,2174,2691,-517,2316,2824,-508,14,5
+2020-05,G,Comércio; reparação de veículos automotores e motocicletas,Comércio,3943,5370,-1427,4163,5757,-1594,-163,4
+2020-05,H,"Transporte, armazenagem e correio",Serviços,838,1667,-829,870,1861,-991,-160,2
+2020-05,I,Alojamento e alimentação,Serviços,397,1626,-1229,413,1775,-1362,-148,-15
+2020-05,J,Informação e comunicação,Serviços,210,371,-161,211,398,-187,-19,7
+2020-05,K,"Atividades financeiras, de seguros e serviços relacionados",Serviços,102,186,-84,105,189,-84,1,1
+2020-05,L,Atividades imobiliárias,Serviços,48,91,-43,62,101,-39,3,-1
+2020-05,M,"Atividades profissionais, científicas e técnicas",Serviços,541,728,-187,578,769,-191,-6,-2
+2020-05,N,Atividades administrativas e serviços complementares,Serviços,1595,2242,-647,1786,2538,-752,-102,3
+2020-05,O,"Administração pública, defesa e seguridade social",Serviços,47,53,-6,47,53,-6,0,0
+2020-05,P,Educação,Serviços,144,759,-615,156,810,-654,-46,-7
+2020-05,Q,Saúde humana e serviços sociais,Serviços,1798,1144,654,1865,1360,505,-146,3
+2020-05,R,"Artes, cultura, esporte e recreação",Serviços,8,129,-121,8,144,-136,-15,0
+2020-05,S,Outras atividades de serviços,Serviços,320,505,-185,356,567,-211,-25,1
+2020-05,T,Serviços domésticos,Serviços,1,0,1,1,0,1,0,0
+2020-06,A,"Agricultura, pecuária, produção florestal, pesca e aquicultura",Agropecuária,1356,2437,-1081,1470,2544,-1074,9,2
+2020-06,B,Indústrias extrativas,Indústria,134,127,7,136,134,2,-5,0
+2020-06,C,Indústrias de transformação,Indústria,3083,2597,486,3168,2720,448,-38,0
+2020-06,D,Eletricidade e gás,Indústria,6,2,4,6,2,4,0,0
+2020-06,E,"Água, esgoto, atividades de gestão de resíduos e descontaminação",Indústria,177,159,18,178,165,13,-5,0
+2020-06,F,Construção,Construção,2662,2173,489,2757,2285,472,-5,12
+2020-06,G,Comércio; reparação de veículos automotores e motocicletas,Comércio,4106,4641,-535,4315,4986,-671,-119,17
+2020-06,H,"Transporte, armazenagem e correio",Serviços,1127,1466,-339,1189,1534,-345,-5,1
+2020-06,I,Alojamento e alimentação,Serviços,363,1102,-739,389,1174,-785,-61,-15
+2020-06,J,Informação e comunicação,Serviços,224,362,-138,242,386,-144,-9,-3
+2020-06,K,"Atividades financeiras, de seguros e serviços relacionados",Serviços,91,139,-48,94,143,-49,-1,0
+2020-06,L,Atividades imobiliárias,Serviços,62,79,-17,68,87,-19,0,2
+2020-06,M,"Atividades profissionais, científicas e técnicas",Serviços,565,574,-9,594,626,-32,-24,-1
+2020-06,N,Atividades administrativas e serviços complementares,Serviços,1865,1782,83,1988,1939,49,-27,7
+2020-06,O,"Administração pública, defesa e seguridade social",Serviços,20,22,-2,24,22,2,4,0
+2020-06,P,Educação,Serviços,197,418,-221,204,445,-241,-20,0
+2020-06,Q,Saúde humana e serviços sociais,Serviços,2251,1077,1174,2282,1150,1132,-32,10
+2020-06,R,"Artes, cultura, esporte e recreação",Serviços,17,150,-133,20,157,-137,-5,-1
+2020-06,S,Outras atividades de serviços,Serviços,267,389,-122,299,443,-144,-22,0
+2020-06,T,Serviços domésticos,Serviços,0,0,0,1,3,-2,-2,0
+2020-07,A,"Agricultura, pecuária, produção florestal, pesca e aquicultura",Agropecuária,965,1972,-1007,1018,2035,-1017,-6,4
+2020-07,B,Indústrias extrativas,Indústria,188,172,16,195,176,19,3,0
+2020-07,C,Indústrias de transformação,Indústria,4023,2809,1214,4377,3072,1305,100,9
+2020-07,D,Eletricidade e gás,Indústria,25,12,13,25,12,13,0,0
+2020-07,E,"Água, esgoto, atividades de gestão de resíduos e descontaminação",Indústria,234,117,117,236,124,112,-4,1
+2020-07,F,Construção,Construção,3249,2102,1147,3363,2227,1136,-9,2
+2020-07,G,Comércio; reparação de veículos automotores e motocicletas,Comércio,5411,4900,511,5636,5391,245,-191,75
+2020-07,H,"Transporte, armazenagem e correio",Serviços,1587,1501,86,1645,1517,128,10,-32
+2020-07,I,Alojamento e alimentação,Serviços,494,927,-433,552,1007,-455,-21,1
+2020-07,J,Informação e comunicação,Serviços,336,321,15,351,348,3,-10,2
+2020-07,K,"Atividades financeiras, de seguros e serviços relacionados",Serviços,117,120,-3,119,126,-7,-4,0
+2020-07,L,Atividades imobiliárias,Serviços,84,49,35,89,56,33,-1,1
+2020-07,M,"Atividades profissionais, científicas e técnicas",Serviços,836,645,191,1069,694,375,187,3
+2020-07,N,Atividades administrativas e serviços complementares,Serviços,2247,1922,325,2452,2110,342,20,3
+2020-07,O,"Administração pública, defesa e seguridade social",Serviços,18,21,-3,18,21,-3,0,0
+2020-07,P,Educação,Serviços,254,637,-383,270,679,-409,-30,-4
+2020-07,Q,Saúde humana e serviços sociais,Serviços,1461,1224,237,1527,1320,207,-28,2
+2020-07,R,"Artes, cultura, esporte e recreação",Serviços,27,93,-66,33,108,-75,-9,0
+2020-07,S,Outras atividades de serviços,Serviços,408,502,-94,448,564,-116,-22,0
+2020-07,T,Serviços domésticos,Serviços,0,1,-1,0,1,-1,0,0
+2020-08,A,"Agricultura, pecuária, produção florestal, pesca e aquicultura",Agropecuária,853,1457,-604,901,1525,-624,-19,1
+2020-08,B,Indústrias extrativas,Indústria,214,123,91,229,132,97,6,0
+2020-08,C,Indústrias de transformação,Indústria,5706,3006,2700,5866,3146,2720,29,9
+2020-08,D,Eletricidade e gás,Indústria,11,33,-22,12,33,-21,1,0
+2020-08,E,"Água, esgoto, atividades de gestão de resíduos e descontaminação",Indústria,179,174,5,180,179,1,-2,2
+2020-08,F,Construção,Construção,3534,2097,1437,3892,2270,1622,189,4
+2020-08,G,Comércio; reparação de veículos automotores e motocicletas,Comércio,6140,5364,776,6519,5964,555,-203,18
+2020-08,H,"Transporte, armazenagem e correio",Serviços,1783,1438,345,1850,1528,322,-19,4
+2020-08,I,Alojamento e alimentação,Serviços,837,938,-101,887,1047,-160,-57,2
+2020-08,J,Informação e comunicação,Serviços,391,277,114,403,311,92,-18,4
+2020-08,K,"Atividades financeiras, de seguros e serviços relacionados",Serviços,229,311,-82,232,314,-82,1,1
+2020-08,L,Atividades imobiliárias,Serviços,88,71,17,92,77,15,-2,0
+2020-08,M,"Atividades profissionais, científicas e técnicas",Serviços,904,639,265,967,693,274,10,1
+2020-08,N,Atividades administrativas e serviços complementares,Serviços,2337,1675,662,2540,1871,669,8,1
+2020-08,O,"Administração pública, defesa e seguridade social",Serviços,23,30,-7,23,32,-9,-2,0
+2020-08,P,Educação,Serviços,352,439,-87,424,491,-67,24,4
+2020-08,Q,Saúde humana e serviços sociais,Serviços,1228,1251,-23,1288,1326,-38,-14,1
+2020-08,R,"Artes, cultura, esporte e recreação",Serviços,56,129,-73,67,163,-96,-25,-2
+2020-08,S,Outras atividades de serviços,Serviços,419,340,79,449,394,55,-23,1
+2020-09,A,"Agricultura, pecuária, produção florestal, pesca e aquicultura",Agropecuária,736,1155,-419,791,1230,-439,2,22
+2020-09,B,Indústrias extrativas,Indústria,233,151,82,242,158,84,4,2
+2020-09,C,Indústrias de transformação,Indústria,5674,4060,1614,5831,4413,1418,-189,7
+2020-09,D,Eletricidade e gás,Indústria,9,21,-12,9,21,-12,0,0
+2020-09,E,"Água, esgoto, atividades de gestão de resíduos e descontaminação",Indústria,145,161,-16,154,166,-12,4,0
+2020-09,F,Construção,Construção,3972,2452,1520,4262,2836,1426,-85,9
+2020-09,G,Comércio; reparação de veículos automotores e motocicletas,Comércio,7271,5242,2029,7697,5626,2071,102,60
+2020-09,H,"Transporte, armazenagem e correio",Serviços,2001,1549,452,2073,1639,434,-13,5
+2020-09,I,Alojamento e alimentação,Serviços,1284,982,302,1418,1110,308,6,0
+2020-09,J,Informação e comunicação,Serviços,525,350,175,552,380,172,-4,-1
+2020-09,K,"Atividades financeiras, de seguros e serviços relacionados",Serviços,163,179,-16,170,183,-13,2,-1
+2020-09,L,Atividades imobiliárias,Serviços,97,83,14,117,100,17,4,1
+2020-09,M,"Atividades profissionais, científicas e técnicas",Serviços,1012,765,247,1070,828,242,3,8
+2020-09,N,Atividades administrativas e serviços complementares,Serviços,2609,1907,702,2747,2120,627,-65,10
+2020-09,O,"Administração pública, defesa e seguridade social",Serviços,8,18,-10,8,21,-13,-3,0
+2020-09,P,Educação,Serviços,432,469,-37,504,587,-83,-41,5
+2020-09,Q,Saúde humana e serviços sociais,Serviços,1286,1245,41,1321,1315,6,-27,8
+2020-09,R,"Artes, cultura, esporte e recreação",Serviços,90,76,14,105,106,-1,-15,0
+2020-09,S,Outras atividades de serviços,Serviços,469,369,100,504,447,57,-41,2
+2020-09,T,Serviços domésticos,Serviços,1,1,0,1,1,0,0,0
+2020-10,A,"Agricultura, pecuária, produção florestal, pesca e aquicultura",Agropecuária,795,1013,-218,917,1125,-208,21,11
+2020-10,B,Indústrias extrativas,Indústria,233,141,92,247,155,92,2,2
+2020-10,C,Indústrias de transformação,Indústria,5782,4039,1743,5956,4303,1653,-75,15
+2020-10,D,Eletricidade e gás,Indústria,14,11,3,14,11,3,0,0
+2020-10,E,"Água, esgoto, atividades de gestão de resíduos e descontaminação",Indústria,200,127,73,203,140,63,-8,2
+2020-10,F,Construção,Construção,4216,2771,1445,4607,3230,1377,-71,-3
+2020-10,G,Comércio; reparação de veículos automotores e motocicletas,Comércio,8989,5971,3018,9518,6558,2960,-19,39
+2020-10,H,"Transporte, armazenagem e correio",Serviços,2377,1625,752,2440,1719,721,-15,16
+2020-10,I,Alojamento e alimentação,Serviços,1986,1149,837,2276,1326,950,124,11
+2020-10,J,Informação e comunicação,Serviços,458,376,82,511,414,97,19,4
+2020-10,K,"Atividades financeiras, de seguros e serviços relacionados",Serviços,215,226,-11,217,232,-15,-4,0
+2020-10,L,Atividades imobiliárias,Serviços,80,79,1,92,92,0,-2,-1
+2020-10,M,"Atividades profissionais, científicas e técnicas",Serviços,944,659,285,992,766,226,-53,6
+2020-10,N,Atividades administrativas e serviços complementares,Serviços,3023,2330,693,3246,2566,680,-1,12
+2020-10,O,"Administração pública, defesa e seguridade social",Serviços,10,15,-5,10,16,-6,-1,0
+2020-10,P,Educação,Serviços,517,390,127,576,460,116,-8,3
+2020-10,Q,Saúde humana e serviços sociais,Serviços,1462,1413,49,1528,1482,46,-3,0
+2020-10,R,"Artes, cultura, esporte e recreação",Serviços,153,92,61,168,99,69,6,-2
+2020-10,S,Outras atividades de serviços,Serviços,528,403,125,551,464,87,-36,2
+2020-11,A,"Agricultura, pecuária, produção florestal, pesca e aquicultura",Agropecuária,735,770,-35,824,894,-70,-32,3
+2020-11,B,Indústrias extrativas,Indústria,191,153,38,201,170,31,-7,0
+2020-11,C,Indústrias de transformação,Indústria,5658,3730,1928,5878,4117,1761,-147,20
+2020-11,D,Eletricidade e gás,Indústria,66,10,56,66,10,56,0,0
+2020-11,E,"Água, esgoto, atividades de gestão de resíduos e descontaminação",Indústria,251,92,159,291,97,194,35,0
+2020-11,F,Construção,Construção,3256,2528,728,3490,2993,497,-219,12
+2020-11,G,Comércio; reparação de veículos automotores e motocicletas,Comércio,10218,6012,4206,10978,6716,4262,76,20
+2020-11,H,"Transporte, armazenagem e correio",Serviços,2688,1840,848,2771,1955,816,-28,4
+2020-11,I,Alojamento e alimentação,Serviços,1678,1196,482,1872,1358,514,37,5
+2020-11,J,Informação e comunicação,Serviços,413,384,29,456,418,38,16,7
+2020-11,K,"Atividades financeiras, de seguros e serviços relacionados",Serviços,193,179,14,200,184,16,-2,-4
+2020-11,L,Atividades imobiliárias,Serviços,95,72,23,107,80,27,5,1
+2020-11,M,"Atividades profissionais, científicas e técnicas",Serviços,1069,618,451,1137,801,336,-113,2
+2020-11,N,Atividades administrativas e serviços complementares,Serviços,3382,2253,1129,3625,2511,1114,-10,5
+2020-11,O,"Administração pública, defesa e seguridade social",Serviços,8,10,-2,9,11,-2,0,0
+2020-11,P,Educação,Serviços,500,402,98,540,455,85,-11,2
+2020-11,Q,Saúde humana e serviços sociais,Serviços,1612,1080,532,1674,1170,504,-18,10
+2020-11,R,"Artes, cultura, esporte e recreação",Serviços,126,94,32,140,114,26,-7,-1
+2020-11,S,Outras atividades de serviços,Serviços,855,442,413,892,512,380,-22,11
+2020-12,A,"Agricultura, pecuária, produção florestal, pesca e aquicultura",Agropecuária,738,921,-183,821,1035,-214,-29,2
+2020-12,B,Indústrias extrativas,Indústria,133,208,-75,139,213,-74,1,0
+2020-12,C,Indústrias de transformação,Indústria,3491,4888,-1397,3691,5255,-1564,-157,10
+2020-12,D,Eletricidade e gás,Indústria,25,105,-80,25,105,-80,0,0
+2020-12,E,"Água, esgoto, atividades de gestão de resíduos e descontaminação",Indústria,325,154,171,323,165,158,-7,6
+2020-12,F,Construção,Construção,2103,3371,-1268,2226,3647,-1421,-155,-2
+2020-12,G,Comércio; reparação de veículos automotores e motocicletas,Comércio,9060,7092,1968,9712,7831,1881,-59,28
+2020-12,H,"Transporte, armazenagem e correio",Serviços,1637,2399,-762,1714,2501,-787,-21,4
+2020-12,I,Alojamento e alimentação,Serviços,1760,1151,609,1965,1315,650,51,10
+2020-12,J,Informação e comunicação,Serviços,365,376,-11,391,433,-42,-29,2
+2020-12,K,"Atividades financeiras, de seguros e serviços relacionados",Serviços,186,211,-25,192,262,-70,-45,0
+2020-12,L,Atividades imobiliárias,Serviços,73,80,-7,83,99,-16,-9,0
+2020-12,M,"Atividades profissionais, científicas e técnicas",Serviços,679,905,-226,727,993,-266,-40,0
+2020-12,N,Atividades administrativas e serviços complementares,Serviços,2965,2335,630,3217,2636,581,-35,14
+2020-12,O,"Administração pública, defesa e seguridade social",Serviços,27,268,-241,27,268,-241,0,0
+2020-12,P,Educação,Serviços,361,1206,-845,373,1356,-983,-137,1
+2020-12,Q,Saúde humana e serviços sociais,Serviços,3051,3117,-66,3146,3238,-92,-26,0
+2020-12,R,"Artes, cultura, esporte e recreação",Serviços,142,110,32,156,135,21,-10,1
+2020-12,S,Outras atividades de serviços,Serviços,459,572,-113,491,663,-172,-57,2
+2021-01,A,"Agricultura, pecuária, produção florestal, pesca e aquicultura",Agropecuária,1169,1097,72,1364,1248,116,52,8
+2021-01,B,Indústrias extrativas,Indústria,229,187,42,240,192,48,6,0
+2021-01,C,Indústrias de transformação,Indústria,5207,3717,1490,5467,4050,1417,-59,14
+2021-01,D,Eletricidade e gás,Indústria,18,14,4,18,14,4,0,0
+2021-01,E,"Água, esgoto, atividades de gestão de resíduos e descontaminação",Indústria,197,143,54,200,162,38,-16,0
+2021-01,F,Construção,Construção,3178,2806,372,3356,3089,267,-106,-1
+2021-01,G,Comércio; reparação de veículos automotores e motocicletas,Comércio,7931,7517,414,8698,8334,364,-9,41
+2021-01,H,"Transporte, armazenagem e correio",Serviços,1748,1888,-140,2045,2026,19,163,4
+2021-01,I,Alojamento e alimentação,Serviços,1696,1669,27,1964,1952,12,-8,7
+2021-01,J,Informação e comunicação,Serviços,430,307,123,487,362,125,6,4
+2021-01,K,"Atividades financeiras, de seguros e serviços relacionados",Serviços,196,184,12,205,191,14,2,0
+2021-01,L,Atividades imobiliárias,Serviços,96,97,-1,115,115,0,1,0
+2021-01,M,"Atividades profissionais, científicas e técnicas",Serviços,1056,728,328,1156,811,345,29,12
+2021-01,N,Atividades administrativas e serviços complementares,Serviços,3699,2722,977,4056,3169,887,-78,12
+2021-01,O,"Administração pública, defesa e seguridade social",Serviços,90,37,53,97,52,45,-8,0
+2021-01,P,Educação,Serviços,655,499,156,731,671,60,-93,3
+2021-01,Q,Saúde humana e serviços sociais,Serviços,2350,1418,932,2460,1503,957,33,8
+2021-01,R,"Artes, cultura, esporte e recreação",Serviços,128,144,-16,146,171,-25,-7,2
+2021-01,S,Outras atividades de serviços,Serviços,721,429,292,775,533,242,-50,0
+2021-01,T,Serviços domésticos,Serviços,5,4,1,5,5,0,-1,0
+2021-02,A,"Agricultura, pecuária, produção florestal, pesca e aquicultura",Agropecuária,1185,799,386,1380,983,397,15,4
+2021-02,B,Indústrias extrativas,Indústria,318,217,101,321,215,106,3,-2
+2021-02,C,Indústrias de transformação,Indústria,6471,3910,2561,6730,4144,2586,27,2
+2021-02,D,Eletricidade e gás,Indústria,34,8,26,34,8,26,0,0
+2021-02,E,"Água, esgoto, atividades de gestão de resíduos e descontaminação",Indústria,227,200,27,230,206,24,-2,1
+2021-02,F,Construção,Construção,3414,2835,579,3614,2997,617,47,9
+2021-02,G,Comércio; reparação de veículos automotores e motocicletas,Comércio,8300,7317,983,9089,8055,1034,60,9
+2021-02,H,"Transporte, armazenagem e correio",Serviços,2049,2121,-72,2163,2251,-88,-10,6
+2021-02,I,Alojamento e alimentação,Serviços,1821,1679,142,2061,1884,177,50,15
+2021-02,J,Informação e comunicação,Serviços,510,351,159,571,383,188,30,1
+2021-02,K,"Atividades financeiras, de seguros e serviços relacionados",Serviços,213,163,50,237,175,62,11,-1
+2021-02,L,Atividades imobiliárias,Serviços,102,105,-3,113,111,2,5,0
+2021-02,M,"Atividades profissionais, científicas e técnicas",Serviços,1242,800,442,1333,870,463,25,4
+2021-02,N,Atividades administrativas e serviços complementares,Serviços,3291,2775,516,3685,3483,202,-311,3
+2021-02,O,"Administração pública, defesa e seguridade social",Serviços,210,20,190,338,21,317,130,3
+2021-02,P,Educação,Serviços,1387,698,689,1505,808,697,13,5
+2021-02,Q,Saúde humana e serviços sociais,Serviços,1805,1388,417,1898,1501,397,-16,4
+2021-02,R,"Artes, cultura, esporte e recreação",Serviços,201,143,58,234,151,83,25,0
+2021-02,S,Outras atividades de serviços,Serviços,616,481,135,668,543,125,-11,-1
+2021-02,T,Serviços domésticos,Serviços,11,2,9,11,2,9,0,0
+2021-03,A,"Agricultura, pecuária, produção florestal, pesca e aquicultura",Agropecuária,1488,1035,453,1695,1200,495,41,-1
+2021-03,B,Indústrias extrativas,Indústria,251,201,50,252,207,45,-4,1
+2021-03,C,Indústrias de transformação,Indústria,7067,5419,1648,7348,5673,1675,27,0
+2021-03,D,Eletricidade e gás,Indústria,15,13,2,15,13,2,0,0
+2021-03,E,"Água, esgoto, atividades de gestão de resíduos e descontaminação",Indústria,204,193,11,211,201,10,-1,0
+2021-03,F,Construção,Construção,3607,2939,668,3791,3207,584,-90,-6
+2021-03,G,Comércio; reparação de veículos automotores e motocicletas,Comércio,8432,8322,110,9044,9043,1,-83,26
+2021-03,H,"Transporte, armazenagem e correio",Serviços,2156,1944,212,2253,2078,175,-41,-4
+2021-03,I,Alojamento e alimentação,Serviços,1634,2147,-513,1836,2411,-575,-58,4
+2021-03,J,Informação e comunicação,Serviços,530,457,73,559,484,75,3,1
+2021-03,K,"Atividades financeiras, de seguros e serviços relacionados",Serviços,284,190,94,303,177,126,13,-19
+2021-03,L,Atividades imobiliárias,Serviços,134,97,37,150,113,37,0,0
+2021-03,M,"Atividades profissionais, científicas e técnicas",Serviços,1123,1085,38,1223,1180,43,7,2
+2021-03,N,Atividades administrativas e serviços complementares,Serviços,3417,2651,766,3774,3066,708,-62,-4
+2021-03,O,"Administração pública, defesa e seguridade social",Serviços,97,23,74,341,24,317,244,1
+2021-03,P,Educação,Serviços,1094,685,409,1226,789,437,26,-2
+2021-03,Q,Saúde humana e serviços sociais,Serviços,2455,1570,885,2581,1692,889,7,3
+2021-03,R,"Artes, cultura, esporte e recreação",Serviços,133,141,-8,149,157,-8,-2,-2
+2021-03,S,Outras atividades de serviços,Serviços,619,1087,-468,696,1178,-482,-9,5
+2021-03,T,Serviços domésticos,Serviços,2,5,-3,2,5,-3,0,0
+2021-04,A,"Agricultura, pecuária, produção florestal, pesca e aquicultura",Agropecuária,3381,926,2455,3792,1054,2738,288,5
+2021-04,B,Indústrias extrativas,Indústria,202,140,62,215,151,64,2,0
+2021-04,C,Indústrias de transformação,Indústria,4276,4281,-5,4448,4496,-48,-48,-5
+2021-04,D,Eletricidade e gás,Indústria,21,13,8,21,13,8,0,0
+2021-04,E,"Água, esgoto, atividades de gestão de resíduos e descontaminação",Indústria,168,548,-380,172,558,-386,-6,0
+2021-04,F,Construção,Construção,2930,2719,211,3050,2886,164,-36,11
+2021-04,G,Comércio; reparação de veículos automotores e motocicletas,Comércio,5687,6507,-820,6140,7074,-934,-122,-8
+2021-04,H,"Transporte, armazenagem e correio",Serviços,1659,1975,-316,1740,2079,-339,-24,-1
+2021-04,I,Alojamento e alimentação,Serviços,971,1915,-944,1041,2075,-1034,-89,1
+2021-04,J,Informação e comunicação,Serviços,415,328,87,430,366,64,-19,4
+2021-04,K,"Atividades financeiras, de seguros e serviços relacionados",Serviços,373,185,188,378,190,188,-1,-1
+2021-04,L,Atividades imobiliárias,Serviços,80,74,6,87,80,7,1,0
+2021-04,M,"Atividades profissionais, científicas e técnicas",Serviços,1047,718,329,1146,809,337,9,1
+2021-04,N,Atividades administrativas e serviços complementares,Serviços,2782,2608,174,3056,2973,83,-95,-4
+2021-04,O,"Administração pública, defesa e seguridade social",Serviços,40,24,16,118,26,92,76,0
+2021-04,P,Educação,Serviços,424,414,10,451,468,-17,-27,0
+2021-04,Q,Saúde humana e serviços sociais,Serviços,2542,1394,1148,2667,1525,1142,6,12
+2021-04,R,"Artes, cultura, esporte e recreação",Serviços,52,139,-87,61,146,-85,0,-2
+2021-04,S,Outras atividades de serviços,Serviços,401,420,-19,490,479,11,30,0
+2021-04,T,Serviços domésticos,Serviços,2,2,0,2,2,0,0,0
+2021-05,A,"Agricultura, pecuária, produção florestal, pesca e aquicultura",Agropecuária,6411,1762,4649,6719,2247,4472,-160,17
+2021-05,B,Indústrias extrativas,Indústria,240,180,60,250,187,63,4,1
+2021-05,C,Indústrias de transformação,Indústria,6011,4736,1275,6125,4896,1229,-40,6
+2021-05,D,Eletricidade e gás,Indústria,13,10,3,13,10,3,0,0
+2021-05,E,"Água, esgoto, atividades de gestão de resíduos e descontaminação",Indústria,186,143,43,187,143,44,1,0
+2021-05,F,Construção,Construção,3565,3090,475,3753,3312,441,-35,-1
+2021-05,G,Comércio; reparação de veículos automotores e motocicletas,Comércio,8469,6603,1866,8856,6951,1905,28,-11
+2021-05,H,"Transporte, armazenagem e correio",Serviços,2139,2101,38,2185,2160,25,-13,0
+2021-05,I,Alojamento e alimentação,Serviços,1095,1343,-248,1170,1438,-268,-28,-8
+2021-05,J,Informação e comunicação,Serviços,483,482,1,509,495,14,8,-5
+2021-05,K,"Atividades financeiras, de seguros e serviços relacionados",Serviços,397,185,212,417,192,225,12,-1
+2021-05,L,Atividades imobiliárias,Serviços,116,103,13,124,114,10,-3,0
+2021-05,M,"Atividades profissionais, científicas e técnicas",Serviços,1188,1010,178,1254,1075,179,-3,-4
+2021-05,N,Atividades administrativas e serviços complementares,Serviços,3701,2634,1067,3929,2851,1078,21,10
+2021-05,O,"Administração pública, defesa e seguridade social",Serviços,32,32,0,78,33,45,46,1
+2021-05,P,Educação,Serviços,728,458,270,774,502,272,1,-1
+2021-05,Q,Saúde humana e serviços sociais,Serviços,2253,1551,702,2330,1635,695,-8,-1
+2021-05,R,"Artes, cultura, esporte e recreação",Serviços,106,165,-59,120,184,-64,-6,-1
+2021-05,S,Outras atividades de serviços,Serviços,643,512,131,682,557,125,-5,1
+2021-05,T,Serviços domésticos,Serviços,5,9,-4,4,9,-5,0,1
+2021-06,A,"Agricultura, pecuária, produção florestal, pesca e aquicultura",Agropecuária,2438,4257,-1819,2580,4581,-2001,-190,-8
+2021-06,B,Indústrias extrativas,Indústria,264,199,65,271,204,67,1,-1
+2021-06,C,Indústrias de transformação,Indústria,6041,4728,1313,6129,4810,1319,13,7
+2021-06,D,Eletricidade e gás,Indústria,87,23,64,87,23,64,0,0
+2021-06,E,"Água, esgoto, atividades de gestão de resíduos e descontaminação",Indústria,133,164,-31,133,167,-34,-3,0
+2021-06,F,Construção,Construção,3533,2955,578,3740,3193,547,-27,4
+2021-06,G,Comércio; reparação de veículos automotores e motocicletas,Comércio,8880,7196,1684,9246,7449,1797,103,-10
+2021-06,H,"Transporte, armazenagem e correio",Serviços,2363,1945,418,2414,1989,425,18,11
+2021-06,I,Alojamento e alimentação,Serviços,1605,1197,408,1692,1262,430,20,-2
+2021-06,J,Informação e comunicação,Serviços,602,488,114,615,505,110,-2,2
+2021-06,K,"Atividades financeiras, de seguros e serviços relacionados",Serviços,387,220,167,394,231,163,-2,2
+2021-06,L,Atividades imobiliárias,Serviços,105,85,20,114,97,17,-3,0
+2021-06,M,"Atividades profissionais, científicas e técnicas",Serviços,1099,1070,29,1158,1100,58,32,3
+2021-06,N,Atividades administrativas e serviços complementares,Serviços,3523,2726,797,3665,2863,802,0,-5
+2021-06,O,"Administração pública, defesa e seguridade social",Serviços,45,25,20,466,26,440,422,2
+2021-06,P,Educação,Serviços,739,497,242,785,528,257,15,0
+2021-06,Q,Saúde humana e serviços sociais,Serviços,1943,1604,339,2018,1652,366,28,1
+2021-06,R,"Artes, cultura, esporte e recreação",Serviços,162,95,67,187,100,87,21,1
+2021-06,S,Outras atividades de serviços,Serviços,759,523,236,793,555,238,4,2
+2021-06,T,Serviços domésticos,Serviços,0,0,0,1,0,1,1,0
+2021-06,U,Organismos internacionais e outras instituições extraterritoriais,Serviços,0,1,-1,0,1,-1,0,0
+2021-07,A,"Agricultura, pecuária, produção florestal, pesca e aquicultura",Agropecuária,1531,3700,-2169,1652,4025,-2373,-212,-8
+2021-07,B,Indústrias extrativas,Indústria,248,279,-31,258,284,-26,6,1
+2021-07,C,Indústrias de transformação,Indústria,5521,5378,143,5665,5668,-3,-141,5
+2021-07,D,Eletricidade e gás,Indústria,24,20,4,24,20,4,0,0
+2021-07,E,"Água, esgoto, atividades de gestão de resíduos e descontaminação",Indústria,137,211,-74,150,227,-77,-3,0
+2021-07,F,Construção,Construção,3511,3056,455,3706,3309,397,-57,1
+2021-07,G,Comércio; reparação de veículos automotores e motocicletas,Comércio,9249,7475,1774,9745,7955,1790,9,-7
+2021-07,H,"Transporte, armazenagem e correio",Serviços,2442,2007,435,2514,2073,441,7,1
+2021-07,I,Alojamento e alimentação,Serviços,1857,1269,588,1970,1377,593,5,0
+2021-07,J,Informação e comunicação,Serviços,590,491,99,615,508,107,7,-1
+2021-07,K,"Atividades financeiras, de seguros e serviços relacionados",Serviços,324,227,97,333,245,88,-9,0
+2021-07,L,Atividades imobiliárias,Serviços,138,98,40,156,113,43,3,0
+2021-07,M,"Atividades profissionais, científicas e técnicas",Serviços,1098,915,183,1160,979,181,1,3
+2021-07,N,Atividades administrativas e serviços complementares,Serviços,3525,3009,516,3757,3252,505,-26,-15
+2021-07,O,"Administração pública, defesa e seguridade social",Serviços,80,27,53,305,34,271,229,11
+2021-07,P,Educação,Serviços,694,793,-99,739,816,-77,21,-1
+2021-07,Q,Saúde humana e serviços sociais,Serviços,1942,1630,312,2034,1741,293,-18,1
+2021-07,R,"Artes, cultura, esporte e recreação",Serviços,169,108,61,197,120,77,16,0
+2021-07,S,Outras atividades de serviços,Serviços,772,668,104,800,708,92,-12,0
+2021-07,T,Serviços domésticos,Serviços,4,1,3,2,1,1,0,2
+2021-08,A,"Agricultura, pecuária, produção florestal, pesca e aquicultura",Agropecuária,1474,2386,-912,1537,2609,-1072,-164,-4
+2021-08,B,Indústrias extrativas,Indústria,270,181,89,283,189,94,5,0
+2021-08,C,Indústrias de transformação,Indústria,6486,6235,251,6630,6400,230,-20,1
+2021-08,D,Eletricidade e gás,Indústria,146,10,136,146,10,136,0,0
+2021-08,E,"Água, esgoto, atividades de gestão de resíduos e descontaminação",Indústria,183,156,27,183,156,27,1,1
+2021-08,F,Construção,Construção,4222,3206,1016,4397,3373,1024,67,59
+2021-08,G,Comércio; reparação de veículos automotores e motocicletas,Comércio,10089,8114,1975,10508,8408,2100,124,-1
+2021-08,H,"Transporte, armazenagem e correio",Serviços,2411,2025,386,2544,2060,484,104,6
+2021-08,I,Alojamento e alimentação,Serviços,2109,1565,544,2209,1652,557,7,-6
+2021-08,J,Informação e comunicação,Serviços,616,458,158,626,482,144,-14,0
+2021-08,K,"Atividades financeiras, de seguros e serviços relacionados",Serviços,333,195,138,338,240,98,-39,1
+2021-08,L,Atividades imobiliárias,Serviços,140,110,30,152,123,29,-1,0
+2021-08,M,"Atividades profissionais, científicas e técnicas",Serviços,1320,922,398,1372,1039,333,-65,0
+2021-08,N,Atividades administrativas e serviços complementares,Serviços,4084,3987,97,4415,3929,486,115,-274
+2021-08,O,"Administração pública, defesa e seguridade social",Serviços,22,19,3,165,38,127,133,9
+2021-08,P,Educação,Serviços,1229,638,591,1269,667,602,11,0
+2021-08,Q,Saúde humana e serviços sociais,Serviços,1692,1756,-64,1768,1833,-65,-1,0
+2021-08,R,"Artes, cultura, esporte e recreação",Serviços,158,101,57,173,107,66,11,2
+2021-08,S,Outras atividades de serviços,Serviços,778,614,164,828,644,184,18,-2
+2021-08,T,Serviços domésticos,Serviços,1,1,0,1,1,0,0,0
+2021-09,A,"Agricultura, pecuária, produção florestal, pesca e aquicultura",Agropecuária,1294,1517,-223,1369,1625,-256,-50,-17
+2021-09,B,Indústrias extrativas,Indústria,235,218,17,240,226,14,-3,0
+2021-09,C,Indústrias de transformação,Indústria,6028,4318,1710,6154,4505,1649,-57,4
+2021-09,D,Eletricidade e gás,Indústria,27,106,-79,27,106,-79,0,0
+2021-09,E,"Água, esgoto, atividades de gestão de resíduos e descontaminação",Indústria,180,171,9,183,173,10,1,0
+2021-09,F,Construção,Construção,4049,3135,914,4293,3327,966,51,-1
+2021-09,G,Comércio; reparação de veículos automotores e motocicletas,Comércio,9174,7817,1357,9618,8165,1453,92,-4
+2021-09,H,"Transporte, armazenagem e correio",Serviços,2628,1797,831,2697,1856,841,14,4
+2021-09,I,Alojamento e alimentação,Serviços,2020,1592,428,2124,1683,441,9,-4
+2021-09,J,Informação e comunicação,Serviços,643,490,153,656,511,145,-8,0
+2021-09,K,"Atividades financeiras, de seguros e serviços relacionados",Serviços,357,256,101,366,267,99,-2,0
+2021-09,L,Atividades imobiliárias,Serviços,131,115,16,148,132,16,0,0
+2021-09,M,"Atividades profissionais, científicas e técnicas",Serviços,1061,874,187,1102,1086,16,-169,2
+2021-09,N,Atividades administrativas e serviços complementares,Serviços,3390,3119,271,3610,3340,270,-8,-7
+2021-09,O,"Administração pública, defesa e seguridade social",Serviços,50,26,24,172,26,146,144,22
+2021-09,P,Educação,Serviços,820,604,216,849,631,218,3,1
+2021-09,Q,Saúde humana e serviços sociais,Serviços,1575,1634,-59,1650,1698,-48,10,-1
+2021-09,R,"Artes, cultura, esporte e recreação",Serviços,215,119,96,231,133,98,2,0
+2021-09,S,Outras atividades de serviços,Serviços,732,633,99,755,718,37,-63,-1
+2021-09,T,Serviços domésticos,Serviços,3,4,-1,3,4,-1,0,0
+2021-10,A,"Agricultura, pecuária, produção florestal, pesca e aquicultura",Agropecuária,1301,1286,15,1339,1343,-4,-20,-1
+2021-10,B,Indústrias extrativas,Indústria,228,241,-13,230,247,-17,-4,0
+2021-10,C,Indústrias de transformação,Indústria,5495,6241,-746,5587,6340,-753,-5,2
+2021-10,D,Eletricidade e gás,Indústria,46,36,10,46,36,10,0,0
+2021-10,E,"Água, esgoto, atividades de gestão de resíduos e descontaminação",Indústria,150,161,-11,150,162,-12,0,1
+2021-10,F,Construção,Construção,3769,3638,131,3959,3887,72,-83,-24
+2021-10,G,Comércio; reparação de veículos automotores e motocicletas,Comércio,9692,7708,1984,9998,8055,1943,-48,-7
+2021-10,H,"Transporte, armazenagem e correio",Serviços,2490,2003,487,2598,2062,536,56,7
+2021-10,I,Alojamento e alimentação,Serviços,2219,1731,488,2318,1830,488,-9,-9
+2021-10,J,Informação e comunicação,Serviços,589,481,108,596,491,105,-3,0
+2021-10,K,"Atividades financeiras, de seguros e serviços relacionados",Serviços,319,264,55,317,271,46,-7,2
+2021-10,L,Atividades imobiliárias,Serviços,128,115,13,152,126,26,14,1
+2021-10,M,"Atividades profissionais, científicas e técnicas",Serviços,1045,1065,-20,1085,1099,-14,11,5
+2021-10,N,Atividades administrativas e serviços complementares,Serviços,3622,3230,392,3936,3421,515,121,-2
+2021-10,O,"Administração pública, defesa e seguridade social",Serviços,31,30,1,201,31,170,180,11
+2021-10,P,Educação,Serviços,699,541,158,724,574,150,-7,1
+2021-10,Q,Saúde humana e serviços sociais,Serviços,1663,1634,29,1718,1707,11,-20,-2
+2021-10,R,"Artes, cultura, esporte e recreação",Serviços,184,110,74,195,131,64,-9,1
+2021-10,S,Outras atividades de serviços,Serviços,735,556,179,778,608,170,-5,4
+2021-10,T,Serviços domésticos,Serviços,1,0,1,1,1,0,-1,0
+2021-11,A,"Agricultura, pecuária, produção florestal, pesca e aquicultura",Agropecuária,1127,1131,-4,1176,1181,-5,-13,-12
+2021-11,B,Indústrias extrativas,Indústria,192,172,20,195,174,21,2,1
+2021-11,C,Indústrias de transformação,Indústria,5586,4200,1386,5678,4482,1196,-185,5
+2021-11,D,Eletricidade e gás,Indústria,92,8,84,92,8,84,0,0
+2021-11,E,"Água, esgoto, atividades de gestão de resíduos e descontaminação",Indústria,157,127,30,165,139,26,-4,0
+2021-11,F,Construção,Construção,3556,3024,532,3719,3332,387,-158,-13
+2021-11,G,Comércio; reparação de veículos automotores e motocicletas,Comércio,11097,8073,3024,12024,8857,3167,155,12
+2021-11,H,"Transporte, armazenagem e correio",Serviços,2743,1820,923,2834,1915,919,-8,-4
+2021-11,I,Alojamento e alimentação,Serviços,2205,1557,648,2279,1630,649,7,6
+2021-11,J,Informação e comunicação,Serviços,584,477,107,591,495,96,-10,1
+2021-11,K,"Atividades financeiras, de seguros e serviços relacionados",Serviços,298,229,69,305,235,70,0,-1
+2021-11,L,Atividades imobiliárias,Serviços,137,95,42,139,101,38,-3,1
+2021-11,M,"Atividades profissionais, científicas e técnicas",Serviços,1200,996,204,1235,1042,193,-10,1
+2021-11,N,Atividades administrativas e serviços complementares,Serviços,4127,2888,1239,4322,3072,1250,7,-4
+2021-11,O,"Administração pública, defesa e seguridade social",Serviços,36,22,14,168,38,130,123,7
+2021-11,P,Educação,Serviços,506,461,45,544,505,39,-4,2
+2021-11,Q,Saúde humana e serviços sociais,Serviços,1504,1408,96,1534,1584,-50,-143,3
+2021-11,R,"Artes, cultura, esporte e recreação",Serviços,169,126,43,178,165,13,-30,0
+2021-11,S,Outras atividades de serviços,Serviços,670,676,-6,711,715,-4,6,4
+2021-11,T,Serviços domésticos,Serviços,3,4,-1,3,4,-1,0,0
+2021-12,A,"Agricultura, pecuária, produção florestal, pesca e aquicultura",Agropecuária,939,1586,-647,950,1617,-667,-19,1
+2021-12,B,Indústrias extrativas,Indústria,133,231,-98,133,231,-98,0,0
+2021-12,C,Indústrias de transformação,Indústria,3831,5549,-1718,3863,5622,-1759,-41,0
+2021-12,D,Eletricidade e gás,Indústria,24,17,7,24,17,7,0,0
+2021-12,E,"Água, esgoto, atividades de gestão de resíduos e descontaminação",Indústria,193,192,1,193,219,-26,-27,0
+2021-12,F,Construção,Construção,2785,3552,-767,2823,3683,-860,-99,-6
+2021-12,G,Comércio; reparação de veículos automotores e motocicletas,Comércio,9973,9088,885,10414,9531,883,-13,-11
+2021-12,H,"Transporte, armazenagem e correio",Serviços,2037,3436,-1399,2062,3456,-1394,4,-1
+2021-12,I,Alojamento e alimentação,Serviços,2400,1536,864,2432,1592,840,-21,3
+2021-12,J,Informação e comunicação,Serviços,539,521,18,543,530,13,-6,-1
+2021-12,K,"Atividades financeiras, de seguros e serviços relacionados",Serviços,209,222,-13,211,221,-10,-3,-6
+2021-12,L,Atividades imobiliárias,Serviços,126,124,2,129,139,-10,-11,1
+2021-12,M,"Atividades profissionais, científicas e técnicas",Serviços,917,953,-36,928,966,-38,1,3
+2021-12,N,Atividades administrativas e serviços complementares,Serviços,3543,3762,-219,3643,3893,-250,-39,-8
+2021-12,O,"Administração pública, defesa e seguridade social",Serviços,26,315,-289,90,773,-683,-397,-3
+2021-12,P,Educação,Serviços,317,1500,-1183,326,1532,-1206,-26,-3
+2021-12,Q,Saúde humana e serviços sociais,Serviços,1831,2068,-237,1846,2086,-240,-2,1
+2021-12,R,"Artes, cultura, esporte e recreação",Serviços,226,171,55,229,181,48,-5,2
+2021-12,S,Outras atividades de serviços,Serviços,528,734,-206,550,770,-220,-13,1
+2021-12,T,Serviços domésticos,Serviços,3,3,0,2,3,-1,0,1
+2022-01,A,"Agricultura, pecuária, produção florestal, pesca e aquicultura",Agropecuária,1176,1349,-173,1243,1381,-138,35,0
+2022-01,B,Indústrias extrativas,Indústria,196,219,-23,197,223,-26,-4,-1
+2022-01,C,Indústrias de transformação,Indústria,6295,4797,1498,6385,4868,1517,12,-7
+2022-01,D,Eletricidade e gás,Indústria,24,17,7,26,18,8,1,0
+2022-01,E,"Água, esgoto, atividades de gestão de resíduos e descontaminação",Indústria,196,177,19,197,178,19,1,1
+2022-01,F,Construção,Construção,4970,3230,1740,5044,3340,1704,-23,13
+2022-01,G,Comércio; reparação de veículos automotores e motocicletas,Comércio,8529,9621,-1092,8957,10062,-1105,-14,-1
+2022-01,H,"Transporte, armazenagem e correio",Serviços,2124,2446,-322,2154,2486,-332,-11,-1
+2022-01,I,Alojamento e alimentação,Serviços,1944,2175,-231,2044,2243,-199,32,0
+2022-01,J,Informação e comunicação,Serviços,632,546,86,640,555,85,0,1
+2022-01,K,"Atividades financeiras, de seguros e serviços relacionados",Serviços,254,211,43,270,227,43,0,0
+2022-01,L,Atividades imobiliárias,Serviços,186,112,74,190,115,75,2,1
+2022-01,M,"Atividades profissionais, científicas e técnicas",Serviços,1479,933,546,1501,951,550,4,0
+2022-01,N,Atividades administrativas e serviços complementares,Serviços,4161,3413,748,4241,3577,664,-78,6
+2022-01,O,"Administração pública, defesa e seguridade social",Serviços,59,86,-27,253,184,69,101,5
+2022-01,P,Educação,Serviços,955,770,185,982,797,185,-1,-1
+2022-01,Q,Saúde humana e serviços sociais,Serviços,2391,1919,472,2431,1941,490,15,-3
+2022-01,R,"Artes, cultura, esporte e recreação",Serviços,234,161,73,242,167,75,6,4
+2022-01,S,Outras atividades de serviços,Serviços,756,706,50,801,736,65,17,2
+2022-01,T,Serviços domésticos,Serviços,2,1,1,1,1,0,0,1
+2022-02,A,"Agricultura, pecuária, produção florestal, pesca e aquicultura",Agropecuária,1649,1241,408,1658,1257,401,-4,3
+2022-02,B,Indústrias extrativas,Indústria,225,258,-33,227,260,-33,0,0
+2022-02,C,Indústrias de transformação,Indústria,6296,6429,-133,6361,6457,-96,26,-11
+2022-02,D,Eletricidade e gás,Indústria,26,27,-1,26,27,-1,0,0
+2022-02,E,"Água, esgoto, atividades de gestão de resíduos e descontaminação",Indústria,268,197,71,274,206,68,-3,0
+2022-02,F,Construção,Construção,4704,3639,1065,4777,3898,879,-185,1
+2022-02,G,Comércio; reparação de veículos automotores e motocicletas,Comércio,9597,9687,-90,9827,9841,-14,70,-6
+2022-02,H,"Transporte, armazenagem e correio",Serviços,3290,2165,1125,3311,2197,1114,-10,1
+2022-02,I,Alojamento e alimentação,Serviços,2437,2134,303,2561,2179,382,73,-6
+2022-02,J,Informação e comunicação,Serviços,611,538,73,618,543,75,0,-2
+2022-02,K,"Atividades financeiras, de seguros e serviços relacionados",Serviços,281,227,54,323,238,85,32,1
+2022-02,L,Atividades imobiliárias,Serviços,148,113,35,157,117,40,6,1
+2022-02,M,"Atividades profissionais, científicas e técnicas",Serviços,1314,1001,313,1339,1030,309,-3,1
+2022-02,N,Atividades administrativas e serviços complementares,Serviços,4124,3145,979,4221,3304,917,-54,8
+2022-02,O,"Administração pública, defesa e seguridade social",Serviços,883,29,854,972,170,802,-1,51
+2022-02,P,Educação,Serviços,2114,941,1173,2145,960,1185,13,1
+2022-02,Q,Saúde humana e serviços sociais,Serviços,2472,1851,621,2493,1871,622,0,-1
+2022-02,R,"Artes, cultura, esporte e recreação",Serviços,224,181,43,228,189,39,-4,0
+2022-02,S,Outras atividades de serviços,Serviços,961,741,220,972,757,215,0,5
+2022-02,T,Serviços domésticos,Serviços,4,4,0,4,4,0,0,0
+2022-02,U,Organismos internacionais e outras instituições extraterritoriais,Serviços,0,1,-1,0,1,-1,0,0
+2022-03,A,"Agricultura, pecuária, produção florestal, pesca e aquicultura",Agropecuária,1623,1625,-2,1641,1647,-6,-7,-3
+2022-03,B,Indústrias extrativas,Indústria,237,257,-20,239,268,-29,-9,0
+2022-03,C,Indústrias de transformação,Indústria,6289,5163,1126,6351,5540,811,-311,4
+2022-03,D,Eletricidade e gás,Indústria,31,41,-10,31,41,-10,0,0
+2022-03,E,"Água, esgoto, atividades de gestão de resíduos e descontaminação",Indústria,271,200,71,272,215,57,-15,-1
+2022-03,F,Construção,Construção,4443,3720,723,4501,3989,512,-213,-2
+2022-03,G,Comércio; reparação de veículos automotores e motocicletas,Comércio,10107,10689,-582,10277,11047,-770,-192,-4
+2022-03,H,"Transporte, armazenagem e correio",Serviços,2632,2477,155,2651,2545,106,-51,-2
+2022-03,I,Alojamento e alimentação,Serviços,2292,2205,87,2343,2291,52,-35,0
+2022-03,J,Informação e comunicação,Serviços,632,511,121,638,510,128,-4,-11
+2022-03,K,"Atividades financeiras, de seguros e serviços relacionados",Serviços,293,251,42,295,263,32,-9,1
+2022-03,L,Atividades imobiliárias,Serviços,167,122,45,177,135,42,-3,0
+2022-03,M,"Atividades profissionais, científicas e técnicas",Serviços,1309,1026,283,1325,1064,261,-15,7
+2022-03,N,Atividades administrativas e serviços complementares,Serviços,4236,3832,404,4392,4037,355,-51,-2
+2022-03,O,"Administração pública, defesa e seguridade social",Serviços,105,34,71,253,132,121,58,8
+2022-03,P,Educação,Serviços,1234,793,441,1258,825,433,-10,-2
+2022-03,Q,Saúde humana e serviços sociais,Serviços,1996,1883,113,2013,1991,22,-97,-6
+2022-03,R,"Artes, cultura, esporte e recreação",Serviços,207,207,0,213,209,4,2,-2
+2022-03,S,Outras atividades de serviços,Serviços,756,876,-120,765,897,-132,-13,-1
+2022-03,T,Serviços domésticos,Serviços,2,3,-1,2,3,-1,0,0
+2022-04,A,"Agricultura, pecuária, produção florestal, pesca e aquicultura",Agropecuária,2787,1364,1423,2813,1369,1444,18,-3
+2022-04,B,Indústrias extrativas,Indústria,234,252,-18,235,253,-18,0,0
+2022-04,C,Indústrias de transformação,Indústria,6214,5358,856,6250,5385,865,7,-2
+2022-04,D,Eletricidade e gás,Indústria,29,23,6,29,23,6,0,0
+2022-04,E,"Água, esgoto, atividades de gestão de resíduos e descontaminação",Indústria,235,186,49,240,186,54,5,0
+2022-04,F,Construção,Construção,4013,4054,-41,4058,4076,-18,26,3
+2022-04,G,Comércio; reparação de veículos automotores e motocicletas,Comércio,9918,9440,478,10016,9507,509,30,-1
+2022-04,H,"Transporte, armazenagem e correio",Serviços,2357,2186,171,2393,2206,187,17,1
+2022-04,I,Alojamento e alimentação,Serviços,2117,1950,167,2150,1977,173,6,0
+2022-04,J,Informação e comunicação,Serviços,653,527,126,655,529,126,0,0
+2022-04,K,"Atividades financeiras, de seguros e serviços relacionados",Serviços,328,314,14,327,315,12,-1,1
+2022-04,L,Atividades imobiliárias,Serviços,121,159,-38,124,175,-51,-13,0
+2022-04,M,"Atividades profissionais, científicas e técnicas",Serviços,1215,1072,143,1234,1075,159,16,0
+2022-04,N,Atividades administrativas e serviços complementares,Serviços,4963,3268,1695,4991,3292,1699,10,6
+2022-04,O,"Administração pública, defesa e seguridade social",Serviços,157,121,36,172,193,-21,-56,1
+2022-04,P,Educação,Serviços,895,767,128,903,773,130,2,0
+2022-04,Q,Saúde humana e serviços sociais,Serviços,1884,1870,14,1897,1890,7,-5,2
+2022-04,R,"Artes, cultura, esporte e recreação",Serviços,242,187,55,242,191,51,-3,1
+2022-04,S,Outras atividades de serviços,Serviços,896,733,163,903,740,163,0,0
+2022-04,T,Serviços domésticos,Serviços,2,2,0,2,2,0,0,0
+2022-05,A,"Agricultura, pecuária, produção florestal, pesca e aquicultura",Agropecuária,8069,2142,5927,8147,2154,5993,70,4
+2022-05,B,Indústrias extrativas,Indústria,230,300,-70,230,303,-73,-3,0
+2022-05,C,Indústrias de transformação,Indústria,7647,5994,1653,7708,6036,1672,13,-6
+2022-05,D,Eletricidade e gás,Indústria,38,60,-22,38,60,-22,0,0
+2022-05,E,"Água, esgoto, atividades de gestão de resíduos e descontaminação",Indústria,217,173,44,224,184,40,-4,0
+2022-05,F,Construção,Construção,4596,4080,516,4638,4154,484,-14,18
+2022-05,G,Comércio; reparação de veículos automotores e motocicletas,Comércio,11644,9486,2158,11793,9613,2180,2,-20
+2022-05,H,"Transporte, armazenagem e correio",Serviços,2897,2445,452,2931,2473,458,5,-1
+2022-05,I,Alojamento e alimentação,Serviços,2847,2052,795,2919,2084,835,38,-2
+2022-05,J,Informação e comunicação,Serviços,711,519,192,714,525,189,-1,2
+2022-05,K,"Atividades financeiras, de seguros e serviços relacionados",Serviços,333,266,67,333,269,64,-3,0
+2022-05,L,Atividades imobiliárias,Serviços,163,163,0,165,168,-3,-3,0
+2022-05,M,"Atividades profissionais, científicas e técnicas",Serviços,1658,1096,562,1703,1138,565,5,2
+2022-05,N,Atividades administrativas e serviços complementares,Serviços,4513,3751,762,4582,3878,704,-72,-14
+2022-05,O,"Administração pública, defesa e seguridade social",Serviços,41,56,-15,65,87,-22,-6,1
+2022-05,P,Educação,Serviços,894,728,166,904,733,171,5,0
+2022-05,Q,Saúde humana e serviços sociais,Serviços,1979,2078,-99,1991,2134,-143,-46,-2
+2022-05,R,"Artes, cultura, esporte e recreação",Serviços,200,186,14,222,191,31,17,0
+2022-05,S,Outras atividades de serviços,Serviços,821,659,162,831,669,162,-2,-2
+2022-05,T,Serviços domésticos,Serviços,5,3,2,5,3,2,0,0
+2022-06,A,"Agricultura, pecuária, produção florestal, pesca e aquicultura",Agropecuária,2251,4067,-1816,2275,4074,-1799,18,1
+2022-06,B,Indústrias extrativas,Indústria,227,268,-41,228,266,-38,-1,-4
+2022-06,C,Indústrias de transformação,Indústria,6307,5996,311,6324,6018,306,-10,-5
+2022-06,D,Eletricidade e gás,Indústria,34,16,18,34,16,18,0,0
+2022-06,E,"Água, esgoto, atividades de gestão de resíduos e descontaminação",Indústria,314,152,162,314,161,153,-9,0
+2022-06,F,Construção,Construção,4356,4144,212,4405,4190,215,-6,-9
+2022-06,G,Comércio; reparação de veículos automotores e motocicletas,Comércio,10585,9583,1002,10691,9671,1020,19,1
+2022-06,H,"Transporte, armazenagem e correio",Serviços,2829,2269,560,2848,2275,573,13,0
+2022-06,I,Alojamento e alimentação,Serviços,2152,1950,202,2177,1980,197,-7,-2
+2022-06,J,Informação e comunicação,Serviços,645,500,145,650,502,148,3,0
+2022-06,K,"Atividades financeiras, de seguros e serviços relacionados",Serviços,324,256,68,335,258,77,9,0
+2022-06,L,Atividades imobiliárias,Serviços,134,119,15,136,121,15,-1,-1
+2022-06,M,"Atividades profissionais, científicas e técnicas",Serviços,1515,1094,421,1545,1128,417,-5,-1
+2022-06,N,Atividades administrativas e serviços complementares,Serviços,3749,3169,580,3786,3185,601,13,-8
+2022-06,O,"Administração pública, defesa e seguridade social",Serviços,171,74,97,225,135,90,-2,5
+2022-06,P,Educação,Serviços,837,793,44,849,796,53,9,0
+2022-06,Q,Saúde humana e serviços sociais,Serviços,1870,1734,136,1877,1751,126,-12,-2
+2022-06,R,"Artes, cultura, esporte e recreação",Serviços,193,161,32,202,168,34,2,0
+2022-06,S,Outras atividades de serviços,Serviços,862,714,148,867,715,152,2,-2
+2022-06,T,Serviços domésticos,Serviços,25,3,22,25,3,22,0,0
+2022-07,A,"Agricultura, pecuária, produção florestal, pesca e aquicultura",Agropecuária,1512,4670,-3158,1532,4676,-3144,13,-1
+2022-07,B,Indústrias extrativas,Indústria,211,218,-7,213,220,-7,0,0
+2022-07,C,Indústrias de transformação,Indústria,5796,5420,376,5828,5459,369,8,15
+2022-07,D,Eletricidade e gás,Indústria,24,18,6,24,18,6,0,0
+2022-07,E,"Água, esgoto, atividades de gestão de resíduos e descontaminação",Indústria,208,182,26,209,182,27,1,0
+2022-07,F,Construção,Construção,3996,3471,525,4020,3537,483,-56,-14
+2022-07,G,Comércio; reparação de veículos automotores e motocicletas,Comércio,10656,10198,458,10762,10292,470,3,-9
+2022-07,H,"Transporte, armazenagem e correio",Serviços,2566,2331,235,2591,2381,210,-28,-3
+2022-07,I,Alojamento e alimentação,Serviços,2132,2056,76,2195,2084,111,32,-3
+2022-07,J,Informação e comunicação,Serviços,535,539,-4,537,542,-5,0,1
+2022-07,K,"Atividades financeiras, de seguros e serviços relacionados",Serviços,289,329,-40,292,332,-40,0,0
+2022-07,L,Atividades imobiliárias,Serviços,107,124,-17,112,134,-22,-5,0
+2022-07,M,"Atividades profissionais, científicas e técnicas",Serviços,1393,1127,266,1409,1159,250,-16,0
+2022-07,N,Atividades administrativas e serviços complementares,Serviços,3913,3237,676,3961,3305,656,-25,-5
+2022-07,O,"Administração pública, defesa e seguridade social",Serviços,120,78,42,144,108,36,-12,-6
+2022-07,P,Educação,Serviços,804,961,-157,812,984,-172,-15,0
+2022-07,Q,Saúde humana e serviços sociais,Serviços,1853,1712,141,1871,1723,148,11,4
+2022-07,R,"Artes, cultura, esporte e recreação",Serviços,236,196,40,241,211,30,-10,0
+2022-07,S,Outras atividades de serviços,Serviços,691,691,0,693,696,-3,-3,0
+2022-07,T,Serviços domésticos,Serviços,9,6,3,9,6,3,0,0
+2022-07,U,Organismos internacionais e outras instituições extraterritoriais,Serviços,0,1,-1,0,1,-1,0,0
+2022-07,Z,Não identificado,Não identificado,0,0,0,4,0,4,4,0
+2022-08,A,"Agricultura, pecuária, produção florestal, pesca e aquicultura",Agropecuária,1634,2916,-1282,1649,2921,-1272,13,3
+2022-08,B,Indústrias extrativas,Indústria,305,202,103,308,206,102,-1,0
+2022-08,C,Indústrias de transformação,Indústria,6933,5540,1393,6971,5598,1373,-22,-2
+2022-08,D,Eletricidade e gás,Indústria,27,21,6,27,23,4,-2,0
+2022-08,E,"Água, esgoto, atividades de gestão de resíduos e descontaminação",Indústria,174,169,5,174,169,5,-1,-1
+2022-08,F,Construção,Construção,4600,3961,639,4647,4036,611,-27,1
+2022-08,G,Comércio; reparação de veículos automotores e motocicletas,Comércio,11768,10791,977,11865,10864,1001,16,-8
+2022-08,H,"Transporte, armazenagem e correio",Serviços,2684,2244,440,2698,2408,290,-152,-2
+2022-08,I,Alojamento e alimentação,Serviços,2726,2327,399,2756,2361,395,-3,1
+2022-08,J,Informação e comunicação,Serviços,552,525,27,557,529,28,1,0
+2022-08,K,"Atividades financeiras, de seguros e serviços relacionados",Serviços,304,307,-3,306,306,0,1,-2
+2022-08,L,Atividades imobiliárias,Serviços,148,137,11,154,138,16,5,0
+2022-08,M,"Atividades profissionais, científicas e técnicas",Serviços,1606,1233,373,1638,1240,398,26,1
+2022-08,N,Atividades administrativas e serviços complementares,Serviços,4575,3660,915,4610,3679,931,16,0
+2022-08,O,"Administração pública, defesa e seguridade social",Serviços,179,78,101,183,76,107,2,-4
+2022-08,P,Educação,Serviços,1439,844,595,1448,843,605,10,0
+2022-08,Q,Saúde humana e serviços sociais,Serviços,1805,2248,-443,1824,2252,-428,12,-3
+2022-08,R,"Artes, cultura, esporte e recreação",Serviços,243,175,68,247,188,59,-9,0
+2022-08,S,Outras atividades de serviços,Serviços,770,749,21,772,750,22,0,-1
+2022-08,T,Serviços domésticos,Serviços,2,2,0,2,2,0,0,0
+2022-09,A,"Agricultura, pecuária, produção florestal, pesca e aquicultura",Agropecuária,1646,1934,-288,1652,1941,-289,-5,-4
+2022-09,B,Indústrias extrativas,Indústria,242,209,33,243,209,34,0,-1
+2022-09,C,Indústrias de transformação,Indústria,6714,5784,930,6723,5818,905,-12,13
+2022-09,D,Eletricidade e gás,Indústria,31,13,18,31,13,18,0,0
+2022-09,E,"Água, esgoto, atividades de gestão de resíduos e descontaminação",Indústria,198,208,-10,200,208,-8,1,-1
+2022-09,F,Construção,Construção,5394,3619,1775,5415,3676,1739,-36,0
+2022-09,G,Comércio; reparação de veículos automotores e motocicletas,Comércio,10859,8819,2040,10931,8900,2031,-16,-7
+2022-09,H,"Transporte, armazenagem e correio",Serviços,2832,2045,787,2845,2118,727,-62,-2
+2022-09,I,Alojamento e alimentação,Serviços,2226,1945,281,2272,1976,296,17,2
+2022-09,J,Informação e comunicação,Serviços,536,500,36,541,503,38,2,0
+2022-09,K,"Atividades financeiras, de seguros e serviços relacionados",Serviços,237,257,-20,238,258,-20,0,0
+2022-09,L,Atividades imobiliárias,Serviços,141,111,30,144,115,29,-1,0
+2022-09,M,"Atividades profissionais, científicas e técnicas",Serviços,1726,1236,490,1748,1258,490,2,2
+2022-09,N,Atividades administrativas e serviços complementares,Serviços,4361,3399,962,4418,3463,955,-6,1
+2022-09,O,"Administração pública, defesa e seguridade social",Serviços,127,57,70,126,77,49,-11,10
+2022-09,P,Educação,Serviços,939,673,266,949,673,276,8,-2
+2022-09,Q,Saúde humana e serviços sociais,Serviços,1838,1736,102,1852,1755,97,-4,1
+2022-09,R,"Artes, cultura, esporte e recreação",Serviços,204,162,42,207,168,39,-3,0
+2022-09,S,Outras atividades de serviços,Serviços,811,618,193,816,622,194,1,0
+2022-09,T,Serviços domésticos,Serviços,0,2,-2,0,2,-2,0,0
+2022-10,A,"Agricultura, pecuária, produção florestal, pesca e aquicultura",Agropecuária,1350,1479,-129,1358,1489,-131,0,2
+2022-10,B,Indústrias extrativas,Indústria,199,229,-30,196,231,-35,-2,3
+2022-10,C,Indústrias de transformação,Indústria,5526,6111,-585,5579,6148,-569,17,1
+2022-10,D,Eletricidade e gás,Indústria,13,26,-13,13,26,-13,0,0
+2022-10,E,"Água, esgoto, atividades de gestão de resíduos e descontaminação",Indústria,141,181,-40,141,185,-44,-4,0
+2022-10,F,Construção,Construção,4368,4257,111,4414,4313,101,-7,3
+2022-10,G,Comércio; reparação de veículos automotores e motocicletas,Comércio,10758,8974,1784,10865,9079,1786,-6,-8
+2022-10,H,"Transporte, armazenagem e correio",Serviços,2726,2169,557,2750,2187,563,4,-2
+2022-10,I,Alojamento e alimentação,Serviços,2269,2197,72,2296,2221,75,1,-2
+2022-10,J,Informação e comunicação,Serviços,550,496,54,556,507,49,-5,0
+2022-10,K,"Atividades financeiras, de seguros e serviços relacionados",Serviços,242,267,-25,244,269,-25,-1,-1
+2022-10,L,Atividades imobiliárias,Serviços,136,93,43,138,95,43,0,0
+2022-10,M,"Atividades profissionais, científicas e técnicas",Serviços,1370,1258,112,1383,1274,109,-3,0
+2022-10,N,Atividades administrativas e serviços complementares,Serviços,4571,3489,1082,4622,3562,1060,-21,1
+2022-10,O,"Administração pública, defesa e seguridade social",Serviços,22,43,-21,41,67,-26,-5,0
+2022-10,P,Educação,Serviços,732,617,115,742,624,118,4,1
+2022-10,Q,Saúde humana e serviços sociais,Serviços,1621,1634,-13,1633,1646,-13,-1,-1
+2022-10,R,"Artes, cultura, esporte e recreação",Serviços,183,181,2,191,183,8,6,0
+2022-10,S,Outras atividades de serviços,Serviços,729,637,92,738,648,90,-1,1
+2022-10,T,Serviços domésticos,Serviços,8,4,4,8,4,4,0,0
+2022-11,A,"Agricultura, pecuária, produção florestal, pesca e aquicultura",Agropecuária,1489,1622,-133,1475,1628,-153,0,20
+2022-11,B,Indústrias extrativas,Indústria,222,187,35,220,187,33,0,2
+2022-11,C,Indústrias de transformação,Indústria,4754,5310,-556,4789,5399,-610,-55,-1
+2022-11,D,Eletricidade e gás,Indústria,21,19,2,20,19,1,0,1
+2022-11,E,"Água, esgoto, atividades de gestão de resíduos e descontaminação",Indústria,166,171,-5,170,177,-7,-2,0
+2022-11,F,Construção,Construção,3682,3690,-8,3714,3741,-27,-25,-6
+2022-11,G,Comércio; reparação de veículos automotores e motocicletas,Comércio,11864,9538,2326,11979,9644,2335,5,-4
+2022-11,H,"Transporte, armazenagem e correio",Serviços,2794,2189,605,2799,2212,587,-15,3
+2022-11,I,Alojamento e alimentação,Serviços,2418,1965,453,2439,1995,444,-9,0
+2022-11,J,Informação e comunicação,Serviços,590,503,87,595,516,79,-8,0
+2022-11,K,"Atividades financeiras, de seguros e serviços relacionados",Serviços,234,231,3,237,234,3,0,0
+2022-11,L,Atividades imobiliárias,Serviços,136,125,11,137,126,11,1,1
+2022-11,M,"Atividades profissionais, científicas e técnicas",Serviços,1101,1055,46,1107,1058,49,-2,-5
+2022-11,N,Atividades administrativas e serviços complementares,Serviços,4046,3287,759,4128,3425,703,-57,-1
+2022-11,O,"Administração pública, defesa e seguridade social",Serviços,42,36,6,42,52,-10,-16,0
+2022-11,P,Educação,Serviços,568,573,-5,581,579,2,8,1
+2022-11,Q,Saúde humana e serviços sociais,Serviços,1519,1456,63,1529,1475,54,-10,-1
+2022-11,R,"Artes, cultura, esporte e recreação",Serviços,169,154,15,176,158,18,3,0
+2022-11,S,Outras atividades de serviços,Serviços,678,683,-5,680,691,-11,-4,2
+2022-11,T,Serviços domésticos,Serviços,12,10,2,12,10,2,0,0
+2022-11,Z,Não identificado,Não identificado,0,0,0,1,0,1,1,0
+2022-12,A,"Agricultura, pecuária, produção florestal, pesca e aquicultura",Agropecuária,1054,1426,-372,1054,1470,-416,-39,5
+2022-12,B,Indústrias extrativas,Indústria,76,196,-120,76,196,-120,-1,-1
+2022-12,C,Indústrias de transformação,Indústria,3305,5236,-1931,3371,5331,-1960,-19,10
+2022-12,D,Eletricidade e gás,Indústria,23,43,-20,23,43,-20,0,0
+2022-12,E,"Água, esgoto, atividades de gestão de resíduos e descontaminação",Indústria,160,124,36,160,128,32,-4,0
+2022-12,F,Construção,Construção,2867,4376,-1509,2916,4423,-1507,-20,-22
+2022-12,G,Comércio; reparação de veículos automotores e motocicletas,Comércio,10849,9801,1048,10971,9895,1076,23,-5
+2022-12,H,"Transporte, armazenagem e correio",Serviços,1835,3434,-1599,1862,3473,-1611,-13,-1
+2022-12,I,Alojamento e alimentação,Serviços,2307,1985,322,2339,2011,328,4,-2
+2022-12,J,Informação e comunicação,Serviços,354,429,-75,353,429,-76,-2,-1
+2022-12,K,"Atividades financeiras, de seguros e serviços relacionados",Serviços,165,204,-39,165,206,-41,-2,0
+2022-12,L,Atividades imobiliárias,Serviços,119,117,2,121,120,1,-1,0
+2022-12,M,"Atividades profissionais, científicas e técnicas",Serviços,854,1080,-226,867,1128,-261,-44,-9
+2022-12,N,Atividades administrativas e serviços complementares,Serviços,3644,3645,-1,3695,3733,-38,-41,-4
+2022-12,O,"Administração pública, defesa e seguridade social",Serviços,69,696,-627,69,720,-651,-24,0
+2022-12,P,Educação,Serviços,291,1611,-1320,297,1623,-1326,-8,-2
+2022-12,Q,Saúde humana e serviços sociais,Serviços,1547,1890,-343,1569,1968,-399,-77,-21
+2022-12,R,"Artes, cultura, esporte e recreação",Serviços,168,178,-10,170,181,-11,-2,-1
+2022-12,S,Outras atividades de serviços,Serviços,587,883,-296,593,892,-299,-3,0
+2022-12,T,Serviços domésticos,Serviços,2,5,-3,2,5,-3,0,0
+2023-01,A,"Agricultura, pecuária, produção florestal, pesca e aquicultura",Agropecuária,1275,1281,-6,1319,1313,6,10,-2
+2023-01,B,Indústrias extrativas,Indústria,172,183,-11,174,183,-9,2,0
+2023-01,C,Indústrias de transformação,Indústria,6136,5592,544,6211,5660,551,7,0
+2023-01,D,Eletricidade e gás,Indústria,13,8,5,13,8,5,0,0
+2023-01,E,"Água, esgoto, atividades de gestão de resíduos e descontaminação",Indústria,241,253,-12,243,253,-10,2,0
+2023-01,F,Construção,Construção,5028,3825,1203,5090,3895,1195,-14,-6
+2023-01,G,Comércio; reparação de veículos automotores e motocicletas,Comércio,10131,11118,-987,10280,11215,-935,45,-7
+2023-01,H,"Transporte, armazenagem e correio",Serviços,2271,2413,-142,2305,2478,-173,-33,-2
+2023-01,I,Alojamento e alimentação,Serviços,2299,2531,-232,2351,2554,-203,28,-1
+2023-01,J,Informação e comunicação,Serviços,613,486,127,619,494,125,-2,0
+2023-01,K,"Atividades financeiras, de seguros e serviços relacionados",Serviços,231,261,-30,233,261,-28,2,0
+2023-01,L,Atividades imobiliárias,Serviços,164,137,27,167,139,28,1,0
+2023-01,M,"Atividades profissionais, científicas e técnicas",Serviços,1341,1137,204,1367,1164,203,-1,0
+2023-01,N,Atividades administrativas e serviços complementares,Serviços,4824,5248,-424,4874,5324,-450,-24,2
+2023-01,O,"Administração pública, defesa e seguridade social",Serviços,814,158,656,815,161,654,-2,0
+2023-01,P,Educação,Serviços,1131,892,239,1153,900,253,11,-3
+2023-01,Q,Saúde humana e serviços sociais,Serviços,1954,1655,299,1979,1674,305,6,0
+2023-01,R,"Artes, cultura, esporte e recreação",Serviços,288,256,32,295,259,36,4,0
+2023-01,S,Outras atividades de serviços,Serviços,834,690,144,848,697,151,8,1
+2023-01,T,Serviços domésticos,Serviços,0,1,-1,0,1,-1,0,0
+2023-02,A,"Agricultura, pecuária, produção florestal, pesca e aquicultura",Agropecuária,1370,1244,126,1375,1344,31,-93,2
+2023-02,B,Indústrias extrativas,Indústria,341,158,183,343,159,184,0,-1
+2023-02,C,Indústrias de transformação,Indústria,5657,5467,190,5712,5514,198,8,0
+2023-02,D,Eletricidade e gás,Indústria,10,13,-3,10,13,-3,0,0
+2023-02,E,"Água, esgoto, atividades de gestão de resíduos e descontaminação",Indústria,181,193,-12,182,197,-15,-3,0
+2023-02,F,Construção,Construção,4261,3525,736,4290,3590,700,-37,-1
+2023-02,G,Comércio; reparação de veículos automotores e motocicletas,Comércio,9731,10158,-427,10029,10238,-209,208,-10
+2023-02,H,"Transporte, armazenagem e correio",Serviços,3258,2353,905,3291,2374,917,13,1
+2023-02,I,Alojamento e alimentação,Serviços,2463,2315,148,2488,2340,148,6,6
+2023-02,J,Informação e comunicação,Serviços,486,502,-16,493,504,-11,4,-1
+2023-02,K,"Atividades financeiras, de seguros e serviços relacionados",Serviços,192,218,-26,194,222,-28,-2,0
+2023-02,L,Atividades imobiliárias,Serviços,132,111,21,135,111,24,3,0
+2023-02,M,"Atividades profissionais, científicas e técnicas",Serviços,1197,1106,91,1228,1117,111,22,2
+2023-02,N,Atividades administrativas e serviços complementares,Serviços,4439,4873,-434,4477,4988,-511,-74,3
+2023-02,O,"Administração pública, defesa e seguridade social",Serviços,679,44,635,683,47,636,2,1
+2023-02,P,Educação,Serviços,1974,1044,930,2012,1056,956,20,-6
+2023-02,Q,Saúde humana e serviços sociais,Serviços,1864,1632,232,1889,1651,238,2,-4
+2023-02,R,"Artes, cultura, esporte e recreação",Serviços,267,187,80,275,191,84,6,2
+2023-02,S,Outras atividades de serviços,Serviços,866,659,207,875,669,206,2,3
+2023-03,A,"Agricultura, pecuária, produção florestal, pesca e aquicultura",Agropecuária,1692,1579,113,1718,1597,121,9,1
+2023-03,B,Indústrias extrativas,Indústria,329,214,115,329,215,114,-1,0
+2023-03,C,Indústrias de transformação,Indústria,7368,6524,844,7433,6592,841,3,6
+2023-03,D,Eletricidade e gás,Indústria,8,12,-4,8,12,-4,0,0
+2023-03,E,"Água, esgoto, atividades de gestão de resíduos e descontaminação",Indústria,250,231,19,256,232,24,5,0
+2023-03,F,Construção,Construção,5395,4112,1283,5439,4160,1279,-2,2
+2023-03,G,Comércio; reparação de veículos automotores e motocicletas,Comércio,12285,12097,188,12402,12195,207,20,1
+2023-03,H,"Transporte, armazenagem e correio",Serviços,3501,2568,933,3536,2598,938,2,-3
+2023-03,I,Alojamento e alimentação,Serviços,2653,2629,24,2685,2662,23,-8,-7
+2023-03,J,Informação e comunicação,Serviços,602,556,46,600,558,42,-1,3
+2023-03,K,"Atividades financeiras, de seguros e serviços relacionados",Serviços,273,257,16,278,259,19,2,-1
+2023-03,L,Atividades imobiliárias,Serviços,165,160,5,165,161,4,-2,-1
+2023-03,M,"Atividades profissionais, científicas e técnicas",Serviços,1473,1321,152,1486,1314,172,4,-16
+2023-03,N,Atividades administrativas e serviços complementares,Serviços,5345,5520,-175,5430,5566,-136,54,15
+2023-03,O,"Administração pública, defesa e seguridade social",Serviços,180,105,75,180,108,72,-3,0
+2023-03,P,Educação,Serviços,1430,1032,398,1452,1045,407,10,1
+2023-03,Q,Saúde humana e serviços sociais,Serviços,2291,1971,320,2307,1996,311,-8,1
+2023-03,R,"Artes, cultura, esporte e recreação",Serviços,242,265,-23,244,270,-26,-3,0
+2023-03,S,Outras atividades de serviços,Serviços,974,856,118,980,866,114,0,4
+2023-03,T,Serviços domésticos,Serviços,1,0,1,1,0,1,0,0
+2023-04,A,"Agricultura, pecuária, produção florestal, pesca e aquicultura",Agropecuária,3100,1244,1856,3160,1286,1874,17,-1
+2023-04,B,Indústrias extrativas,Indústria,340,213,127,342,216,126,-1,0
+2023-04,C,Indústrias de transformação,Indústria,5684,5562,122,5734,5621,113,-12,-3
+2023-04,D,Eletricidade e gás,Indústria,23,8,15,23,8,15,0,0
+2023-04,E,"Água, esgoto, atividades de gestão de resíduos e descontaminação",Indústria,263,178,85,271,190,81,-4,0
+2023-04,F,Construção,Construção,4614,3680,934,4705,3740,965,27,-4
+2023-04,G,Comércio; reparação de veículos automotores e motocicletas,Comércio,10403,9725,678,10521,9835,686,14,6
+2023-04,H,"Transporte, armazenagem e correio",Serviços,2703,2287,416,2724,2316,408,-10,-2
+2023-04,I,Alojamento e alimentação,Serviços,2081,2222,-141,2118,2259,-141,0,0
+2023-04,J,Informação e comunicação,Serviços,477,516,-39,482,521,-39,0,0
+2023-04,K,"Atividades financeiras, de seguros e serviços relacionados",Serviços,412,225,187,416,226,190,3,0
+2023-04,L,Atividades imobiliárias,Serviços,118,131,-13,121,135,-14,-1,0
+2023-04,M,"Atividades profissionais, científicas e técnicas",Serviços,1252,1145,107,1271,1155,116,9,0
+2023-04,N,Atividades administrativas e serviços complementares,Serviços,4295,3727,568,4346,3825,521,-45,2
+2023-04,O,"Administração pública, defesa e seguridade social",Serviços,74,107,-33,77,112,-35,-2,0
+2023-04,P,Educação,Serviços,1072,767,305,1086,780,306,3,2
+2023-04,Q,Saúde humana e serviços sociais,Serviços,2234,1744,490,2282,1834,448,-41,1
+2023-04,R,"Artes, cultura, esporte e recreação",Serviços,192,170,22,195,173,22,0,0
+2023-04,S,Outras atividades de serviços,Serviços,813,708,105,825,716,109,3,-1
+2023-04,T,Serviços domésticos,Serviços,0,2,-2,0,2,-2,0,0
+2023-05,A,"Agricultura, pecuária, produção florestal, pesca e aquicultura",Agropecuária,9982,2844,7138,10048,2838,7210,62,-10
+2023-05,B,Indústrias extrativas,Indústria,299,202,97,299,204,95,-2,0
+2023-05,C,Indústrias de transformação,Indústria,7427,6157,1270,7436,6192,1244,-11,15
+2023-05,D,Eletricidade e gás,Indústria,4,6,-2,4,6,-2,0,0
+2023-05,E,"Água, esgoto, atividades de gestão de resíduos e descontaminação",Indústria,257,260,-3,258,262,-4,-2,-1
+2023-05,F,Construção,Construção,5223,4373,850,5241,4432,809,-37,4
+2023-05,G,Comércio; reparação de veículos automotores e motocicletas,Comércio,12055,10571,1484,12140,10644,1496,10,-2
+2023-05,H,"Transporte, armazenagem e correio",Serviços,3254,2741,513,3272,2759,513,-1,-1
+2023-05,I,Alojamento e alimentação,Serviços,2510,2783,-273,2528,2821,-293,-23,-3
+2023-05,J,Informação e comunicação,Serviços,577,480,97,580,480,100,1,-2
+2023-05,K,"Atividades financeiras, de seguros e serviços relacionados",Serviços,323,257,66,324,257,67,4,3
+2023-05,L,Atividades imobiliárias,Serviços,115,143,-28,116,144,-28,0,0
+2023-05,M,"Atividades profissionais, científicas e técnicas",Serviços,1579,1280,299,1589,1284,305,10,4
+2023-05,N,Atividades administrativas e serviços complementares,Serviços,5720,4369,1351,5759,4411,1348,-10,-7
+2023-05,O,"Administração pública, defesa e seguridade social",Serviços,51,77,-26,51,79,-28,-2,0
+2023-05,P,Educação,Serviços,1005,844,161,1015,852,163,4,2
+2023-05,Q,Saúde humana e serviços sociais,Serviços,2381,1980,401,2391,2004,387,-14,0
+2023-05,R,"Artes, cultura, esporte e recreação",Serviços,259,206,53,263,206,57,4,0
+2023-05,S,Outras atividades de serviços,Serviços,907,762,145,919,765,154,10,1
+2023-05,T,Serviços domésticos,Serviços,0,0,0,1,0,1,1,0
+2023-06,A,"Agricultura, pecuária, produção florestal, pesca e aquicultura",Agropecuária,2322,6227,-3905,2345,6251,-3906,-12,-11
+2023-06,B,Indústrias extrativas,Indústria,264,220,44,265,223,42,-2,0
+2023-06,C,Indústrias de transformação,Indústria,6465,5884,581,6452,5914,538,-5,38
+2023-06,D,Eletricidade e gás,Indústria,31,3,28,31,3,28,0,0
+2023-06,E,"Água, esgoto, atividades de gestão de resíduos e descontaminação",Indústria,293,181,112,295,181,114,2,0
+2023-06,F,Construção,Construção,5014,4217,797,5033,4258,775,-29,-7
+2023-06,G,Comércio; reparação de veículos automotores e motocicletas,Comércio,11474,10538,936,11550,10617,933,-1,2
+2023-06,H,"Transporte, armazenagem e correio",Serviços,2954,2607,347,2962,2627,335,-4,8
+2023-06,I,Alojamento e alimentação,Serviços,2386,2209,177,2409,2236,173,-4,0
+2023-06,J,Informação e comunicação,Serviços,522,491,31,526,491,35,4,0
+2023-06,K,"Atividades financeiras, de seguros e serviços relacionados",Serviços,268,270,-2,270,270,0,0,-2
+2023-06,L,Atividades imobiliárias,Serviços,144,159,-15,146,160,-14,1,0
+2023-06,M,"Atividades profissionais, científicas e técnicas",Serviços,1461,1186,275,1477,1194,283,8,0
+2023-06,N,Atividades administrativas e serviços complementares,Serviços,4691,4178,513,4742,4232,510,-1,2
+2023-06,O,"Administração pública, defesa e seguridade social",Serviços,68,53,15,84,54,30,15,0
+2023-06,P,Educação,Serviços,831,788,43,836,796,40,-4,-1
+2023-06,Q,Saúde humana e serviços sociais,Serviços,2288,1829,459,2301,1839,462,2,-1
+2023-06,R,"Artes, cultura, esporte e recreação",Serviços,276,189,87,277,190,87,-1,-1
+2023-06,S,Outras atividades de serviços,Serviços,829,716,113,840,724,116,3,0
+2023-07,A,"Agricultura, pecuária, produção florestal, pesca e aquicultura",Agropecuária,1569,4674,-3105,1583,4693,-3110,-7,-2
+2023-07,B,Indústrias extrativas,Indústria,206,202,4,206,204,2,-2,0
+2023-07,C,Indústrias de transformação,Indústria,6377,5617,760,6396,5642,754,-4,2
+2023-07,D,Eletricidade e gás,Indústria,9,10,-1,9,10,-1,0,0
+2023-07,E,"Água, esgoto, atividades de gestão de resíduos e descontaminação",Indústria,233,212,21,234,212,22,1,0
+2023-07,F,Construção,Construção,5166,3877,1289,5210,3910,1300,10,-1
+2023-07,G,Comércio; reparação de veículos automotores e motocicletas,Comércio,11838,10778,1060,11919,10861,1058,-6,-4
+2023-07,H,"Transporte, armazenagem e correio",Serviços,2998,2589,409,3003,2600,403,-5,1
+2023-07,I,Alojamento e alimentação,Serviços,2167,2103,64,2184,2114,70,0,-6
+2023-07,J,Informação e comunicação,Serviços,475,514,-39,474,517,-43,0,4
+2023-07,K,"Atividades financeiras, de seguros e serviços relacionados",Serviços,254,256,-2,259,255,4,5,-1
+2023-07,L,Atividades imobiliárias,Serviços,143,120,23,144,121,23,0,0
+2023-07,M,"Atividades profissionais, científicas e técnicas",Serviços,1554,1265,289,1572,1272,300,11,0
+2023-07,N,Atividades administrativas e serviços complementares,Serviços,4743,4253,490,4796,4295,501,12,1
+2023-07,O,"Administração pública, defesa e seguridade social",Serviços,48,61,-13,48,64,-16,-3,0
+2023-07,P,Educação,Serviços,949,1035,-86,961,1048,-87,0,1
+2023-07,Q,Saúde humana e serviços sociais,Serviços,2269,1688,581,2301,1724,577,-3,1
+2023-07,R,"Artes, cultura, esporte e recreação",Serviços,211,175,36,219,182,37,0,-1
+2023-07,S,Outras atividades de serviços,Serviços,778,747,31,781,749,32,-2,-3
+2023-08,A,"Agricultura, pecuária, produção florestal, pesca e aquicultura",Agropecuária,1589,2644,-1055,1598,2651,-1053,2,0
+2023-08,B,Indústrias extrativas,Indústria,269,190,79,269,193,76,-3,0
+2023-08,C,Indústrias de transformação,Indústria,6409,6991,-582,6434,7025,-591,-8,1
+2023-08,D,Eletricidade e gás,Indústria,10,5,5,10,5,5,0,0
+2023-08,E,"Água, esgoto, atividades de gestão de resíduos e descontaminação",Indústria,226,176,50,227,177,50,0,0
+2023-08,F,Construção,Construção,5346,5011,335,5370,5053,317,-32,-14
+2023-08,G,Comércio; reparação de veículos automotores e motocicletas,Comércio,12504,11755,749,12576,11801,775,28,2
+2023-08,H,"Transporte, armazenagem e correio",Serviços,3230,2547,683,3240,2585,655,-24,4
+2023-08,I,Alojamento e alimentação,Serviços,2524,2311,213,2543,2321,222,6,-3
+2023-08,J,Informação e comunicação,Serviços,543,512,31,547,512,35,4,0
+2023-08,K,"Atividades financeiras, de seguros e serviços relacionados",Serviços,319,302,17,319,303,16,-1,0
+2023-08,L,Atividades imobiliárias,Serviços,123,137,-14,126,139,-13,1,0
+2023-08,M,"Atividades profissionais, científicas e técnicas",Serviços,1398,1362,36,1407,1367,40,5,1
+2023-08,N,Atividades administrativas e serviços complementares,Serviços,4554,5059,-505,4607,5108,-501,-6,-10
+2023-08,O,"Administração pública, defesa e seguridade social",Serviços,50,161,-111,51,161,-110,0,-1
+2023-08,P,Educação,Serviços,1369,999,370,1377,1007,370,0,0
+2023-08,Q,Saúde humana e serviços sociais,Serviços,2159,2064,95,2166,2103,63,-33,-1
+2023-08,R,"Artes, cultura, esporte e recreação",Serviços,314,315,-1,315,315,0,2,1
+2023-08,S,Outras atividades de serviços,Serviços,853,929,-76,859,938,-79,-3,0
+2023-08,T,Serviços domésticos,Serviços,0,1,-1,0,1,-1,0,0
+2023-08,Z,Não identificado,Não identificado,0,3,-3,0,5,-5,-2,0
+2023-09,A,"Agricultura, pecuária, produção florestal, pesca e aquicultura",Agropecuária,1443,2031,-588,1452,2043,-591,-3,0
+2023-09,B,Indústrias extrativas,Indústria,236,220,16,237,223,14,-2,0
+2023-09,C,Indústrias de transformação,Indústria,6745,5289,1456,6765,5346,1419,-41,-4
+2023-09,D,Eletricidade e gás,Indústria,12,13,-1,12,12,0,0,-1
+2023-09,E,"Água, esgoto, atividades de gestão de resíduos e descontaminação",Indústria,207,215,-8,207,216,-9,-1,0
+2023-09,F,Construção,Construção,4447,3845,602,4503,4030,473,-136,-7
+2023-09,G,Comércio; reparação de veículos automotores e motocicletas,Comércio,11634,10166,1468,11713,10262,1451,-18,-1
+2023-09,H,"Transporte, armazenagem e correio",Serviços,2905,2377,528,2931,2413,518,-7,3
+2023-09,I,Alojamento e alimentação,Serviços,2324,2168,156,2351,2212,139,-19,-2
+2023-09,J,Informação e comunicação,Serviços,530,484,46,531,484,47,0,-1
+2023-09,K,"Atividades financeiras, de seguros e serviços relacionados",Serviços,260,272,-12,260,272,-12,0,0
+2023-09,L,Atividades imobiliárias,Serviços,131,118,13,132,120,12,-1,0
+2023-09,M,"Atividades profissionais, científicas e técnicas",Serviços,1174,1101,73,1187,1129,58,-12,3
+2023-09,N,Atividades administrativas e serviços complementares,Serviços,4359,3875,484,4539,3947,592,114,6
+2023-09,O,"Administração pública, defesa e seguridade social",Serviços,43,120,-77,43,122,-79,-2,0
+2023-09,P,Educação,Serviços,753,701,52,761,720,41,-11,0
+2023-09,Q,Saúde humana e serviços sociais,Serviços,2106,1938,168,2121,1985,136,-31,1
+2023-09,R,"Artes, cultura, esporte e recreação",Serviços,280,210,70,278,212,66,4,8
+2023-09,S,Outras atividades de serviços,Serviços,736,764,-28,741,770,-29,-2,-1
+2023-09,T,Serviços domésticos,Serviços,0,2,-2,0,2,-2,0,0
+2023-09,Z,Não identificado,Não identificado,0,1,-1,0,1,-1,0,0
+2023-10,A,"Agricultura, pecuária, produção florestal, pesca e aquicultura",Agropecuária,1482,1417,65,1485,1424,61,-3,1
+2023-10,B,Indústrias extrativas,Indústria,337,215,122,338,214,124,1,-1
+2023-10,C,Indústrias de transformação,Indústria,6169,5725,444,6197,5770,427,-15,2
+2023-10,D,Eletricidade e gás,Indústria,12,34,-22,12,34,-22,0,0
+2023-10,E,"Água, esgoto, atividades de gestão de resíduos e descontaminação",Indústria,200,241,-41,210,249,-39,1,-1
+2023-10,F,Construção,Construção,4558,4364,194,4595,4423,172,-28,-6
+2023-10,G,Comércio; reparação de veículos automotores e motocicletas,Comércio,11736,10477,1259,11831,10562,1269,15,5
+2023-10,H,"Transporte, armazenagem e correio",Serviços,3239,2511,728,3265,2549,716,-13,-1
+2023-10,I,Alojamento e alimentação,Serviços,2645,2441,204,2671,2473,198,-6,0
+2023-10,J,Informação e comunicação,Serviços,582,444,138,585,444,141,1,-2
+2023-10,K,"Atividades financeiras, de seguros e serviços relacionados",Serviços,297,243,54,300,244,56,2,0
+2023-10,L,Atividades imobiliárias,Serviços,133,131,2,133,132,1,-1,0
+2023-10,M,"Atividades profissionais, científicas e técnicas",Serviços,1209,1107,102,1192,1113,79,0,23
+2023-10,N,Atividades administrativas e serviços complementares,Serviços,4557,4710,-153,4608,4764,-156,1,4
+2023-10,O,"Administração pública, defesa e seguridade social",Serviços,42,43,-1,42,47,-5,-5,-1
+2023-10,P,Educação,Serviços,594,618,-24,596,617,-21,3,0
+2023-10,Q,Saúde humana e serviços sociais,Serviços,2228,2027,201,2237,2053,184,-21,-4
+2023-10,R,"Artes, cultura, esporte e recreação",Serviços,311,273,38,312,267,45,5,-2
+2023-10,S,Outras atividades de serviços,Serviços,810,696,114,814,707,107,-8,-1
+2023-11,A,"Agricultura, pecuária, produção florestal, pesca e aquicultura",Agropecuária,1281,1380,-99,1282,1386,-104,-5,0
+2023-11,B,Indústrias extrativas,Indústria,192,199,-7,192,198,-6,-1,-2
+2023-11,C,Indústrias de transformação,Indústria,5792,5651,141,5809,5706,103,-40,-2
+2023-11,D,Eletricidade e gás,Indústria,29,7,22,29,7,22,0,0
+2023-11,E,"Água, esgoto, atividades de gestão de resíduos e descontaminação",Indústria,156,183,-27,161,183,-22,4,-1
+2023-11,F,Construção,Construção,4029,4974,-945,4061,5039,-978,-36,-3
+2023-11,G,Comércio; reparação de veículos automotores e motocicletas,Comércio,12942,11302,1640,13008,11394,1614,-29,-3
+2023-11,H,"Transporte, armazenagem e correio",Serviços,3261,2493,768,3268,2512,756,-14,-2
+2023-11,I,Alojamento e alimentação,Serviços,2458,2257,201,2481,2284,197,-5,-1
+2023-11,J,Informação e comunicação,Serviços,486,490,-4,487,494,-7,-2,1
+2023-11,K,"Atividades financeiras, de seguros e serviços relacionados",Serviços,286,205,81,287,207,80,-1,0
+2023-11,L,Atividades imobiliárias,Serviços,136,114,22,136,115,21,-1,0
+2023-11,M,"Atividades profissionais, científicas e técnicas",Serviços,1057,1166,-109,1066,1184,-118,-11,-2
+2023-11,N,Atividades administrativas e serviços complementares,Serviços,4439,4050,389,4589,4132,457,63,-5
+2023-11,O,"Administração pública, defesa e seguridade social",Serviços,28,36,-8,28,38,-10,-2,0
+2023-11,P,Educação,Serviços,469,629,-160,470,635,-165,-3,2
+2023-11,Q,Saúde humana e serviços sociais,Serviços,1734,1868,-134,1749,1881,-132,2,0
+2023-11,R,"Artes, cultura, esporte e recreação",Serviços,215,216,-1,217,218,-1,0,0
+2023-11,S,Outras atividades de serviços,Serviços,687,685,2,692,686,6,3,-1
+2023-11,Z,Não identificado,Não identificado,0,0,0,1,0,1,1,0
+2023-12,A,"Agricultura, pecuária, produção florestal, pesca e aquicultura",Agropecuária,1110,1448,-338,1113,1451,-338,-1,-1
+2023-12,B,Indústrias extrativas,Indústria,144,232,-88,145,240,-95,-7,0
+2023-12,C,Indústrias de transformação,Indústria,4288,5521,-1233,4294,5562,-1268,-36,-1
+2023-12,D,Eletricidade e gás,Indústria,14,12,2,14,12,2,0,0
+2023-12,E,"Água, esgoto, atividades de gestão de resíduos e descontaminação",Indústria,293,157,136,294,158,136,0,0
+2023-12,F,Construção,Construção,2961,4431,-1470,2975,4462,-1487,-27,-10
+2023-12,G,Comércio; reparação de veículos automotores e motocicletas,Comércio,11602,11370,232,11664,11460,204,-32,-4
+2023-12,H,"Transporte, armazenagem e correio",Serviços,2423,3787,-1364,2434,3809,-1375,-17,-6
+2023-12,I,Alojamento e alimentação,Serviços,2417,2198,219,2432,2226,206,-12,1
+2023-12,J,Informação e comunicação,Serviços,475,468,7,479,469,10,13,10
+2023-12,K,"Atividades financeiras, de seguros e serviços relacionados",Serviços,236,384,-148,236,387,-151,-3,0
+2023-12,L,Atividades imobiliárias,Serviços,112,127,-15,112,127,-15,0,0
+2023-12,M,"Atividades profissionais, científicas e técnicas",Serviços,985,1239,-254,981,1242,-261,2,9
+2023-12,N,Atividades administrativas e serviços complementares,Serviços,4032,3867,165,4083,3918,165,-4,-4
+2023-12,O,"Administração pública, defesa e seguridade social",Serviços,45,813,-768,45,581,-536,-1,-233
+2023-12,P,Educação,Serviços,309,1889,-1580,311,1904,-1593,-14,-1
+2023-12,Q,Saúde humana e serviços sociais,Serviços,1891,2062,-171,1897,2077,-180,-10,-1
+2023-12,R,"Artes, cultura, esporte e recreação",Serviços,331,184,147,334,187,147,0,0
+2023-12,S,Outras atividades de serviços,Serviços,631,981,-350,635,993,-358,-6,2
+2023-12,T,Serviços domésticos,Serviços,1,0,1,1,0,1,0,0
+2024-01,A,"Agricultura, pecuária, produção florestal, pesca e aquicultura",Agropecuária,1515,1467,48,1537,1474,63,14,-1
+2024-01,B,Indústrias extrativas,Indústria,216,187,29,217,196,21,-9,-1
+2024-01,C,Indústrias de transformação,Indústria,6448,5613,835,6512,5682,830,-3,2
+2024-01,D,Eletricidade e gás,Indústria,13,18,-5,13,18,-5,0,0
+2024-01,E,"Água, esgoto, atividades de gestão de resíduos e descontaminação",Indústria,198,164,34,200,168,32,-2,0
+2024-01,F,Construção,Construção,5402,4211,1191,5481,4347,1134,-57,0
+2024-01,G,Comércio; reparação de veículos automotores e motocicletas,Comércio,11796,12356,-560,11923,12547,-624,-45,19
+2024-01,H,"Transporte, armazenagem e correio",Serviços,2829,2904,-75,2868,2949,-81,-13,-7
+2024-01,I,Alojamento e alimentação,Serviços,2454,2695,-241,2515,2769,-254,-6,7
+2024-01,J,Informação e comunicação,Serviços,550,564,-14,569,578,-9,5,0
+2024-01,K,"Atividades financeiras, de seguros e serviços relacionados",Serviços,313,326,-13,317,330,-13,-1,-1
+2024-01,L,Atividades imobiliárias,Serviços,126,109,17,133,109,24,8,1
+2024-01,M,"Atividades profissionais, científicas e técnicas",Serviços,1584,1122,462,1603,1163,440,-19,3
+2024-01,N,Atividades administrativas e serviços complementares,Serviços,4904,4529,375,4986,4631,355,-22,-2
+2024-01,O,"Administração pública, defesa e seguridade social",Serviços,107,117,-10,108,127,-19,-9,0
+2024-01,P,Educação,Serviços,1038,875,163,1049,889,160,0,3
+2024-01,Q,Saúde humana e serviços sociais,Serviços,3091,2007,1084,3119,2090,1029,-57,-2
+2024-01,R,"Artes, cultura, esporte e recreação",Serviços,380,218,162,390,221,169,7,0
+2024-01,S,Outras atividades de serviços,Serviços,935,801,134,949,807,142,-4,-12
+2024-02,A,"Agricultura, pecuária, produção florestal, pesca e aquicultura",Agropecuária,1668,1510,158,1674,1517,157,-1,0
+2024-02,B,Indústrias extrativas,Indústria,179,188,-9,184,205,-21,-14,-2
+2024-02,C,Indústrias de transformação,Indústria,6429,6151,278,6459,6177,282,1,-3
+2024-02,D,Eletricidade e gás,Indústria,30,16,14,30,16,14,0,0
+2024-02,E,"Água, esgoto, atividades de gestão de resíduos e descontaminação",Indústria,208,209,-1,220,216,4,5,0
+2024-02,F,Construção,Construção,5068,4469,599,5250,4512,738,139,0
+2024-02,G,Comércio; reparação de veículos automotores e motocicletas,Comércio,12041,12674,-633,12107,12756,-649,-15,1
+2024-02,H,"Transporte, armazenagem e correio",Serviços,4221,2835,1386,4231,2856,1375,-9,2
+2024-02,I,Alojamento e alimentação,Serviços,2809,2743,66,2848,2774,74,8,0
+2024-02,J,Informação e comunicação,Serviços,519,499,20,524,499,25,5,0
+2024-02,K,"Atividades financeiras, de seguros e serviços relacionados",Serviços,307,213,94,308,214,94,-1,-1
+2024-02,L,Atividades imobiliárias,Serviços,118,121,-3,119,122,-3,0,0
+2024-02,M,"Atividades profissionais, científicas e técnicas",Serviços,1424,1199,225,1433,1216,217,-8,0
+2024-02,N,Atividades administrativas e serviços complementares,Serviços,4750,4140,610,4803,4281,522,-91,-3
+2024-02,O,"Administração pública, defesa e seguridade social",Serviços,419,59,360,420,59,361,0,-1
+2024-02,P,Educação,Serviços,2152,1010,1142,2172,1023,1149,11,4
+2024-02,Q,Saúde humana e serviços sociais,Serviços,2331,2040,291,2344,2049,295,3,-1
+2024-02,R,"Artes, cultura, esporte e recreação",Serviços,245,245,0,251,252,-1,0,1
+2024-02,S,Outras atividades de serviços,Serviços,939,783,156,943,803,140,-13,3
+2024-02,U,Organismos internacionais e outras instituições extraterritoriais,Serviços,1,0,1,1,0,1,0,0
+2024-03,A,"Agricultura, pecuária, produção florestal, pesca e aquicultura",Agropecuária,1980,1769,211,1989,1771,218,8,1
+2024-03,B,Indústrias extrativas,Indústria,240,218,22,245,220,25,2,-1
+2024-03,C,Indústrias de transformação,Indústria,7643,6203,1440,7696,6239,1457,20,3
+2024-03,D,Eletricidade e gás,Indústria,56,19,37,56,19,37,0,0
+2024-03,E,"Água, esgoto, atividades de gestão de resíduos e descontaminação",Indústria,301,260,41,301,267,34,-8,-1
+2024-03,F,Construção,Construção,5717,4144,1573,5773,4183,1590,-6,-23
+2024-03,G,Comércio; reparação de veículos automotores e motocicletas,Comércio,13879,13030,849,14002,13068,934,73,-12
+2024-03,H,"Transporte, armazenagem e correio",Serviços,3443,2928,515,3454,2958,496,-17,2
+2024-03,I,Alojamento e alimentação,Serviços,2912,2879,33,2933,2900,33,5,5
+2024-03,J,Informação e comunicação,Serviços,542,485,57,545,488,57,1,1
+2024-03,K,"Atividades financeiras, de seguros e serviços relacionados",Serviços,345,236,109,348,237,111,1,-1
+2024-03,L,Atividades imobiliárias,Serviços,149,136,13,153,141,12,-1,0
+2024-03,M,"Atividades profissionais, científicas e técnicas",Serviços,1534,1407,127,1545,1412,133,6,0
+2024-03,N,Atividades administrativas e serviços complementares,Serviços,5026,4696,330,5089,4754,335,2,-3
+2024-03,O,"Administração pública, defesa e seguridade social",Serviços,278,61,217,281,69,212,-5,0
+2024-03,P,Educação,Serviços,1461,979,482,1478,992,486,1,-3
+2024-03,Q,Saúde humana e serviços sociais,Serviços,2509,2471,38,2535,2487,48,11,1
+2024-03,R,"Artes, cultura, esporte e recreação",Serviços,277,295,-18,280,301,-21,-3,0
+2024-03,S,Outras atividades de serviços,Serviços,874,847,27,878,858,20,-4,3
+2024-03,T,Serviços domésticos,Serviços,1,1,0,1,1,0,0,0
+2024-03,U,Organismos internacionais e outras instituições extraterritoriais,Serviços,0,2,-2,0,2,-2,0,0
+2024-04,A,"Agricultura, pecuária, produção florestal, pesca e aquicultura",Agropecuária,5311,1646,3665,5346,1649,3697,35,3
+2024-04,B,Indústrias extrativas,Indústria,250,158,92,250,171,79,-14,-1
+2024-04,C,Indústrias de transformação,Indústria,7777,6945,832,7794,6980,814,-5,13
+2024-04,D,Eletricidade e gás,Indústria,29,25,4,29,25,4,0,0
+2024-04,E,"Água, esgoto, atividades de gestão de resíduos e descontaminação",Indústria,251,191,60,253,192,61,1,0
+2024-04,F,Construção,Construção,5884,5138,746,5919,5160,759,2,-11
+2024-04,G,Comércio; reparação de veículos automotores e motocicletas,Comércio,13337,12510,827,13429,12558,871,46,2
+2024-04,H,"Transporte, armazenagem e correio",Serviços,3427,3139,288,3439,3158,281,-7,0
+2024-04,I,Alojamento e alimentação,Serviços,2871,2653,218,2900,2675,225,8,1
+2024-04,J,Informação e comunicação,Serviços,606,582,24,610,583,27,3,0
+2024-04,K,"Atividades financeiras, de seguros e serviços relacionados",Serviços,567,269,298,567,270,297,1,2
+2024-04,L,Atividades imobiliárias,Serviços,174,140,34,176,143,33,0,1
+2024-04,M,"Atividades profissionais, científicas e técnicas",Serviços,1437,1205,232,1446,1209,237,7,2
+2024-04,N,Atividades administrativas e serviços complementares,Serviços,5105,4880,225,5183,4998,185,-57,-17
+2024-04,O,"Administração pública, defesa e seguridade social",Serviços,109,66,43,111,67,44,1,0
+2024-04,P,Educação,Serviços,1012,956,56,1027,963,64,10,2
+2024-04,Q,Saúde humana e serviços sociais,Serviços,2627,2231,396,2644,2239,405,9,0
+2024-04,R,"Artes, cultura, esporte e recreação",Serviços,308,264,44,322,269,53,8,-1
+2024-04,S,Outras atividades de serviços,Serviços,888,807,81,892,815,77,-5,-1
+2024-04,Z,Não identificado,Não identificado,2,0,2,2,0,2,0,0
+2024-05,A,"Agricultura, pecuária, produção florestal, pesca e aquicultura",Agropecuária,8416,3315,5101,8517,3316,5201,95,-5
+2024-05,B,Indústrias extrativas,Indústria,229,246,-17,231,248,-17,0,0
+2024-05,C,Indústrias de transformação,Indústria,7461,7112,349,7583,7142,441,91,-1
+2024-05,D,Eletricidade e gás,Indústria,50,27,23,50,27,23,0,0
+2024-05,E,"Água, esgoto, atividades de gestão de resíduos e descontaminação",Indústria,194,212,-18,195,212,-17,1,0
+2024-05,F,Construção,Construção,5212,5590,-378,5272,5585,-313,36,-29
+2024-05,G,Comércio; reparação de veículos automotores e motocicletas,Comércio,12975,12800,175,13074,12841,233,65,7
+2024-05,H,"Transporte, armazenagem e correio",Serviços,3506,3036,470,3519,3047,472,-5,-7
+2024-05,I,Alojamento e alimentação,Serviços,2503,2587,-84,2522,2594,-72,7,-5
+2024-05,J,Informação e comunicação,Serviços,589,609,-20,604,612,-8,12,0
+2024-05,K,"Atividades financeiras, de seguros e serviços relacionados",Serviços,338,282,56,342,281,61,4,-1
+2024-05,L,Atividades imobiliárias,Serviços,136,141,-5,138,141,-3,2,0
+2024-05,M,"Atividades profissionais, científicas e técnicas",Serviços,1510,1166,344,1529,1172,357,14,1
+2024-05,N,Atividades administrativas e serviços complementares,Serviços,4913,4355,558,4964,4385,579,18,-3
+2024-05,O,"Administração pública, defesa e seguridade social",Serviços,128,55,73,128,57,71,-3,-1
+2024-05,P,Educação,Serviços,966,853,113,971,861,110,-3,0
+2024-05,Q,Saúde humana e serviços sociais,Serviços,2609,2216,393,2626,2244,382,-10,1
+2024-05,R,"Artes, cultura, esporte e recreação",Serviços,309,216,93,313,220,93,0,0
+2024-05,S,Outras atividades de serviços,Serviços,855,803,52,862,807,55,-1,-4
+2024-05,U,Organismos internacionais e outras instituições extraterritoriais,Serviços,1,0,1,1,0,1,0,0
+2024-05,Z,Não identificado,Não identificado,0,2,-2,0,2,-2,0,0
+2024-06,A,"Agricultura, pecuária, produção florestal, pesca e aquicultura",Agropecuária,2131,5802,-3671,2138,5806,-3668,0,-3
+2024-06,B,Indústrias extrativas,Indústria,260,236,24,261,240,21,-3,0
+2024-06,C,Indústrias de transformação,Indústria,7145,5950,1195,7170,5981,1189,0,6
+2024-06,D,Eletricidade e gás,Indústria,25,9,16,25,9,16,0,0
+2024-06,E,"Água, esgoto, atividades de gestão de resíduos e descontaminação",Indústria,221,225,-4,252,225,27,31,0
+2024-06,F,Construção,Construção,5089,4726,363,5122,4747,375,5,-7
+2024-06,G,Comércio; reparação de veículos automotores e motocicletas,Comércio,12897,12155,742,12969,12194,775,34,1
+2024-06,H,"Transporte, armazenagem e correio",Serviços,3151,2980,171,3162,3011,151,-18,2
+2024-06,I,Alojamento e alimentação,Serviços,2912,2357,555,2930,2376,554,0,1
+2024-06,J,Informação e comunicação,Serviços,544,475,69,548,481,67,-2,0
+2024-06,K,"Atividades financeiras, de seguros e serviços relacionados",Serviços,293,258,35,294,257,37,1,-1
+2024-06,L,Atividades imobiliárias,Serviços,149,144,5,151,146,5,0,0
+2024-06,M,"Atividades profissionais, científicas e técnicas",Serviços,1389,1271,118,1400,1279,121,4,1
+2024-06,N,Atividades administrativas e serviços complementares,Serviços,4595,4561,34,4618,4586,32,9,11
+2024-06,O,"Administração pública, defesa e seguridade social",Serviços,71,81,-10,72,82,-10,0,0
+2024-06,P,Educação,Serviços,798,851,-53,804,861,-57,-5,-1
+2024-06,Q,Saúde humana e serviços sociais,Serviços,2651,2171,480,2661,2186,475,-3,2
+2024-06,R,"Artes, cultura, esporte e recreação",Serviços,225,206,19,228,208,20,0,-1
+2024-06,S,Outras atividades de serviços,Serviços,791,738,53,795,747,48,-4,1
+2024-07,A,"Agricultura, pecuária, produção florestal, pesca e aquicultura",Agropecuária,1645,5557,-3912,1652,5566,-3914,-4,-2
+2024-07,B,Indústrias extrativas,Indústria,247,233,14,248,233,15,0,-1
+2024-07,C,Indústrias de transformação,Indústria,8133,7493,640,8220,7521,699,59,0
+2024-07,D,Eletricidade e gás,Indústria,13,21,-8,13,21,-8,0,0
+2024-07,E,"Água, esgoto, atividades de gestão de resíduos e descontaminação",Indústria,282,200,82,282,203,79,-3,0
+2024-07,F,Construção,Construção,6159,5148,1011,6203,5166,1037,21,-5
+2024-07,G,Comércio; reparação de veículos automotores e motocicletas,Comércio,13483,13249,234,13565,13290,275,39,-2
+2024-07,H,"Transporte, armazenagem e correio",Serviços,3398,3134,264,3416,3156,260,-7,-3
+2024-07,I,Alojamento e alimentação,Serviços,2620,2830,-210,2640,2843,-203,8,1
+2024-07,J,Informação e comunicação,Serviços,1143,579,564,1145,579,566,4,2
+2024-07,K,"Atividades financeiras, de seguros e serviços relacionados",Serviços,312,287,25,312,287,25,0,0
+2024-07,L,Atividades imobiliárias,Serviços,156,127,29,157,126,31,1,-1
+2024-07,M,"Atividades profissionais, científicas e técnicas",Serviços,1351,1334,17,1362,1338,24,8,1
+2024-07,N,Atividades administrativas e serviços complementares,Serviços,5074,5026,48,5091,5065,26,-13,9
+2024-07,O,"Administração pública, defesa e seguridade social",Serviços,212,77,135,212,77,135,0,0
+2024-07,P,Educação,Serviços,859,1061,-202,863,1066,-203,-2,-1
+2024-07,Q,Saúde humana e serviços sociais,Serviços,2757,2344,413,2779,2353,426,10,-3
+2024-07,R,"Artes, cultura, esporte e recreação",Serviços,212,279,-67,216,283,-67,0,0
+2024-07,S,Outras atividades de serviços,Serviços,820,926,-106,821,933,-112,-5,1
+2024-08,A,"Agricultura, pecuária, produção florestal, pesca e aquicultura",Agropecuária,1501,2645,-1144,1514,2656,-1142,2,0
+2024-08,B,Indústrias extrativas,Indústria,283,234,49,282,235,47,-2,0
+2024-08,C,Indústrias de transformação,Indústria,8209,7478,731,8229,7496,733,1,-1
+2024-08,D,Eletricidade e gás,Indústria,12,31,-19,12,31,-19,0,0
+2024-08,E,"Água, esgoto, atividades de gestão de resíduos e descontaminação",Indústria,259,257,2,262,260,2,0,0
+2024-08,F,Construção,Construção,5131,5335,-204,5174,5372,-198,-4,-10
+2024-08,G,Comércio; reparação de veículos automotores e motocicletas,Comércio,14090,13246,844,14165,13296,869,26,1
+2024-08,H,"Transporte, armazenagem e correio",Serviços,3243,3107,136,3252,3121,131,-7,-2
+2024-08,I,Alojamento e alimentação,Serviços,2608,2499,109,2628,2514,114,6,1
+2024-08,J,Informação e comunicação,Serviços,771,564,207,774,564,210,2,-1
+2024-08,K,"Atividades financeiras, de seguros e serviços relacionados",Serviços,287,306,-19,287,307,-20,-1,0
+2024-08,L,Atividades imobiliárias,Serviços,174,145,29,179,146,33,5,1
+2024-08,M,"Atividades profissionais, científicas e técnicas",Serviços,1538,1332,206,1550,1337,213,5,-2
+2024-08,N,Atividades administrativas e serviços complementares,Serviços,5513,4713,800,5549,4738,811,10,-1
+2024-08,O,"Administração pública, defesa e seguridade social",Serviços,82,44,38,82,45,37,-1,0
+2024-08,P,Educação,Serviços,1201,870,331,1210,873,337,2,-4
+2024-08,Q,Saúde humana e serviços sociais,Serviços,2670,2282,388,2686,2294,392,2,-2
+2024-08,R,"Artes, cultura, esporte e recreação",Serviços,239,300,-61,244,308,-64,-2,1
+2024-08,S,Outras atividades de serviços,Serviços,853,763,90,858,765,93,3,0
+2024-08,T,Serviços domésticos,Serviços,1,0,1,1,0,1,0,0
+2024-08,U,Organismos internacionais e outras instituições extraterritoriais,Serviços,1,0,1,1,0,1,0,0
+2024-09,A,"Agricultura, pecuária, produção florestal, pesca e aquicultura",Agropecuária,1517,1939,-422,1524,1942,-418,4,0
+2024-09,B,Indústrias extrativas,Indústria,237,224,13,236,224,12,0,1
+2024-09,C,Indústrias de transformação,Indústria,6578,6264,314,6608,6308,300,-18,-4
+2024-09,D,Eletricidade e gás,Indústria,43,23,20,43,23,20,0,0
+2024-09,E,"Água, esgoto, atividades de gestão de resíduos e descontaminação",Indústria,366,216,150,368,218,150,0,0
+2024-09,F,Construção,Construção,5525,4695,830,5558,4722,836,7,1
+2024-09,G,Comércio; reparação de veículos automotores e motocicletas,Comércio,12977,11596,1381,13042,11646,1396,28,13
+2024-09,H,"Transporte, armazenagem e correio",Serviços,3426,2813,613,3430,2822,608,-1,4
+2024-09,I,Alojamento e alimentação,Serviços,2622,2477,145,2641,2500,141,-6,-2
+2024-09,J,Informação e comunicação,Serviços,716,473,243,719,475,244,1,0
+2024-09,K,"Atividades financeiras, de seguros e serviços relacionados",Serviços,307,284,23,309,284,25,2,0
+2024-09,L,Atividades imobiliárias,Serviços,163,134,29,165,134,31,1,-1
+2024-09,M,"Atividades profissionais, científicas e técnicas",Serviços,1344,1224,120,1354,1234,120,0,0
+2024-09,N,Atividades administrativas e serviços complementares,Serviços,5265,4618,647,5313,4645,668,22,1
+2024-09,O,"Administração pública, defesa e seguridade social",Serviços,126,41,85,126,45,81,-4,0
+2024-09,P,Educação,Serviços,943,696,247,950,699,251,2,-2
+2024-09,Q,Saúde humana e serviços sociais,Serviços,2990,2031,959,3005,2049,956,-2,1
+2024-09,R,"Artes, cultura, esporte e recreação",Serviços,314,224,90,322,227,95,5,0
+2024-09,S,Outras atividades de serviços,Serviços,845,700,145,849,705,144,1,2
+2024-09,U,Organismos internacionais e outras instituições extraterritoriais,Serviços,3,0,3,3,0,3,0,0
+2024-10,A,"Agricultura, pecuária, produção florestal, pesca e aquicultura",Agropecuária,1527,1694,-167,1533,1699,-166,0,-1
+2024-10,B,Indústrias extrativas,Indústria,229,278,-49,231,280,-49,0,0
+2024-10,C,Indústrias de transformação,Indústria,8137,6599,1538,8166,6621,1545,5,-2
+2024-10,D,Eletricidade e gás,Indústria,13,24,-11,13,24,-11,0,0
+2024-10,E,"Água, esgoto, atividades de gestão de resíduos e descontaminação",Indústria,211,205,6,213,206,7,1,0
+2024-10,F,Construção,Construção,5239,5306,-67,5246,5320,-74,-9,-2
+2024-10,G,Comércio; reparação de veículos automotores e motocicletas,Comércio,14336,12485,1851,14402,12523,1879,26,-2
+2024-10,H,"Transporte, armazenagem e correio",Serviços,3386,3105,281,3412,3132,280,-3,-2
+2024-10,I,Alojamento e alimentação,Serviços,2877,2657,220,2902,2674,228,10,2
+2024-10,J,Informação e comunicação,Serviços,619,551,68,621,550,71,3,0
+2024-10,K,"Atividades financeiras, de seguros e serviços relacionados",Serviços,279,272,7,281,274,7,0,0
+2024-10,L,Atividades imobiliárias,Serviços,160,141,19,164,148,16,-3,0
+2024-10,M,"Atividades profissionais, científicas e técnicas",Serviços,1305,1372,-67,1321,1379,-58,10,1
+2024-10,N,Atividades administrativas e serviços complementares,Serviços,5763,5269,494,5806,5308,498,1,-3
+2024-10,O,"Administração pública, defesa e seguridade social",Serviços,12,390,-378,12,393,-381,-3,0
+2024-10,P,Educação,Serviços,729,747,-18,732,753,-21,-1,2
+2024-10,Q,Saúde humana e serviços sociais,Serviços,2824,2318,506,2842,2334,508,7,5
+2024-10,R,"Artes, cultura, esporte e recreação",Serviços,300,257,43,301,259,42,-1,0
+2024-10,S,Outras atividades de serviços,Serviços,799,781,18,813,786,27,10,1
+2024-10,U,Organismos internacionais e outras instituições extraterritoriais,Serviços,0,0,0,0,1,-1,-1,0
+2024-10,Z,Não identificado,Não identificado,2,0,2,2,0,2,0,0
+2024-11,A,"Agricultura, pecuária, produção florestal, pesca e aquicultura",Agropecuária,1199,1447,-248,1209,1458,-249,-2,-1
+2024-11,B,Indústrias extrativas,Indústria,204,185,19,204,185,19,0,0
+2024-11,C,Indústrias de transformação,Indústria,6331,7168,-837,6351,7188,-837,-4,-4
+2024-11,D,Eletricidade e gás,Indústria,32,11,21,32,11,21,0,0
+2024-11,E,"Água, esgoto, atividades de gestão de resíduos e descontaminação",Indústria,185,199,-14,187,199,-12,3,1
+2024-11,F,Construção,Construção,4184,5309,-1125,4203,5353,-1150,-25,0
+2024-11,G,Comércio; reparação de veículos automotores e motocicletas,Comércio,13560,12025,1535,13644,12083,1561,27,1
+2024-11,H,"Transporte, armazenagem e correio",Serviços,3090,2721,369,3104,2730,374,5,0
+2024-11,I,Alojamento e alimentação,Serviços,2466,2291,175,2478,2307,171,-6,-2
+2024-11,J,Informação e comunicação,Serviços,580,490,90,579,496,83,-3,4
+2024-11,K,"Atividades financeiras, de seguros e serviços relacionados",Serviços,251,234,17,254,235,19,2,0
+2024-11,L,Atividades imobiliárias,Serviços,169,124,45,170,126,44,-1,0
+2024-11,M,"Atividades profissionais, científicas e técnicas",Serviços,1148,1286,-138,1162,1298,-136,-9,-11
+2024-11,N,Atividades administrativas e serviços complementares,Serviços,4761,4629,132,4777,4663,114,-24,-6
+2024-11,O,"Administração pública, defesa e seguridade social",Serviços,63,97,-34,70,100,-30,4,0
+2024-11,P,Educação,Serviços,548,535,13,553,541,12,-2,-1
+2024-11,Q,Saúde humana e serviços sociais,Serviços,2196,2083,113,2211,2106,105,-8,0
+2024-11,R,"Artes, cultura, esporte e recreação",Serviços,270,221,49,275,228,47,-2,0
+2024-11,S,Outras atividades de serviços,Serviços,686,673,13,690,691,-1,-14,0
+2024-12,A,"Agricultura, pecuária, produção florestal, pesca e aquicultura",Agropecuária,1126,1365,-239,1129,1375,-246,-8,-1
+2024-12,B,Indústrias extrativas,Indústria,62,188,-126,62,188,-126,0,0
+2024-12,C,Indústrias de transformação,Indústria,4140,5453,-1313,4162,5508,-1346,-43,-10
+2024-12,D,Eletricidade e gás,Indústria,10,26,-16,10,26,-16,0,0
+2024-12,E,"Água, esgoto, atividades de gestão de resíduos e descontaminação",Indústria,158,228,-70,158,230,-72,-2,0
+2024-12,F,Construção,Construção,3113,4850,-1737,3131,4879,-1748,-10,1
+2024-12,G,Comércio; reparação de veículos automotores e motocicletas,Comércio,12265,12166,99,12318,12236,82,-23,-6
+2024-12,H,"Transporte, armazenagem e correio",Serviços,2422,3993,-1571,2440,4007,-1567,-1,-5
+2024-12,I,Alojamento e alimentação,Serviços,2334,2247,87,2370,2257,113,22,-4
+2024-12,J,Informação e comunicação,Serviços,431,399,32,432,399,33,3,2
+2024-12,K,"Atividades financeiras, de seguros e serviços relacionados",Serviços,204,244,-40,206,245,-39,1,0
+2024-12,L,Atividades imobiliárias,Serviços,126,111,15,129,113,16,-2,-3
+2024-12,M,"Atividades profissionais, científicas e técnicas",Serviços,824,1081,-257,828,1090,-262,-3,2
+2024-12,N,Atividades administrativas e serviços complementares,Serviços,4248,4141,107,4274,4228,46,-68,-7
+2024-12,O,"Administração pública, defesa e seguridade social",Serviços,33,369,-336,33,373,-340,-4,0
+2024-12,P,Educação,Serviços,265,1628,-1363,268,1636,-1368,-10,-5
+2024-12,Q,Saúde humana e serviços sociais,Serviços,2125,2339,-214,2131,2356,-225,-17,-6
+2024-12,R,"Artes, cultura, esporte e recreação",Serviços,313,203,110,323,212,111,0,-1
+2024-12,S,Outras atividades de serviços,Serviços,567,824,-257,570,829,-259,-1,1
+2024-12,U,Organismos internacionais e outras instituições extraterritoriais,Serviços,0,1,-1,0,1,-1,0,0
+2025-01,A,"Agricultura, pecuária, produção florestal, pesca e aquicultura",Agropecuária,1528,1561,-33,1548,1577,-29,3,-1
+2025-01,B,Indústrias extrativas,Indústria,233,209,24,236,195,41,0,-17
+2025-01,C,Indústrias de transformação,Indústria,7986,6501,1485,8047,6543,1504,36,17
+2025-01,D,Eletricidade e gás,Indústria,35,11,24,35,11,24,0,0
+2025-01,E,"Água, esgoto, atividades de gestão de resíduos e descontaminação",Indústria,260,199,61,266,205,61,0,0
+2025-01,F,Construção,Construção,5493,4914,579,5579,4959,620,47,6
+2025-01,G,Comércio; reparação de veículos automotores e motocicletas,Comércio,13144,14703,-1559,13319,14803,-1484,72,-3
+2025-01,H,"Transporte, armazenagem e correio",Serviços,3021,3503,-482,3038,3543,-505,-24,-1
+2025-01,I,Alojamento e alimentação,Serviços,2543,2959,-416,2601,2985,-384,31,-1
+2025-01,J,Informação e comunicação,Serviços,591,579,12,595,583,12,0,0
+2025-01,K,"Atividades financeiras, de seguros e serviços relacionados",Serviços,308,434,-126,310,436,-126,-1,-1
+2025-01,L,Atividades imobiliárias,Serviços,188,174,14,190,177,13,-1,0
+2025-01,M,"Atividades profissionais, científicas e técnicas",Serviços,1368,1231,137,1394,1283,111,-28,-2
+2025-01,N,Atividades administrativas e serviços complementares,Serviços,5398,4876,522,5451,4912,539,16,-1
+2025-01,O,"Administração pública, defesa e seguridade social",Serviços,131,238,-107,132,240,-108,-1,0
+2025-01,P,Educação,Serviços,1169,1034,135,1194,1047,147,2,-10
+2025-01,Q,Saúde humana e serviços sociais,Serviços,2685,2548,137,2722,2566,156,21,2
+2025-01,R,"Artes, cultura, esporte e recreação",Serviços,376,259,117,388,266,122,5,0
+2025-01,S,Outras atividades de serviços,Serviços,824,796,28,835,803,32,5,1
+2025-01,T,Serviços domésticos,Serviços,1,2,-1,1,2,-1,0,0
+2025-02,A,"Agricultura, pecuária, produção florestal, pesca e aquicultura",Agropecuária,1877,1314,563,1893,1319,574,10,-1
+2025-02,B,Indústrias extrativas,Indústria,277,254,23,278,254,24,0,-1
+2025-02,C,Indústrias de transformação,Indústria,7860,7655,205,7893,7702,191,-12,2
+2025-02,D,Eletricidade e gás,Indústria,35,12,23,36,12,24,1,0
+2025-02,E,"Água, esgoto, atividades de gestão de resíduos e descontaminação",Indústria,288,208,80,288,210,78,-2,0
+2025-02,F,Construção,Construção,5935,5458,477,5961,5500,461,-20,-4
+2025-02,G,Comércio; reparação de veículos automotores e motocicletas,Comércio,14793,14124,669,14915,14237,678,-4,-13
+2025-02,H,"Transporte, armazenagem e correio",Serviços,4567,3223,1344,4587,3256,1331,-17,-4
+2025-02,I,Alojamento e alimentação,Serviços,3640,2730,910,3651,2765,886,7,31
+2025-02,J,Informação e comunicação,Serviços,654,551,103,657,555,102,0,1
+2025-02,K,"Atividades financeiras, de seguros e serviços relacionados",Serviços,315,252,63,320,253,67,4,0
+2025-02,L,Atividades imobiliárias,Serviços,270,168,102,274,173,101,-1,0
+2025-02,M,"Atividades profissionais, científicas e técnicas",Serviços,1421,1305,116,1434,1336,98,-18,0
+2025-02,N,Atividades administrativas e serviços complementares,Serviços,5953,5842,111,6000,6272,-272,-426,-43
+2025-02,O,"Administração pública, defesa e seguridade social",Serviços,488,170,318,490,172,318,-2,-2
+2025-02,P,Educação,Serviços,2195,1129,1066,2222,1133,1089,15,-8
+2025-02,Q,Saúde humana e serviços sociais,Serviços,2962,2580,382,2987,2607,380,-7,-5
+2025-02,R,"Artes, cultura, esporte e recreação",Serviços,349,339,10,353,364,-11,-21,0
+2025-02,S,Outras atividades de serviços,Serviços,1031,1323,-292,1048,1328,-280,12,0
+2025-02,T,Serviços domésticos,Serviços,4,3,1,4,3,1,0,0
+2025-03,A,"Agricultura, pecuária, produção florestal, pesca e aquicultura",Agropecuária,1750,1657,93,1768,1664,104,10,-1
+2025-03,B,Indústrias extrativas,Indústria,199,301,-102,203,304,-101,0,-1
+2025-03,C,Indústrias de transformação,Indústria,7906,7107,799,7954,7123,831,25,-7
+2025-03,D,Eletricidade e gás,Indústria,31,14,17,31,16,15,-2,0
+2025-03,E,"Água, esgoto, atividades de gestão de resíduos e descontaminação",Indústria,213,254,-41,214,251,-37,0,-4
+2025-03,F,Construção,Construção,5177,4538,639,5214,4582,632,-16,-9
+2025-03,G,Comércio; reparação de veículos automotores e motocicletas,Comércio,13539,14210,-671,13619,14269,-650,9,-12
+2025-03,H,"Transporte, armazenagem e correio",Serviços,3360,3131,229,3374,3144,230,1,0
+2025-03,I,Alojamento e alimentação,Serviços,3051,2927,124,3106,2955,151,28,1
+2025-03,J,Informação e comunicação,Serviços,568,546,22,570,547,23,1,0
+2025-03,K,"Atividades financeiras, de seguros e serviços relacionados",Serviços,261,262,-1,263,263,0,0,-1
+2025-03,L,Atividades imobiliárias,Serviços,279,192,87,281,195,86,0,1
+2025-03,M,"Atividades profissionais, científicas e técnicas",Serviços,1357,1270,87,1374,1277,97,10,0
+2025-03,N,Atividades administrativas e serviços complementares,Serviços,5442,5290,152,5477,5339,138,-12,2
+2025-03,O,"Administração pública, defesa e seguridade social",Serviços,212,93,119,213,94,119,0,0
+2025-03,P,Educação,Serviços,1162,966,196,1180,971,209,13,0
+2025-03,Q,Saúde humana e serviços sociais,Serviços,2648,2446,202,2658,2462,196,-8,-2
+2025-03,R,"Artes, cultura, esporte e recreação",Serviços,301,299,2,304,311,-7,-9,0
+2025-03,S,Outras atividades de serviços,Serviços,771,915,-144,772,923,-151,-6,1
+2025-03,T,Serviços domésticos,Serviços,5,3,2,5,3,2,0,0
+2025-04,A,"Agricultura, pecuária, produção florestal, pesca e aquicultura",Agropecuária,6715,1671,5044,6844,1733,5111,86,19
+2025-04,B,Indústrias extrativas,Indústria,202,249,-47,208,255,-47,-1,-1
+2025-04,C,Indústrias de transformação,Indústria,7682,6978,704,7767,7123,644,-65,-5
+2025-04,D,Eletricidade e gás,Indústria,30,24,6,31,24,7,1,0
+2025-04,E,"Água, esgoto, atividades de gestão de resíduos e descontaminação",Indústria,272,293,-21,275,298,-23,-1,1
+2025-04,F,Construção,Construção,5356,5072,284,5405,5174,231,-49,4
+2025-04,G,Comércio; reparação de veículos automotores e motocicletas,Comércio,13703,13088,615,13879,13352,527,-100,-12
+2025-04,H,"Transporte, armazenagem e correio",Serviços,3436,3150,286,3464,3237,227,-65,-6
+2025-04,I,Alojamento e alimentação,Serviços,2722,2643,79,2805,2720,85,3,-3
+2025-04,J,Informação e comunicação,Serviços,555,619,-64,561,629,-68,-8,-4
+2025-04,K,"Atividades financeiras, de seguros e serviços relacionados",Serviços,414,320,94,417,326,91,-2,1
+2025-04,L,Atividades imobiliárias,Serviços,211,201,10,217,209,8,-2,0
+2025-04,M,"Atividades profissionais, científicas e técnicas",Serviços,1538,1208,330,1549,1230,319,-13,-2
+2025-04,N,Atividades administrativas e serviços complementares,Serviços,5086,4450,636,5217,4566,651,16,1
+2025-04,O,"Administração pública, defesa e seguridade social",Serviços,93,54,39,100,62,38,0,1
+2025-04,P,Educação,Serviços,1064,907,157,1096,934,162,3,-2
+2025-04,Q,Saúde humana e serviços sociais,Serviços,2580,2344,236,2607,2425,182,-54,0
+2025-04,R,"Artes, cultura, esporte e recreação",Serviços,342,258,84,374,267,107,23,0
+2025-04,S,Outras atividades de serviços,Serviços,850,767,83,875,790,85,1,-1
+2025-04,T,Serviços domésticos,Serviços,3,5,-2,3,5,-2,0,0
+2025-05,A,"Agricultura, pecuária, produção florestal, pesca e aquicultura",Agropecuária,9840,3407,6433,10028,3425,6603,175,5
+2025-05,B,Indústrias extrativas,Indústria,261,258,3,268,258,10,5,-2
+2025-05,C,Indústrias de transformação,Indústria,7712,7146,566,7739,7194,545,-25,-4
+2025-05,D,Eletricidade e gás,Indústria,34,16,18,34,16,18,0,0
+2025-05,E,"Água, esgoto, atividades de gestão de resíduos e descontaminação",Indústria,267,247,20,266,251,15,-4,1
+2025-05,F,Construção,Construção,5274,5819,-545,5304,5855,-551,-10,-4
+2025-05,G,Comércio; reparação de veículos automotores e motocicletas,Comércio,13864,13614,250,13964,13723,241,-26,-17
+2025-05,H,"Transporte, armazenagem e correio",Serviços,3651,3508,143,3672,3522,150,6,-1
+2025-05,I,Alojamento e alimentação,Serviços,2780,2762,18,2815,2787,28,15,5
+2025-05,J,Informação e comunicação,Serviços,600,580,20,606,583,23,-1,-4
+2025-05,K,"Atividades financeiras, de seguros e serviços relacionados",Serviços,269,322,-53,269,324,-55,-2,0
+2025-05,L,Atividades imobiliárias,Serviços,250,182,68,257,181,76,7,-1
+2025-05,M,"Atividades profissionais, científicas e técnicas",Serviços,1276,1167,109,1293,1182,111,1,-1
+2025-05,N,Atividades administrativas e serviços complementares,Serviços,5174,5031,143,5208,5224,-16,-159,0
+2025-05,O,"Administração pública, defesa e seguridade social",Serviços,60,67,-7,60,67,-7,0,0
+2025-05,P,Educação,Serviços,923,924,-1,931,926,5,3,-3
+2025-05,Q,Saúde humana e serviços sociais,Serviços,2486,2460,26,2507,2472,35,7,-2
+2025-05,R,"Artes, cultura, esporte e recreação",Serviços,325,293,32,327,293,34,2,0
+2025-05,S,Outras atividades de serviços,Serviços,784,735,49,787,744,43,-7,-1
+2025-05,T,Serviços domésticos,Serviços,5,3,2,5,3,2,0,0
+2025-06,A,"Agricultura, pecuária, produção florestal, pesca e aquicultura",Agropecuária,2355,7248,-4893,2402,7332,-4930,-38,-1
+2025-06,B,Indústrias extrativas,Indústria,215,187,28,216,187,29,1,0
+2025-06,C,Indústrias de transformação,Indústria,6549,6430,119,6610,6500,110,-12,-3
+2025-06,D,Eletricidade e gás,Indústria,19,25,-6,19,25,-6,0,0
+2025-06,E,"Água, esgoto, atividades de gestão de resíduos e descontaminação",Indústria,198,302,-104,198,305,-107,-4,-1
+2025-06,F,Construção,Construção,5204,4847,357,5240,4884,356,-12,-11
+2025-06,G,Comércio; reparação de veículos automotores e motocicletas,Comércio,13544,12351,1193,13638,12465,1173,-24,-4
+2025-06,H,"Transporte, armazenagem e correio",Serviços,3310,3078,232,3334,3110,224,-9,-1
+2025-06,I,Alojamento e alimentação,Serviços,2691,2762,-71,2737,2803,-66,5,0
+2025-06,J,Informação e comunicação,Serviços,565,656,-91,569,669,-100,-9,0
+2025-06,K,"Atividades financeiras, de seguros e serviços relacionados",Serviços,292,261,31,296,264,32,1,0
+2025-06,L,Atividades imobiliárias,Serviços,248,184,64,252,185,67,4,1
+2025-06,M,"Atividades profissionais, científicas e técnicas",Serviços,1414,1132,282,1436,1153,283,1,0
+2025-06,N,Atividades administrativas e serviços complementares,Serviços,4956,5661,-705,4999,5734,-735,1,31
+2025-06,O,"Administração pública, defesa e seguridade social",Serviços,75,46,29,76,51,25,-4,0
+2025-06,P,Educação,Serviços,850,891,-41,871,901,-30,9,-2
+2025-06,Q,Saúde humana e serviços sociais,Serviços,2603,2386,217,2631,2411,220,3,0
+2025-06,R,"Artes, cultura, esporte e recreação",Serviços,233,231,2,247,239,8,6,0
+2025-06,S,Outras atividades de serviços,Serviços,711,701,10,731,724,7,-4,-1
+2025-06,T,Serviços domésticos,Serviços,1,2,-1,1,2,-1,0,0
+2025-07,A,"Agricultura, pecuária, produção florestal, pesca e aquicultura",Agropecuária,1984,7014,-5030,2000,7031,-5031,-2,-1
+2025-07,B,Indústrias extrativas,Indústria,324,198,126,325,198,127,0,-1
+2025-07,C,Indústrias de transformação,Indústria,7960,7156,804,7991,7181,810,9,3
+2025-07,D,Eletricidade e gás,Indústria,25,16,9,25,16,9,0,0
+2025-07,E,"Água, esgoto, atividades de gestão de resíduos e descontaminação",Indústria,269,423,-154,272,426,-154,-1,-1
+2025-07,F,Construção,Construção,4952,5112,-160,4992,5137,-145,10,-5
+2025-07,G,Comércio; reparação de veículos automotores e motocicletas,Comércio,14653,13862,791,14753,13894,859,63,-5
+2025-07,H,"Transporte, armazenagem e correio",Serviços,3634,3374,260,3661,3391,270,9,-1
+2025-07,I,Alojamento e alimentação,Serviços,2689,2737,-48,2712,2765,-53,-8,-3
+2025-07,J,Informação e comunicação,Serviços,667,578,89,671,578,93,3,-1
+2025-07,K,"Atividades financeiras, de seguros e serviços relacionados",Serviços,335,285,50,337,284,53,2,-1
+2025-07,L,Atividades imobiliárias,Serviços,278,212,66,279,213,66,0,0
+2025-07,M,"Atividades profissionais, científicas e técnicas",Serviços,1454,1328,126,1468,1337,131,6,1
+2025-07,N,Atividades administrativas e serviços complementares,Serviços,5253,4753,500,5282,4777,505,5,0
+2025-07,O,"Administração pública, defesa e seguridade social",Serviços,77,153,-76,78,153,-75,1,0
+2025-07,P,Educação,Serviços,880,1071,-191,881,1083,-202,-9,2
+2025-07,Q,Saúde humana e serviços sociais,Serviços,3002,2551,451,3031,2567,464,13,0
+2025-07,R,"Artes, cultura, esporte e recreação",Serviços,284,333,-49,290,338,-48,2,1
+2025-07,S,Outras atividades de serviços,Serviços,851,796,55,863,804,59,2,-2
+2025-07,T,Serviços domésticos,Serviços,5,4,1,5,4,1,0,0
+2025-07,U,Organismos internacionais e outras instituições extraterritoriais,Serviços,0,1,-1,0,1,-1,0,0
+2025-08,A,"Agricultura, pecuária, produção florestal, pesca e aquicultura",Agropecuária,1819,2827,-1008,1831,2837,-1006,0,-2
+2025-08,B,Indústrias extrativas,Indústria,245,205,40,245,209,36,-4,0
+2025-08,C,Indústrias de transformação,Indústria,7502,7130,372,7521,7210,311,-63,-2
+2025-08,D,Eletricidade e gás,Indústria,33,15,18,33,15,18,0,0
+2025-08,E,"Água, esgoto, atividades de gestão de resíduos e descontaminação",Indústria,246,282,-36,250,283,-33,3,0
+2025-08,F,Construção,Construção,5226,5130,96,5277,5176,101,-1,-6
+2025-08,G,Comércio; reparação de veículos automotores e motocicletas,Comércio,13750,13573,177,13845,13627,218,31,-10
+2025-08,H,"Transporte, armazenagem e correio",Serviços,3424,3238,186,3431,3257,174,-15,-3
+2025-08,I,Alojamento e alimentação,Serviços,2886,2655,231,2914,2680,234,8,5
+2025-08,J,Informação e comunicação,Serviços,545,575,-30,548,576,-28,1,-1
+2025-08,K,"Atividades financeiras, de seguros e serviços relacionados",Serviços,332,295,37,332,296,36,-1,0
+2025-08,L,Atividades imobiliárias,Serviços,234,208,26,236,208,28,3,1
+2025-08,M,"Atividades profissionais, científicas e técnicas",Serviços,1328,1413,-85,1345,1430,-85,-1,-1
+2025-08,N,Atividades administrativas e serviços complementares,Serviços,4942,5004,-62,4975,5038,-63,-1,0
+2025-08,O,"Administração pública, defesa e seguridade social",Serviços,295,61,234,296,63,233,-1,0
+2025-08,P,Educação,Serviços,1127,855,272,1143,867,276,3,-1
+2025-08,Q,Saúde humana e serviços sociais,Serviços,2742,2470,272,2760,2488,272,-1,-1
+2025-08,R,"Artes, cultura, esporte e recreação",Serviços,411,368,43,435,373,62,20,1
+2025-08,S,Outras atividades de serviços,Serviços,858,737,121,860,749,111,-2,8
+2025-08,T,Serviços domésticos,Serviços,3,2,1,3,2,1,0,0
+2025-08,U,Organismos internacionais e outras instituições extraterritoriais,Serviços,1,0,1,1,0,1,0,0
+2025-09,A,"Agricultura, pecuária, produção florestal, pesca e aquicultura",Agropecuária,1816,2481,-665,1824,2489,-665,-1,-1
+2025-09,B,Indústrias extrativas,Indústria,243,223,20,243,224,19,-2,-1
+2025-09,C,Indústrias de transformação,Indústria,7224,6578,646,7242,6595,647,-4,-5
+2025-09,D,Eletricidade e gás,Indústria,39,43,-4,39,43,-4,0,0
+2025-09,E,"Água, esgoto, atividades de gestão de resíduos e descontaminação",Indústria,225,194,31,226,195,31,0,0
+2025-09,F,Construção,Construção,5053,4479,574,5071,4509,562,-16,-4
+2025-09,G,Comércio; reparação de veículos automotores e motocicletas,Comércio,14195,12757,1438,14249,12815,1434,-9,-5
+2025-09,H,"Transporte, armazenagem e correio",Serviços,3719,3129,590,3734,3144,590,-2,-2
+2025-09,I,Alojamento e alimentação,Serviços,3156,3023,133,3174,3040,134,2,1
+2025-09,J,Informação e comunicação,Serviços,622,581,41,622,581,41,-2,-2
+2025-09,K,"Atividades financeiras, de seguros e serviços relacionados",Serviços,348,303,45,348,312,36,-9,0
+2025-09,L,Atividades imobiliárias,Serviços,242,188,54,245,187,58,3,-1
+2025-09,M,"Atividades profissionais, científicas e técnicas",Serviços,1434,1283,151,1438,1284,154,4,1
+2025-09,N,Atividades administrativas e serviços complementares,Serviços,5145,4868,277,5175,4887,288,7,-4
+2025-09,O,"Administração pública, defesa e seguridade social",Serviços,150,36,114,151,37,114,0,0
+2025-09,P,Educação,Serviços,864,776,88,872,779,93,3,-2
+2025-09,Q,Saúde humana e serviços sociais,Serviços,2949,2926,23,2959,2941,18,-6,-1
+2025-09,R,"Artes, cultura, esporte e recreação",Serviços,310,262,48,311,264,47,-1,0
+2025-09,S,Outras atividades de serviços,Serviços,879,687,192,882,692,190,-2,0
+2025-09,T,Serviços domésticos,Serviços,6,8,-2,6,8,-2,0,0
+2025-09,U,Organismos internacionais e outras instituições extraterritoriais,Serviços,0,1,-1,0,1,-1,0,0
+2025-10,A,"Agricultura, pecuária, produção florestal, pesca e aquicultura",Agropecuária,1690,1913,-223,1701,1914,-213,10,0
+2025-10,B,Indústrias extrativas,Indústria,379,222,157,380,230,150,-7,0
+2025-10,C,Indústrias de transformação,Indústria,7204,8934,-1730,7250,8953,-1703,27,0
+2025-10,D,Eletricidade e gás,Indústria,27,48,-21,27,48,-21,0,0
+2025-10,E,"Água, esgoto, atividades de gestão de resíduos e descontaminação",Indústria,252,220,32,258,221,37,5,0
+2025-10,F,Construção,Construção,4944,5754,-810,4968,5779,-811,2,3
+2025-10,G,Comércio; reparação de veículos automotores e motocicletas,Comércio,14530,13239,1291,14651,13304,1347,57,1
+2025-10,H,"Transporte, armazenagem e correio",Serviços,3613,3154,459,3636,3164,472,12,-1
+2025-10,I,Alojamento e alimentação,Serviços,3534,2762,772,3557,2798,759,-9,4
+2025-10,J,Informação e comunicação,Serviços,635,593,42,638,596,42,0,0
+2025-10,K,"Atividades financeiras, de seguros e serviços relacionados",Serviços,325,296,29,326,298,28,0,1
+2025-10,L,Atividades imobiliárias,Serviços,270,205,65,271,207,64,-1,0
+2025-10,M,"Atividades profissionais, científicas e técnicas",Serviços,1390,1415,-25,1400,1425,-25,-1,-1
+2025-10,N,Atividades administrativas e serviços complementares,Serviços,5493,5983,-490,5522,6019,-497,-16,-9
+2025-10,O,"Administração pública, defesa e seguridade social",Serviços,53,37,16,53,38,15,-1,0
+2025-10,P,Educação,Serviços,715,738,-23,719,745,-26,-3,0
+2025-10,Q,Saúde humana e serviços sociais,Serviços,2834,2629,205,2862,2652,210,5,0
+2025-10,R,"Artes, cultura, esporte e recreação",Serviços,336,352,-16,343,356,-13,4,1
+2025-10,S,Outras atividades de serviços,Serviços,787,816,-29,793,825,-32,-2,1
+2025-10,T,Serviços domésticos,Serviços,6,3,3,6,3,3,0,0
+2025-11,A,"Agricultura, pecuária, produção florestal, pesca e aquicultura",Agropecuária,1394,1407,-13,1402,1417,-15,-2,0
+2025-11,B,Indústrias extrativas,Indústria,241,151,90,246,157,89,-2,-1
+2025-11,C,Indústrias de transformação,Indústria,5442,6379,-937,5464,6401,-937,-12,-12
+2025-11,D,Eletricidade e gás,Indústria,17,16,1,17,16,1,0,0
+2025-11,E,"Água, esgoto, atividades de gestão de resíduos e descontaminação",Indústria,217,171,46,209,172,37,0,9
+2025-11,F,Construção,Construção,4174,4663,-489,4197,4699,-502,-14,-1
+2025-11,G,Comércio; reparação de veículos automotores e motocicletas,Comércio,13608,12029,1579,13699,12103,1596,18,1
+2025-11,H,"Transporte, armazenagem e correio",Serviços,3081,2763,318,3096,2795,301,-21,-4
+2025-11,I,Alojamento e alimentação,Serviços,2429,2292,137,2457,2313,144,5,-2
+2025-11,J,Informação e comunicação,Serviços,490,550,-60,493,553,-60,0,0
+2025-11,K,"Atividades financeiras, de seguros e serviços relacionados",Serviços,274,243,31,274,243,31,-1,-1
+2025-11,L,Atividades imobiliárias,Serviços,268,183,85,268,185,83,-1,1
+2025-11,M,"Atividades profissionais, científicas e técnicas",Serviços,1337,1189,148,1345,1195,150,0,-2
+2025-11,N,Atividades administrativas e serviços complementares,Serviços,4595,4408,187,4629,4440,189,0,-2
+2025-11,O,"Administração pública, defesa e seguridade social",Serviços,56,33,23,57,36,21,-2,0
+2025-11,P,Educação,Serviços,448,616,-168,450,625,-175,-7,0
+2025-11,Q,Saúde humana e serviços sociais,Serviços,2443,2306,137,2451,2323,128,-7,2
+2025-11,R,"Artes, cultura, esporte e recreação",Serviços,258,259,-1,271,267,4,5,0
+2025-11,S,Outras atividades de serviços,Serviços,622,725,-103,627,734,-107,-4,0
+2025-11,T,Serviços domésticos,Serviços,1,3,-2,1,3,-2,0,0
+2025-12,A,"Agricultura, pecuária, produção florestal, pesca e aquicultura",Agropecuária,1030,1499,-469,1036,1522,-486,-17,0
+2025-12,B,Indústrias extrativas,Indústria,231,235,-4,231,249,-18,-14,0
+2025-12,C,Indústrias de transformação,Indústria,3412,5696,-2284,3432,5733,-2301,-21,-4
+2025-12,D,Eletricidade e gás,Indústria,11,56,-45,11,56,-45,0,0
+2025-12,E,"Água, esgoto, atividades de gestão de resíduos e descontaminação",Indústria,250,214,36,252,216,36,0,0
+2025-12,F,Construção,Construção,3068,4715,-1647,3080,4790,-1710,-73,-10
+2025-12,G,Comércio; reparação de veículos automotores e motocicletas,Comércio,12043,12887,-844,12127,13001,-874,-27,3
+2025-12,H,"Transporte, armazenagem e correio",Serviços,2557,4361,-1804,2558,4380,-1822,-19,-1
+2025-12,I,Alojamento e alimentação,Serviços,2427,2544,-117,2452,2577,-125,-5,3
+2025-12,J,Informação e comunicação,Serviços,413,483,-70,415,486,-71,-2,-1
+2025-12,K,"Atividades financeiras, de seguros e serviços relacionados",Serviços,209,223,-14,210,239,-29,-16,-1
+2025-12,L,Atividades imobiliárias,Serviços,220,198,22,221,199,22,0,0
+2025-12,M,"Atividades profissionais, científicas e técnicas",Serviços,980,1296,-316,989,1312,-323,-9,-2
+2025-12,N,Atividades administrativas e serviços complementares,Serviços,3969,4172,-203,4011,4224,-213,-13,-3
+2025-12,O,"Administração pública, defesa e seguridade social",Serviços,30,283,-253,30,285,-255,-2,0
+2025-12,P,Educação,Serviços,249,1832,-1583,253,1856,-1603,-20,0
+2025-12,Q,Saúde humana e serviços sociais,Serviços,2397,2569,-172,2410,2622,-212,-40,0
+2025-12,R,"Artes, cultura, esporte e recreação",Serviços,379,262,117,398,277,121,6,2
+2025-12,S,Outras atividades de serviços,Serviços,557,878,-321,567,887,-320,1,0
+2025-12,T,Serviços domésticos,Serviços,5,6,-1,5,6,-1,0,0
+2026-01,A,"Agricultura, pecuária, produção florestal, pesca e aquicultura",Agropecuária,1526,1632,-106,1551,1644,-93,14,1
+2026-01,B,Indústrias extrativas,Indústria,175,196,-21,178,213,-35,-14,0
+2026-01,C,Indústrias de transformação,Indústria,8149,7097,1052,8216,7301,915,-133,4
+2026-01,D,Eletricidade e gás,Indústria,26,29,-3,26,29,-3,0,0
+2026-01,E,"Água, esgoto, atividades de gestão de resíduos e descontaminação",Indústria,194,181,13,208,182,26,13,0
+2026-01,F,Construção,Construção,5579,4041,1538,5659,4083,1576,29,-9
+2026-01,G,Comércio; reparação de veículos automotores e motocicletas,Comércio,13521,14286,-765,13731,14446,-715,51,1
+2026-01,H,"Transporte, armazenagem e correio",Serviços,2865,3224,-359,2893,3274,-381,-26,-4
+2026-01,I,Alojamento e alimentação,Serviços,2727,2957,-230,2803,3000,-197,33,0
+2026-01,J,Informação e comunicação,Serviços,669,575,94,681,585,96,3,1
+2026-01,K,"Atividades financeiras, de seguros e serviços relacionados",Serviços,324,301,23,328,304,24,1,0
+2026-01,L,Atividades imobiliárias,Serviços,358,243,115,359,243,116,2,1
+2026-01,M,"Atividades profissionais, científicas e técnicas",Serviços,1455,1328,127,1494,1347,147,18,-2
+2026-01,N,Atividades administrativas e serviços complementares,Serviços,5606,5069,537,5679,5096,583,39,-7
+2026-01,O,"Administração pública, defesa e seguridade social",Serviços,49,60,-11,49,61,-12,-1,0
+2026-01,P,Educação,Serviços,1196,1080,116,1216,1106,110,-5,1
+2026-01,Q,Saúde humana e serviços sociais,Serviços,2765,2585,180,2796,2634,162,-18,0
+2026-01,R,"Artes, cultura, esporte e recreação",Serviços,355,281,74,375,302,73,0,1
+2026-01,S,Outras atividades de serviços,Serviços,810,750,60,816,769,47,-12,1
+2026-02,A,"Agricultura, pecuária, produção florestal, pesca e aquicultura",Agropecuária,1532,1402,130,1553,1413,140,9,-1
+2026-02,B,Indústrias extrativas,Indústria,152,228,-76,157,232,-75,1,0
+2026-02,C,Indústrias de transformação,Indústria,7486,7369,117,7562,7425,137,21,1
+2026-02,D,Eletricidade e gás,Indústria,11,22,-11,11,22,-11,0,0
+2026-02,E,"Água, esgoto, atividades de gestão de resíduos e descontaminação",Indústria,278,208,70,289,211,78,9,1
+2026-02,F,Construção,Construção,4881,5102,-221,4990,5149,-159,53,-9
+2026-02,G,Comércio; reparação de veículos automotores e motocicletas,Comércio,13826,13987,-161,13971,14099,-128,33,0
+2026-02,H,"Transporte, armazenagem e correio",Serviços,4504,3137,1367,4535,3162,1373,13,7
+2026-02,I,Alojamento e alimentação,Serviços,3067,2856,211,3161,2902,259,55,7
+2026-02,J,Informação e comunicação,Serviços,607,607,0,611,613,-2,-2,0
+2026-02,K,"Atividades financeiras, de seguros e serviços relacionados",Serviços,257,273,-16,261,274,-13,4,1
+2026-02,L,Atividades imobiliárias,Serviços,324,224,100,329,226,103,3,0
+2026-02,M,"Atividades profissionais, científicas e técnicas",Serviços,1263,1488,-225,1289,1507,-218,9,2
+2026-02,N,Atividades administrativas e serviços complementares,Serviços,4798,4934,-136,4861,4990,-129,5,-2
+2026-02,O,"Administração pública, defesa e seguridade social",Serviços,235,74,161,237,76,161,0,0
+2026-02,P,Educação,Serviços,2179,1156,1023,2224,1173,1051,26,-2
+2026-02,Q,Saúde humana e serviços sociais,Serviços,3019,2696,323,3053,2714,339,21,5
+2026-02,R,"Artes, cultura, esporte e recreação",Serviços,368,369,-1,376,372,4,5,0
+2026-02,S,Outras atividades de serviços,Serviços,1000,810,190,1010,824,186,-6,-2
+2026-02,Z,Não identificado,Não identificado,2,1,1,2,1,1,0,0
+2026-03,A,"Agricultura, pecuária, produção florestal, pesca e aquicultura",Agropecuária,1888,1650,238,1910,1654,256,17,-1
+2026-03,B,Indústrias extrativas,Indústria,241,215,26,243,216,27,0,-1
+2026-03,C,Indústrias de transformação,Indústria,8845,7537,1308,8883,7619,1264,-40,4
+2026-03,D,Eletricidade e gás,Indústria,12,23,-11,12,23,-11,0,0
+2026-03,E,"Água, esgoto, atividades de gestão de resíduos e descontaminação",Indústria,327,227,100,341,229,112,12,0
+2026-03,F,Construção,Construção,5886,4548,1338,5940,4586,1354,0,-16
+2026-03,G,Comércio; reparação de veículos automotores e motocicletas,Comércio,16276,14847,1429,16418,14993,1425,3,7
+2026-03,H,"Transporte, armazenagem e correio",Serviços,4249,3896,353,4334,3924,410,53,-4
+2026-03,I,Alojamento e alimentação,Serviços,3460,3048,412,3536,3104,432,20,0
+2026-03,J,Informação e comunicação,Serviços,732,540,192,735,547,188,-5,-1
+2026-03,K,"Atividades financeiras, de seguros e serviços relacionados",Serviços,330,309,21,330,317,13,-7,1
+2026-03,L,Atividades imobiliárias,Serviços,393,228,165,394,232,162,-2,1
+2026-03,M,"Atividades profissionais, científicas e técnicas",Serviços,1566,1493,73,1568,1499,69,17,21
+2026-03,N,Atividades administrativas e serviços complementares,Serviços,5823,5317,506,5878,5372,506,-1,-1
+2026-03,O,"Administração pública, defesa e seguridade social",Serviços,96,61,35,96,68,28,-7,0
+2026-03,P,Educação,Serviços,1299,1096,203,1321,1110,211,7,-1
+2026-03,Q,Saúde humana e serviços sociais,Serviços,3731,2815,916,3750,2829,921,6,1
+2026-03,R,"Artes, cultura, esporte e recreação",Serviços,350,409,-59,358,420,-62,-3,0
+2026-03,S,Outras atividades de serviços,Serviços,936,788,148,942,798,144,-5,-1
+2026-03,Z,Não identificado,Não identificado,0,1,-1,0,1,-1,0,0
+2026-04,A,"Agricultura, pecuária, produção florestal, pesca e aquicultura",Agropecuária,3805,1701,2104,3960,1753,2207,106,3
+2026-04,B,Indústrias extrativas,Indústria,236,246,-10,239,247,-8,2,0
+2026-04,C,Indústrias de transformação,Indústria,7393,7102,291,7501,7241,260,-29,2
+2026-04,D,Eletricidade e gás,Indústria,27,23,4,27,23,4,0,0
+2026-04,E,"Água, esgoto, atividades de gestão de resíduos e descontaminação",Indústria,404,372,32,404,379,25,-7,0
+2026-04,F,Construção,Construção,5592,4847,745,5641,4932,709,-28,8
+2026-04,G,Comércio; reparação de veículos automotores e motocicletas,Comércio,13736,14039,-303,13876,14193,-317,-19,-5
+2026-04,H,"Transporte, armazenagem e correio",Serviços,3472,3682,-210,3500,3720,-220,-11,-1
+2026-04,I,Alojamento e alimentação,Serviços,2774,2712,62,2836,2769,67,1,-4
+2026-04,J,Informação e comunicação,Serviços,645,564,81,648,571,77,-3,1
+2026-04,K,"Atividades financeiras, de seguros e serviços relacionados",Serviços,378,280,98,379,285,94,-6,-2
+2026-04,L,Atividades imobiliárias,Serviços,333,280,53,333,281,52,-1,0
+2026-04,M,"Atividades profissionais, científicas e técnicas",Serviços,1498,1440,58,1510,1456,54,-4,0
+2026-04,N,Atividades administrativas e serviços complementares,Serviços,5342,4988,354,5428,5046,382,29,1
+2026-04,O,"Administração pública, defesa e seguridade social",Serviços,85,62,23,86,66,20,-3,0
+2026-04,P,Educação,Serviços,899,825,74,917,838,79,4,-1
+2026-04,Q,Saúde humana e serviços sociais,Serviços,2880,2683,197,2907,2706,201,5,1
+2026-04,R,"Artes, cultura, esporte e recreação",Serviços,365,269,96,376,283,93,-3,0
+2026-04,S,Outras atividades de serviços,Serviços,770,908,-138,783,927,-144,-6,0
+2026-05,A,"Agricultura, pecuária, produção florestal, pesca e aquicultura",Agropecuária,12027,2844,9183,12346,2919,9427,245,1
+2026-05,B,Indústrias extrativas,Indústria,248,187,61,254,188,66,5,0
+2026-05,C,Indústrias de transformação,Indústria,7404,7630,-226,7461,7682,-221,6,1
+2026-05,D,Eletricidade e gás,Indústria,17,53,-36,17,54,-37,-1,0
+2026-05,E,"Água, esgoto, atividades de gestão de resíduos e descontaminação",Indústria,437,397,40,444,399,45,5,0
+2026-05,F,Construção,Construção,5033,5205,-172,5116,5251,-135,37,0
+2026-05,G,Comércio; reparação de veículos automotores e motocicletas,Comércio,13744,13676,68,13877,13770,107,41,2
+2026-05,H,"Transporte, armazenagem e correio",Serviços,3537,3591,-54,3608,3621,-13,40,-1
+2026-05,I,Alojamento e alimentação,Serviços,2853,2870,-17,2892,2910,-18,1,2
+2026-05,J,Informação e comunicação,Serviços,673,624,49,677,626,51,2,0
+2026-05,K,"Atividades financeiras, de seguros e serviços relacionados",Serviços,299,258,41,307,258,49,8,0
+2026-05,L,Atividades imobiliárias,Serviços,321,238,83,324,239,85,2,0
+2026-05,M,"Atividades profissionais, científicas e técnicas",Serviços,1332,1323,9,1342,1337,5,-4,0
+2026-05,N,Atividades administrativas e serviços complementares,Serviços,5390,5338,52,5434,5370,64,5,-7
+2026-05,O,"Administração pública, defesa e seguridade social",Serviços,115,78,37,125,86,39,2,0
+2026-05,P,Educação,Serviços,782,877,-95,785,881,-96,-1,0
+2026-05,Q,Saúde humana e serviços sociais,Serviços,3170,2914,256,3198,2930,268,11,-1
+2026-05,R,"Artes, cultura, esporte e recreação",Serviços,346,309,37,356,317,39,2,0
+2026-05,S,Outras atividades de serviços,Serviços,960,744,216,966,756,210,-6,0
+2026-06,A,"Agricultura, pecuária, produção florestal, pesca e aquicultura",Agropecuária,3019,7068,-4049,3059,7107,-4048,1,0
+2026-06,B,Indústrias extrativas,Indústria,179,182,-3,182,184,-2,1,0
+2026-06,C,Indústrias de transformação,Indústria,6815,6423,392,6852,6481,371,-20,1
+2026-06,D,Eletricidade e gás,Indústria,24,17,7,24,17,7,0,0
+2026-06,E,"Água, esgoto, atividades de gestão de resíduos e descontaminação",Indústria,276,227,49,288,227,61,12,0
+2026-06,F,Construção,Construção,4981,5007,-26,5054,5053,1,24,-3
+2026-06,G,Comércio; reparação de veículos automotores e motocicletas,Comércio,13684,13207,477,13807,13308,499,22,0
+2026-06,H,"Transporte, armazenagem e correio",Serviços,3499,3271,228,3527,3312,215,-13,0
+2026-06,I,Alojamento e alimentação,Serviços,2674,3027,-353,2723,3092,-369,-16,0
+2026-06,J,Informação e comunicação,Serviços,765,596,169,768,602,166,-2,1
+2026-06,K,"Atividades financeiras, de seguros e serviços relacionados",Serviços,291,277,14,293,280,13,-2,-1
+2026-06,L,Atividades imobiliárias,Serviços,354,235,119,355,239,116,-3,0
+2026-06,M,"Atividades profissionais, científicas e técnicas",Serviços,1387,1253,134,1406,1263,143,8,-1
+2026-06,N,Atividades administrativas e serviços complementares,Serviços,5539,5129,410,5598,5180,418,10,2
+2026-06,O,"Administração pública, defesa e seguridade social",Serviços,119,75,44,121,82,39,-5,0
+2026-06,P,Educação,Serviços,838,848,-10,846,868,-22,-11,1
+2026-06,Q,Saúde humana e serviços sociais,Serviços,3012,2830,182,3036,2848,188,6,0
+2026-06,R,"Artes, cultura, esporte e recreação",Serviços,287,326,-39,302,330,-28,11,0
+2026-06,S,Outras atividades de serviços,Serviços,784,787,-3,791,803,-12,-7,2
+2026-06,T,Serviços domésticos,Serviços,0,1,-1,0,1,-1,0,0
+2026-07,A,"Agricultura, pecuária, produção florestal, pesca e aquicultura",Agropecuária,1746,7598,-5852,1763,7634,-5871,-21,-2
+2026-07,B,Indústrias extrativas,Indústria,186,217,-31,189,222,-33,-2,0
+2026-07,C,Indústrias de transformação,Indústria,8265,6412,1853,8335,6463,1872,22,3
+2026-07,D,Eletricidade e gás,Indústria,8,12,-4,8,12,-4,0,0
+2026-07,E,"Água, esgoto, atividades de gestão de resíduos e descontaminação",Indústria,219,196,23,221,199,22,-1,0
+2026-07,F,Construção,Construção,5735,4717,1018,5783,4749,1034,17,1
+2026-07,G,Comércio; reparação de veículos automotores e motocicletas,Comércio,14049,14052,-3,14184,14135,49,58,6
+2026-07,H,"Transporte, armazenagem e correio",Serviços,3570,3281,289,3599,3304,295,4,-2
+2026-07,I,Alojamento e alimentação,Serviços,2688,2817,-129,2722,2840,-118,5,-6
+2026-07,J,Informação e comunicação,Serviços,733,671,62,741,682,59,-3,0
+2026-07,K,"Atividades financeiras, de seguros e serviços relacionados",Serviços,303,260,43,304,270,34,-9,0
+2026-07,L,Atividades imobiliárias,Serviços,349,267,82,352,269,83,1,0
+2026-07,M,"Atividades profissionais, científicas e técnicas",Serviços,1316,1395,-79,1328,1409,-81,0,2
+2026-07,N,Atividades administrativas e serviços complementares,Serviços,6086,5757,329,6158,5804,354,24,-1
+2026-07,O,"Administração pública, defesa e seguridade social",Serviços,55,31,24,57,38,19,-5,0
+2026-07,P,Educação,Serviços,871,1178,-307,885,1185,-300,7,0
+2026-07,Q,Saúde humana e serviços sociais,Serviços,3178,2999,179,3202,3018,184,4,-1
+2026-07,R,"Artes, cultura, esporte e recreação",Serviços,353,369,-16,358,379,-21,-5,0
+2026-07,S,Outras atividades de serviços,Serviços,816,902,-86,827,908,-81,6,1
+2026-08,A,"Agricultura, pecuária, produção florestal, pesca e aquicultura",Agropecuária,1728,3225,-1497,1752,3258,-1506,-7,2
+2026-08,B,Indústrias extrativas,Indústria,225,179,46,230,183,47,1,0
+2026-08,C,Indústrias de transformação,Indústria,6925,7369,-444,6991,7444,-453,-8,1
+2026-08,D,Eletricidade e gás,Indústria,18,14,4,18,14,4,0,0
+2026-08,E,"Água, esgoto, atividades de gestão de resíduos e descontaminação",Indústria,234,216,18,239,219,20,2,0
+2026-08,F,Construção,Construção,5619,5131,488,5762,5228,534,46,0
+2026-08,G,Comércio; reparação de veículos automotores e motocicletas,Comércio,14198,13586,612,14356,13722,634,26,4
+2026-08,H,"Transporte, armazenagem e correio",Serviços,3820,3329,491,3850,3376,474,-16,1
+2026-08,I,Alojamento e alimentação,Serviços,2821,2903,-82,2880,2938,-58,24,0
+2026-08,J,Informação e comunicação,Serviços,627,678,-51,631,680,-49,2,0
+2026-08,K,"Atividades financeiras, de seguros e serviços relacionados",Serviços,298,268,30,299,279,20,-10,0
+2026-08,L,Atividades imobiliárias,Serviços,293,234,59,297,241,56,-3,0
+2026-08,M,"Atividades profissionais, científicas e técnicas",Serviços,1402,1512,-110,1424,1536,-112,-2,0
+2026-08,N,Atividades administrativas e serviços complementares,Serviços,5689,5909,-220,5755,6008,-253,-31,2
+2026-08,O,"Administração pública, defesa e seguridade social",Serviços,25,59,-34,25,60,-35,-1,0
+2026-08,P,Educação,Serviços,1166,871,295,1177,880,297,2,0
+2026-08,Q,Saúde humana e serviços sociais,Serviços,3038,3009,29,3090,3038,52,25,2
+2026-08,R,"Artes, cultura, esporte e recreação",Serviços,302,284,18,312,288,24,6,0
+2026-08,S,Outras atividades de serviços,Serviços,810,749,61,819,756,63,2,0
+2026-09,A,"Agricultura, pecuária, produção florestal, pesca e aquicultura",Agropecuária,1664,1943,-279,1693,2342,-649,-370,0
+2026-09,B,Indústrias extrativas,Indústria,227,230,-3,233,235,-2,1,0
+2026-09,C,Indústrias de transformação,Indústria,6548,6328,220,6599,6369,230,10,0
+2026-09,D,Eletricidade e gás,Indústria,26,15,11,26,15,11,0,0
+2026-09,E,"Água, esgoto, atividades de gestão de resíduos e descontaminação",Indústria,304,210,94,304,218,86,-8,0
+2026-09,F,Construção,Construção,5477,5110,367,5568,5220,348,-19,0
+2026-09,G,Comércio; reparação de veículos automotores e motocicletas,Comércio,13856,12603,1253,13967,12759,1208,-45,0
+2026-09,H,"Transporte, armazenagem e correio",Serviços,3660,3297,363,3706,3338,368,5,0
+2026-09,I,Alojamento e alimentação,Serviços,2702,2949,-247,2746,2997,-251,-4,0
+2026-09,J,Informação e comunicação,Serviços,575,629,-54,581,633,-52,2,0
+2026-09,K,"Atividades financeiras, de seguros e serviços relacionados",Serviços,304,240,64,308,246,62,-2,0
+2026-09,L,Atividades imobiliárias,Serviços,300,255,45,302,258,44,-1,0
+2026-09,M,"Atividades profissionais, científicas e técnicas",Serviços,1303,1260,43,1315,1271,44,1,0
+2026-09,N,Atividades administrativas e serviços complementares,Serviços,5102,4773,329,5150,4845,305,-24,0
+2026-09,O,"Administração pública, defesa e seguridade social",Serviços,58,52,6,59,53,6,0,0
+2026-09,P,Educação,Serviços,795,712,83,801,720,81,-2,0
+2026-09,Q,Saúde humana e serviços sociais,Serviços,3288,3049,239,3321,3089,232,-7,0
+2026-09,R,"Artes, cultura, esporte e recreação",Serviços,358,338,20,367,339,28,8,0
+2026-09,S,Outras atividades de serviços,Serviços,757,685,72,764,694,70,-2,0
 2026-10,A,"Agricultura, pecuária, produção florestal, pesca e aquicultura",Agropecuária,1516,1729,-213,1516,1729,-213,0,0
 2026-10,B,Indústrias extrativas,Indústria,259,209,50,259,209,50,0,0
 2026-10,C,Indústrias de transformação,Indústria,6436,6855,-419,6436,6855,-419,0,0
